@@ -69,7 +69,9 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq espeak-ng ffmpeg > /dev/null
-          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch "kokoro>=0.9.4" soundfile
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.6.0" "kokoro>=0.9.4" soundfile
+          pip uninstall -y -q spacy-curated-transformers curated-transformers || true  # not needed; breaks on import
+          pip list 2>/dev/null | grep -iE "^(torch|kokoro|misaki|spacy) " || true
           python pipeline/voice.py
 
       - uses: actions/configure-pages@v5
