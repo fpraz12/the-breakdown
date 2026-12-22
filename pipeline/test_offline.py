@@ -49,8 +49,8 @@ calls = {"writer": 0, "editor": 0}
 
 def fake_groq(model, system, user, schema):
     if "assignment desk" in system:
-        ids = {line.split(" | ")[1].split(" (")[0] + line.split(" | ")[2]: line.split(" | ")[0]
-               for line in user.splitlines() if line.startswith("i")}
+        ids = {line.split("|")[1] + line.split("|")[2]: line.split("|")[0]
+               for line in user.splitlines() if line.startswith("i") and line.count("|") >= 2}
         pick = lambda word: [v for k, v in ids.items() if word in k]
         return {"stories": [
             {"event": "PayLink payments outage", "item_ids": pick("outage") + pick("Card payments"), "topics": ["fintech", "retail"], "importance": 9, "big": True},
@@ -83,6 +83,7 @@ def main():
         {"name": "Broken", "url": "https://broken.test/rss", "kind": "outlet"},
     ]}))
     R.FEEDS, R.fetch, R.groq_call, R.MIN_GAP = feeds, fake_fetch, fake_groq, 0
+    R.pace("m", 100); assert R.pace("m", 100) is None
     items, health = R.collect()
     assert len(items) == 4, items  # old story dropped
     assert any(h["status"] == 404 for h in health)

@@ -56,9 +56,11 @@ DEFAULTS = {
 WRITER_MODEL = os.environ.get("BREAKDOWN_WRITER_MODEL") or DEFAULTS[PROVIDER][0]
 EDITOR_MODEL = os.environ.get("BREAKDOWN_EDITOR_MODEL") or DEFAULTS[PROVIDER][1]
 MODEL = WRITER_MODEL
-MAX_STORIES = int(os.environ.get("BREAKDOWN_MAX_STORIES") or 20)
+MAX_STORIES = int(os.environ.get("BREAKDOWN_MAX_STORIES") or 15)
+TPM = int(os.environ.get("BREAKDOWN_TPM") or 7000)  # free tier allows 8,000 tokens a minute per model; stay under it
 SOURCE_CHARS = int(os.environ.get("BREAKDOWN_SOURCE_CHARS") or 2500)  # per source, keeps within free daily tokens
 MIN_GAP = float(os.environ.get("BREAKDOWN_MIN_GAP") or 7)  # seconds between calls to one model (free tier ~10/min)
+MAX_HEADLINES = int(os.environ.get("BREAKDOWN_MAX_HEADLINES") or 170)
 HOURS = int(os.environ.get("BREAKDOWN_HOURS") or 36)
 UA = "TheBreakdown/1.0 (daily news digest)"
 # Models that accept the server-side refusal fallback ("default" routing).
@@ -220,24 +222,44 @@ def validate(obj, schema, path="$"):
 
 
 _last_call: dict[str, float] = {}
+_spent: dict[str, list] = {}  # model -> [(time, tokens)] in the last minute
+
+
+def pace(model: str, tokens: int):
+    """Wait until this request fits in the model's tokens-per-minute allowance."""
+    while True:
+        now = time.time()
+        recent = [(t, n) for t, n in _spent.get(model, []) if now - t < 61]
+        _spent[model] = recent
+        if not recent or sum(n for _, n in recent) + tokens <= TPM:
+            break
+        time.sleep(max(1.0, 61 - (now - recent[0][0])))
+    wait = MIN_GAP - (time.time() - _last_call.get(model, 0))
+    if wait > 0:
+        time.sleep(wait)
+    _spent.setdefault(model, []).append((time.time(), tokens))
 
 
 def groq_call(model: str, system: str, user: str, schema: dict) -> dict:
     key = os.environ.get("GROQ_API_KEY")
     if not key:
         raise SystemExit("GROQ_API_KEY is not set")
-    wait = MIN_GAP - (time.time() - _last_call.get(model, 0))
-    if wait > 0:
-        time.sleep(wait)
+    sys_text = system + "\n\nReply with one JSON object only, matching this JSON schema:\n" + json.dumps(schema)
+    prompt_tokens = (len(sys_text) + len(user)) // 3 + 50  # rough, on the safe side
+    max_out = max(800, min(3000, TPM - prompt_tokens - 200))
+    if prompt_tokens + max_out > TPM:
+        raise StepFailed(f"request too big for the free tier ({prompt_tokens} tokens)")
+    pace(model, prompt_tokens + max_out)
     body = {
-        "model": model, "temperature": 0.2, "max_completion_tokens": 4000,
+        "model": model, "temperature": 0.2, "max_completion_tokens": max_out,
         "response_format": {"type": "json_object"},
         "messages": [
-            {"role": "system", "content": system + "\n\nReply with one JSON object only, matching this JSON schema:\n"
-                                                    + json.dumps(schema)},
+            {"role": "system", "content": sys_text},
             {"role": "user", "content": user},
         ],
     }
+    if model.startswith("openai/gpt-oss"):
+        body["reasoning_effort"] = "low"  # thinking tokens count toward the free per-minute limit
     data = json.dumps(body).encode()
     for attempt in range(4):
         req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions", data=data, headers={
@@ -249,6 +271,7 @@ def groq_call(model: str, system: str, user: str, schema: dict) -> dict:
         except urllib.error.HTTPError as e:
             _last_call[model] = time.time()
             if e.code in (429, 500, 502, 503) and attempt < 3:
+                _spent[model] = []
                 delay = float(e.headers.get("retry-after") or 20 * (attempt + 1))
                 log(f"  {model}: HTTP {e.code}, waiting {delay:.0f}s")
                 time.sleep(min(delay, 90))
@@ -413,7 +436,7 @@ def copied(draft: str, sources: list[str], n: int = 10) -> str | None:
 # ---------------------------------------------------------------- the run
 
 def headlines_block(items: list[dict]) -> str:
-    rows = [f'{i["id"]} | {i["source"]} ({i["kind"]}) | {i["title"]} | {i["summary"][:160]}' for i in items[:220]]
+    rows = [f'{i["id"]}|{i["source"]}|{i["title"][:110]}' for i in items[:MAX_HEADLINES]]
     return "<headlines>\n" + "\n".join(rows) + "\n</headlines>"
 
 
@@ -430,7 +453,8 @@ def build(client, items: list[dict]) -> tuple[list[dict], list[dict]]:
     allowed = ", ".join(f"{k} ({v})" for k, v in TOPIC_NAMES.items())
     picks = ask_json(client, PICK_SYSTEM,
                      f"Allowed topics: {allowed}\n\n{headlines_block(items)}\n\n"
-                     "Return up to 45 stories, most important first.", PICK_SCHEMA, effort="medium")["stories"]
+                     "Each line is id|source|headline. Return up to 30 stories, most important first. "
+                     "Keep event to a few words.", PICK_SCHEMA, effort="medium")["stories"]
     picks.sort(key=lambda p: -p["importance"])
     published, held = [], []
     for p in picks:
@@ -521,6 +545,8 @@ def main() -> int:
     published, held = build(client, items)
     log(f"published {len(published)}, held {len(held)}; provider {PROVIDER}, writer {WRITER_MODEL}, "
         f"editor {EDITOR_MODEL}; tokens in {USAGE['in']}, out {USAGE['out']}")
+    for h in held:
+        log(f"  held: {h['h']} ({h['why']})")
     if len(published) < 4:
         log("Fewer than 4 stories passed. Keeping yesterday's edition.")
         return 1
