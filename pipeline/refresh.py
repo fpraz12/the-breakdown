@@ -460,8 +460,21 @@ these they this those through under until very week what when where which while 
 years your report reports update live first last amid back know""".split())
 
 
+def stem(w: str) -> str:
+    return w[:-1] if w.endswith("s") and not w.endswith("ss") and len(w) > 4 else w
+
+
 def key_words(text: str) -> set[str]:
-    return {w for w in re.findall(r"[a-z][a-z0-9'-]{3,}", text.lower()) if w not in STOP}
+    return {stem(w) for w in re.findall(r"[a-z][a-z0-9'-]{3,}", text.lower()) if w not in STOP}
+
+
+def names(text: str) -> set[str]:
+    """Capitalized words that aren't the first word: usually people, places, companies."""
+    out = set()
+    for k, w in enumerate(re.findall(r"[A-Za-z][A-Za-z0-9'-]+", text)):
+        if k and w[0].isupper() and len(w) > 2 and w.lower() not in STOP:
+            out.add(stem(w.lower()))
+    return out
 
 
 def corroborate(group: list[dict], event: str, items: list[dict]) -> list[dict]:
@@ -474,7 +487,8 @@ def corroborate(group: list[dict], event: str, items: list[dict]) -> list[dict]:
         if i["site"] in have or i in group:
             continue
         shared = words & key_words(i["title"] + " " + i["summary"][:200])
-        if len(shared) >= 3:
+        shared_names = shared & names(i["title"]) & names(" ".join(g["title"] for g in group) + " " + event)
+        if len(shared) >= 3 or (len(shared) >= 2 and len(shared_names) >= 2):
             scored.append((len(shared), i))
     scored.sort(key=lambda x: -x[0])
     out, sites = [], set(have)
@@ -491,7 +505,7 @@ def similar(a: set[str], b: set[str]) -> bool:
     if not a or not b:
         return False
     shared = len(a & b)
-    return shared >= 4 or shared / min(len(a), len(b)) >= 0.5
+    return shared >= 4 or (shared >= 3 and shared / min(len(a), len(b)) >= 0.3)
 
 
 def order_for_coverage(picks: list[dict]) -> list[dict]:

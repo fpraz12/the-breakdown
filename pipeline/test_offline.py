@@ -106,6 +106,10 @@ def main():
     o = R.order_for_coverage([{"topics": ["ai"], "importance": 9}, {"topics": ["ai"], "importance": 8},
                               {"topics": ["india"], "importance": 3}])
     assert [x["importance"] for x in o] == [9, 3, 8], o
+    a1 = R.key_words("US House approves AI chip export bill, China warns of retaliation")
+    a2 = R.key_words("Congress passes bill tightening Nvidia chip exports to China")
+    assert R.similar(a1, a2)
+    assert not R.similar(R.key_words("Fed holds capital buffer for big banks"), R.key_words("Xbox Live outage ends after login failures"))
     print("offline test passed:", len(pub), "published,", len(held), "held; calls", calls)
 
 
