@@ -415,6 +415,40 @@ def passes_source_rule(items: list[dict]) -> tuple[bool, str]:
     return False, "Only one source"
 
 
+STOP = set("""about after again against also among another because been before being between both
+could daily does doing down during each from further have having here into just like made make many
+more most much news over said says same should since some still such than that their them then there
+these they this those through under until very week what when where which while will with would year
+years your report reports update live first last amid back know""".split())
+
+
+def key_words(text: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z][a-z0-9'-]{3,}", text.lower()) if w not in STOP}
+
+
+def corroborate(group: list[dict], event: str, items: list[dict]) -> list[dict]:
+    """Find headlines on other sites that share the story's key words, as candidate second
+    sources. The chief editor still has to find that the sources agree before anything runs."""
+    have = {i["site"] for i in group}
+    words = key_words(event + " " + " ".join(i["title"] for i in group))
+    scored = []
+    for i in items:
+        if i["site"] in have or i in group:
+            continue
+        shared = words & key_words(i["title"] + " " + i["summary"][:200])
+        if len(shared) >= 3:
+            scored.append((len(shared), i))
+    scored.sort(key=lambda x: -x[0])
+    out, sites = [], set(have)
+    for _, i in scored:
+        if i["site"] not in sites:
+            out.append(i)
+            sites.add(i["site"])
+        if len(out) == 2:
+            break
+    return out
+
+
 def norm_words(text: str) -> list[str]:
     return re.findall(r"[a-z0-9']+", text.lower())
 
@@ -459,7 +493,8 @@ def build(client, items: list[dict]) -> tuple[list[dict], list[dict]]:
     allowed = ", ".join(f"{k} ({v})" for k, v in TOPIC_NAMES.items())
     picks = ask_json(client, PICK_SYSTEM,
                      f"Allowed topics: {allowed}\n\n{headlines_block(items)}\n\n"
-                     "Each line is id|headline. Return up to 30 stories, most important first. "
+                     "Each line is id|headline. Return 25 to 30 stories, most important first. When several "
+                     "headlines cover the same event, put all of their ids in one story. "
                      "Keep event to a few words.", PICK_SCHEMA, effort="medium")["stories"]
     picks.sort(key=lambda p: -p["importance"])
     published, held = [], []
@@ -467,7 +502,12 @@ def build(client, items: list[dict]) -> tuple[list[dict], list[dict]]:
         if len(published) >= MAX_STORIES:
             break
         group = [by_id[x] for x in dict.fromkeys(p["item_ids"]) if x in by_id]
+        if not group:
+            continue
         ok, label = passes_source_rule(group)
+        if not ok:
+            group += corroborate(group, p["event"], items)
+            ok, label = passes_source_rule(group)
         if not ok:
             held.append({"h": p["event"], "why": label})
             continue

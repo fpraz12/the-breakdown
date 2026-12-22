@@ -93,6 +93,10 @@ def main():
     assert pub[0]["check"] == "2 independent sources" and pub[0]["big"] and pub[0]["p"] == 9
     assert pub[1]["check"] == "Primary source"
     assert any(h["why"] == "Only one source" for h in held), held
+    a = {"site": "a.com", "title": "Nike ends Kevin Durant lifetime deal", "summary": "", "kind": "outlet"}
+    b = {"site": "b.com", "title": "Kevin Durant and Nike end lifetime partnership", "summary": "", "kind": "outlet"}
+    c = {"site": "c.com", "title": "Fed keeps rates steady", "summary": "", "kind": "outlet"}
+    assert R.corroborate([a], "Nike ends Durant deal", [a, b, c]) == [b]
     assert calls["writer"] >= 3, calls  # copied draft was sent back for a rewrite
     assert R.copied("one two three four five six seven eight nine ten", ["x one two three four five six seven eight nine ten y"])
     assert not R.copied("checkouts froze across the country", ["PayLink said card payments failed"])
