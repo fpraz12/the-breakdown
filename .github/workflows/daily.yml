@@ -1,0 +1,67 @@
+name: Daily edition
+
+on:
+  schedule:
+    # 10:00 UTC = 4 AM Central in winter, 5 AM in summer. GitHub can start scheduled
+    # jobs late at busy times, so this leaves room to be ready by 6 AM.
+    - cron: "0 10 * * *"
+  workflow_dispatch: {}        # "Run workflow" button for a manual run
+  push:
+    branches: [main]
+    paths: ["web/**"]          # redeploy the app when its files change
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-edition
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build today's edition
+        if: github.event_name != 'push'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          BREAKDOWN_PROVIDER: ${{ vars.BREAKDOWN_PROVIDER || 'groq' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BREAKDOWN_MAX_STORIES: ${{ vars.BREAKDOWN_MAX_STORIES }}
+          BREAKDOWN_WRITER_MODEL: ${{ vars.BREAKDOWN_WRITER_MODEL }}
+          BREAKDOWN_EDITOR_MODEL: ${{ vars.BREAKDOWN_EDITOR_MODEL }}
+        run: |
+          if [ "$BREAKDOWN_PROVIDER" = "anthropic" ]; then pip install -r pipeline/requirements-paid.txt; fi
+          python pipeline/refresh.py
+
+      - name: Save the edition
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "The Breakdown"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/stories.json
+          git commit -m "Edition $(date -u +%F)" || echo "No change"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

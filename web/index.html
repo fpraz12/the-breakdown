@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Breakdown</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#1f4fd1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="claude:search" content="The Breakdown, a free morning news brief web app. People describe themselves or tap and type topics, then read 4 to 5 short storytelling breakdowns with sources and verification times, or listen to them read aloud. Audio has a scrub bar and starts from any story you tap, and a setting adds one extra story per topic. Clean, simple news reader look like Apple News, with an ocean blue accent and a choice of six colors.">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1115);--panel:light-dark(#f1f3f6,#1a1d23);--ink:light-dark(#12151a,#eef1f5);--mute:light-dark(#5d6573,#a3abb8);--on:light-dark(#ffffff,#0f1115);
+--acc:light-dark(#1f4fd1,#7ea3ff);--acc2:light-dark(#e6edfd,#1b2647);--ok:light-dark(#27715f,#6cc7ae);--okbg:light-dark(#e3f1ec,#173029);
+--warn:light-dark(#9a6a08,#f0bf55);--warnbg:light-dark(#fbf0d7,#36290f);--line:light-dark(#e3e6eb,#2a2f38);--fs:18px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--panel);color:var(--ink);font:var(--fs)/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+body.s1{--fs:16px}body.s2{--fs:18px}body.s3{--fs:21px}
+body.c-forest{--acc:light-dark(#1d7a4c,#6fd39b);--acc2:light-dark(#e3f4ea,#16301f)}
+body.c-plum{--acc:light-dark(#7b2d92,#d59be8);--acc2:light-dark(#f3e6f8,#2d1a35)}
+body.c-crimson{--acc:light-dark(#b01e3c,#ff8098);--acc2:light-dark(#fbe5ea,#3a1820)}
+body.c-slate{--acc:light-dark(#3b4a60,#b3c0d4);--acc2:light-dark(#e8ecf2,#232a35)}
+body.c-teal{--acc:light-dark(#0f7680,#62d0d8);--acc2:light-dark(#e0f3f4,#123034)}
+.swatches{display:flex;flex-wrap:wrap;gap:10px}
+.sw{border:2px solid var(--line);background:var(--bg);border-radius:14px;min-height:48px;padding:6px 12px 6px 8px;display:flex;align-items:center;gap:8px;font-size:.85em;font-weight:700}
+.sw i{width:26px;height:26px;border-radius:50%;flex:none}
+.sw[aria-pressed=true]{border-color:var(--ink)}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#app{max-width:520px;margin:0 auto;min-height:100vh;background:var(--bg);display:flex;flex-direction:column;position:relative}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);padding:14px 20px 10px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mark{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.mark span{color:var(--acc)}
+.back{background:none;border:0;color:var(--acc);font-weight:700;padding:10px 0;min-height:44px}
+main{flex:1;padding:8px 20px 110px}
+.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:6}
+.tabs button{background:none;border:0;padding:12px 0 14px;font-size:14px;font-weight:700;color:var(--mute);min-height:56px;display:flex;flex-direction:column;align-items:center;gap:3px}
+.tabs button[aria-current=page]{color:var(--acc)}
+.tabs svg{width:22px;height:22px}
+h1{font-size:clamp(30px,8vw,36px);line-height:1.08;letter-spacing:-.02em;margin:18px 0 6px}
+h2{font-size:1.25em;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.date{color:var(--mute);font-size:.85em;margin:0 0 14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.78em;color:var(--mute)}
+.ok{color:var(--ok);font-weight:700}
+.listen{display:flex;align-items:center;gap:12px;width:100%;background:var(--acc2);border:0;border-radius:14px;padding:12px 14px;margin:6px 0 10px;text-align:left;min-height:56px}
+.listen i{width:38px;height:38px;border-radius:50%;background:var(--acc);flex:none;display:grid;place-items:center}
+.listen i::after{content:"";border-left:13px solid var(--on);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+.listen b{display:block}.listen small{color:var(--mute);font-size:.8em}
+.story{display:block;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:18px 0;text-align:left}
+.story .k{color:var(--acc);font-weight:700;font-size:.8em;margin-bottom:4px}
+.story p{color:var(--mute);margin:0 0 8px;font-size:.92em}
+.lead h2{font-size:1.55em}
+.lead{padding-top:8px}
+.lead .art{height:150px;border-radius:14px;margin-bottom:12px}
+.done{text-align:center;color:var(--mute);padding:26px 0 8px;font-size:.9em}
+.done b{display:block;color:var(--ink);font-size:1.05em}
+.sample{font-size:.75em;color:var(--mute);background:var(--panel);border-radius:8px;padding:6px 10px;margin:12px 0 0}
+.art{background:linear-gradient(135deg,var(--c1),var(--c2));position:relative;overflow:hidden}
+.art::after{content:"";position:absolute;inset:auto -20% -40% 30%;height:120%;border-radius:50%;background:rgba(255,255,255,.14)}
+article .art{height:180px;border-radius:16px;margin:14px 0}
+article h1{margin-top:4px}
+article p{margin:0 0 14px}
+.vline{font-size:.8em;color:var(--ok);font-weight:700;margin:-4px 0 16px}
+.srcs{border-top:1px solid var(--line);margin-top:20px;padding-top:12px;font-size:.85em}
+.srcs b{display:block;margin-bottom:4px}
+.srcs ul{margin:0;padding:0;list-style:none}
+.srcs li{padding:4px 0;color:var(--mute)}
+.srcs a{color:var(--acc);font-weight:700}
+details.how{margin-top:8px;font-size:.85em}
+details.how summary{cursor:pointer;color:var(--ok);font-weight:700;padding:10px 0;min-height:44px;list-style-position:inside}
+details.how ul{margin:0;padding:10px 14px;list-style:none;background:var(--okbg);border-radius:12px}
+details.how li{padding:3px 0}
+.big{display:inline-block;background:var(--acc);color:var(--on);border-radius:99px;font-size:.72em;font-weight:800;padding:2px 9px;margin-right:6px;vertical-align:1px}
+.seek{width:100%;margin:16px 0 0;accent-color:var(--acc);height:28px}
+.times{display:flex;justify-content:space-between;font-size:.78em;color:var(--mute)}
+.q li{cursor:pointer}
+.q button{all:unset;display:flex;gap:10px;width:100%;cursor:pointer}
+.q button:focus-visible{outline:3px solid var(--acc)}
+select{font:inherit;font-size:15px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:10px;width:100%;margin-top:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.btn{border:2px solid var(--acc);background:none;color:var(--acc);border-radius:12px;min-height:50px;font-weight:700;padding:8px 12px}
+.btn.f{background:var(--acc);color:var(--on)}
+.link{background:none;border:0;color:var(--mute);text-decoration:underline;padding:10px 0;font-size:.85em}
+/* player */
+.np{text-align:center;padding:10px 0}
+.np .art{height:200px;border-radius:20px;margin:10px 0 16px}
+.np h2{min-height:2.4em}
+.prog{height:6px;background:var(--line);border-radius:6px;margin:16px 0 6px;overflow:hidden}
+.prog div{height:100%;background:var(--acc);width:0;transition:width .3s}
+.ctr{display:flex;align-items:center;justify-content:center;gap:18px;margin:14px 0}
+.ctr button{border:0;background:var(--panel);border-radius:50%;width:56px;height:56px;font-weight:800}
+.ctr .pp{width:84px;height:84px;background:var(--acc);color:var(--on);font-size:15px}
+.speeds{display:flex;gap:8px;justify-content:center}
+.speeds button{border:1px solid var(--line);background:none;border-radius:99px;min-height:44px;padding:0 16px}
+.speeds [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.q{list-style:none;padding:0;margin:18px 0 0;text-align:left}
+.q li{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:.9em}
+.q li b{color:var(--mute);width:1.4em;flex:none}
+.q li.on b,.q li.on{color:var(--acc);font-weight:700}
+/* settings / onboarding */
+.sec{margin:22px 0}
+.sec>b{display:block;margin-bottom:8px}
+.hint{color:var(--mute);font-size:.85em;margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:none;border-radius:99px;padding:8px 14px;min-height:44px;font-size:.9em}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.chip.cu{border-style:dashed}
+.chip.cu[aria-pressed=true]{border-style:solid}
+textarea,input[type=text]{width:100%;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:12px;font-size:16px}
+textarea{min-height:110px;resize:vertical}
+.add{display:flex;gap:8px;margin-top:10px}
+.add input{flex:1}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{flex:1;border:0;background:none;min-height:48px;font-weight:700}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mode{display:grid;gap:10px;margin:18px 0}
+.mode button{text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:16px;padding:16px;min-height:64px}
+.mode button b{display:block;font-size:1.05em}
+.mode button span{color:var(--mute);font-size:.85em}
+.mode button[aria-pressed=true]{border-color:var(--acc);background:var(--acc2)}
+.found{background:var(--panel);border-radius:14px;padding:12px 14px;margin-top:12px}
+.welcome{padding:30px 0 6px}
+.welcome h1{font-size:clamp(34px,9vw,42px)}
+.welcome p{color:var(--mute)}
+.priv{display:flex;gap:10px;align-items:flex-start;background:var(--okbg);color:var(--ink);border-radius:14px;padding:12px 14px;font-size:.85em;margin:16px 0}
+/* editor log */
+.log{border-bottom:1px solid var(--line);padding:14px 0}
+.st{display:inline-block;font-size:.72em;font-weight:800;border-radius:99px;padding:3px 10px;margin-bottom:6px}
+.st.p{background:var(--okbg);color:var(--ok)}.st.h{background:var(--warnbg);color:var(--warn)}.st.r{background:var(--acc2);color:var(--acc)}
+.checks{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.78em;color:var(--mute);margin-top:6px}
+.checks .x{color:var(--acc);font-weight:700}.checks .y{color:var(--ok)}
+.note{font-size:.85em;color:var(--mute)}
+.empty{background:var(--warnbg);border-radius:12px;padding:10px 12px;font-size:.85em;margin:10px 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body class="s2">
+<div id="app">
+ <div class="bar" id="bar"><div class="mark">The <span>Breakdown</span></div></div>
+ <main id="main" aria-live="polite"><p class="note">Loading your brief…</p></main>
+ <nav class="tabs" id="tabs" aria-label="Main"></nav>
+</div>
+<script>
+{
+const TOPICS=[
+ ['markets','Markets',['markets','stocks','stock','investing','investor','401k','bonds','trading','wall street','finance','retirement']],
+ ['ai','AI',['ai','artificial intelligence','machine learning','automation','software','tech','technology']],
+ ['fintech','Fintech',['fintech','payments','banking','bank','banks','insurtech','insurance','lending']],
+ ['vc','Startups & VC',['vc','venture','startup','startups','founder','founders','seed','fundraising']],
+ ['energy','Energy',['energy','oil','gas','power','electricity','grid','solar','utilities','batteries']],
+ ['health','Healthcare',['health','healthcare','hospital','hospitals','nurse','nurses','nursing','medicine','doctor','clinic','patients']],
+ ['realestate','Real estate',['real estate','housing','rent','rents','apartments','mortgage','property','homes']],
+ ['sports','NFL & NBA',['nfl','nba','football','basketball','sports']],
+ ['chips','Semiconductors',['semiconductor','semiconductors','chips','chip','hardware']],
+ ['economy','Economy & jobs',['economy','jobs','hiring','inflation','policy','fed','labor','layoffs']],
+ ['retail','Retail',['retail','shopping','ecommerce','e-commerce','stores','consumer','returns']],
+ ['travel','Travel',['travel','airline','airlines','flights','hotels','airport']],
+ ['climate','Climate',['climate','sustainability','emissions','clean energy','renewable']]
+];
+const TL=Object.fromEntries(TOPICS.map(t=>[t[0],t[1]]));
+const STD=['Two sources or a primary source','Every link opens','Numbers match the source','No copied sentences','Neutral tone'];
+let STORIES=[],EDITION=null,SAMPLE=false,STALE=false;
+async function loadEdition(){
+ try{const r=await fetch('stories.json',{cache:'no-cache'});if(!r.ok)throw 0;const d=await r.json();
+  const age=Date.now()-Date.parse(d.edition&&d.edition.built_at);
+  if(!d.sample&&!(age<H48)){STALE=true;STORIES=[];return}
+  STORIES=(d.stories||[]).filter(s=>s&&s.h&&Array.isArray(s.b)&&Array.isArray(s.src)).map(s=>({...s,tags:(s.tags||[]).filter(t=>TL[t]),p:+s.p||1}));
+  EDITION=d.edition;SAMPLE=!!d.sample;dstr=EDITION.label||dstr;
+ }catch(e){STORIES=[]}
+}
+const safeUrl=u=>/^https:\/\//i.test(u||'')?esc(u):'#';
+const COLORS=[['blue','Ocean','#1f4fd1'],['teal','Lagoon','#0f7680'],['forest','Forest','#1d7a4c'],['plum','Plum','#7b2d92'],['crimson','Crimson','#b01e3c'],['slate','Slate','#3b4a60']];
+const H48=48*3600e3;
+const K='tb_prefs',CK='tb_cache';
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let prefs=load(K,null);
+let st={view:prefs?'today':'welcome',sid:null,mode:'type',draft:'',pick:[],cust:[],found:null,ret:'today'};
+let pl={i:0,on:false,rate:prefs?.rate||1,tok:0};
+const now=new Date();
+let dstr=now.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'});
+const dkey=`${now.getFullYear()}-${now.getMonth()+1}-${now.getDate()}`;
+
+// two-day cache on this device
+function cache(){let c=load(CK,[]).filter(e=>Date.now()-e.savedAt<H48);if(!c.some(e=>e.date===dkey))c.push({date:dkey,savedAt:Date.now()});save(CK,c);return c}
+
+function parse(text){
+ const t=' '+text.toLowerCase()+' ',found=new Set(),cust=[];
+ for(const [id,,kw] of TOPICS)if(kw.some(k=>new RegExp('\\b'+k.replace(/[-]/g,'\\-')+'\\b').test(t)))found.add(id);
+ for(let piece of text.split(/[,;.\n]|\band\b|\bplus\b/i)){
+  let p=piece.trim().toLowerCase();
+  for(let i=0;i<4;i++)p=p.replace(/^(i\s*(am|'m|’m)|i|also|really|mostly|anything (on|about)|news (on|about)|a|an|the|work(ing)? (in|on|at)|interested in|into|like|love|follow|care about|want|read about|my job is in)\s+/,'');
+  p=p.replace(/[^a-z0-9 &+-]/g,'').trim();
+  if(p.length<3||p.length>28||p.split(' ').length>4)continue;
+  if(TOPICS.some(([,,kw])=>kw.some(k=>new RegExp('\\b'+k+'\\b').test(p))))continue;
+  if(!cust.includes(p))cust.push(p);
+ }
+ return {topics:[...found],cust:cust.slice(0,5)};
+}
+function score(s){
+ let n=0;for(const t of s.tags)if(prefs.topics.includes(t))n+=3;
+ const txt=(s.h+' '+s.d+' '+s.b.join(' ')).toLowerCase();
+ for(const c of prefs.cust)for(const w of c.split(' '))if(w.length>3&&txt.includes(w.replace(/s$/,'')))n+=2;
+ return n;
+}
+// Most important first: among stories that match you, rank by how big the news is.
+// If too few match, add "outside the box" picks from other topics, biggest first.
+function edition(){
+ const xs=STORIES.map(s=>({s,n:score(s)}));
+ const mine=xs.filter(x=>x.n>0).sort((a,b)=>b.s.p-a.s.p||b.n-a.n).map(x=>x.s);
+ // biggest story first, then the top story for each of your other topics, then the next biggest
+ const main=mine.slice(0,1);
+ for(const t of [...prefs.topics].sort((x,y)=>(mine.find(s=>s.tags.includes(y))?.p||0)-(mine.find(s=>s.tags.includes(x))?.p||0))){if(main.length>=5)break;if(main.some(s=>s.tags.includes(t)))continue;const x=mine.find(s=>s.tags.includes(t)&&!main.includes(s));if(x)main.push(x)}
+ for(const x of mine){if(main.length>=5)break;if(!main.includes(x))main.push(x)}
+ main.sort((x,y)=>y.p-x.p);
+ const fill=main.length>=4?[]:xs.filter(x=>x.n===0).sort((a,b)=>b.s.p-a.s.p).map(x=>x.s).slice(0,4-main.length);
+ const extra=[];
+ if(prefs.more)for(const t of prefs.topics){const x=mine.find(s=>s.tags.includes(t)&&!main.includes(s)&&!extra.includes(s));if(x)extra.push(x)}
+ const kind={};fill.forEach(s=>kind[s.id]='fill');extra.forEach(s=>kind[s.id]='extra');
+ return {list:main.concat(fill,extra),kind,filled:fill.length};
+}
+function custMiss(){
+ return prefs.cust.filter(c=>!STORIES.some(s=>{const t=(s.h+' '+s.b.join(' ')).toLowerCase();return c.split(' ').some(w=>w.length>3&&t.includes(w.replace(/s$/,'')))}));
+}
+const words=s=>(s.h+' '+s.b.join(' ')).split(/\s+/).length;
+const mins=l=>Math.max(1,Math.round(l.reduce((a,s)=>a+words(s),0)/(160*pl.rate)));
+const kick=s=>esc(TL[s.tags.find(t=>prefs?.topics.includes(t))||s.tags[0]]||'Top story');
+
+const ICON={today:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',
+ listen:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/></svg>',
+ brief:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>'};
+
+function tabs(){
+ const on=st.view==='story'?'today':st.view;
+ $('#tabs').innerHTML=prefs?[['today','Today'],['listen','Listen'],['brief','My brief']].map(([v,l])=>`<button data-go="${v}" ${on===v?'aria-current="page"':''}>${ICON[v]}${l}</button>`).join(''):'';
+}
+function bar(back){
+ $('#bar').innerHTML=back?`<button class="back" data-go="${back}">‹ Back</button><div class="mark" style="font-size:17px">The <span>Breakdown</span></div>`:`<div class="mark">The <span>Breakdown</span></div>`;
+}
+const ready=()=>'6:00 AM';
+
+const V={
+welcome(){bar();return `<div class="welcome"><h1>Your news, broken down for the ride in.</h1><p>4 to 5 stories each morning on what you care about. Every one is source-checked before you see it.</p></div>
+ <b>How do you want to set it up?</b>
+ <div class="mode">
+  <button data-mode="type" aria-pressed="${st.mode==='type'}"><b>Tell us in your own words</b><span>One or two sentences about your work and interests</span></button>
+  <button data-mode="tap" aria-pressed="${st.mode==='tap'}"><b>Pick from topics</b><span>Tap popular topics and add your own</span></button>
+ </div>
+ ${st.mode==='type'?`<label for="about" class="hint">For example: "I work in commercial real estate in Dallas, follow the NBA, and I'm into semiconductors."</label>
+  <textarea id="about" placeholder="Tell us what you do and what you follow">${esc(st.draft)}</textarea>
+  <div class="row2" style="grid-template-columns:1fr"><button class="btn" data-act="read">Find my topics</button></div>
+  ${st.found?`<div class="found"><b>Here's what we picked up</b><p class="hint" style="margin:4px 0 10px">Tap to remove anything that's off.</p>${chipsHTML()}</div>`:''}`
+ :`<div class="sec">${chipsHTML(true)}${addHTML()}</div>`}
+ <div class="priv"><span>No account, no email. Your answers stay on this phone, and the app never sends them anywhere.</span></div>
+ <button class="btn f" style="width:100%;${st.pick.length+st.cust.length?'':'opacity:.5'}" data-act="start" ${st.pick.length+st.cust.length?'':'disabled'}>Build my Breakdown</button>`},
+
+today(){bar();const e=edition(),c=cache();const miss=custMiss();
+ if(!e.list.length)return `<h1>Good morning</h1><p class="date">${esc(dstr)}</p><div class="found"><b>Today's Breakdown isn't ready yet</b><p class="note" style="margin:6px 0 0">${STALE?'The last edition is more than two days old, so it was cleared from this phone.':'A new edition is ready by 6:00 AM Central each morning.'} Check back soon.</p></div>`;
+ return `<h1>Good morning</h1><p class="date">${esc(dstr)} · Ready at ${ready()}</p>
+ <button class="listen" data-go="listen"><i></i><span><b>Listen to today's Breakdown</b><small>${e.list.length} stories · about ${mins(e.list)} min</small></span></button>
+ ${miss.length?`<div class="empty">Nothing on ${miss.map(m=>'"'+esc(m)+'"').join(', ')} passed the checks today.${e.filled?' We added a few stories from outside your topics.':''}</div>`:''}
+ ${e.list.map((s,i)=>`<button class="story ${i?'':'lead'}" data-story="${s.id}"><div class="k">${e.kind[s.id]==='fill'?'Outside the box':e.kind[s.id]==='extra'?'One more · '+kick(s):(i===0?'Top story · ':'')+kick(s)}</div><h2>${s.big&&!e.kind[s.id]?'<span class="big">Big news</span>':''}${esc(s.h)}</h2><p>${esc(s.d)}</p><div class="meta"><span class="ok">✓ ${esc(s.check)}</span><span>Verified ${s.time} CT</span></div></button>`).join('')}
+ <div class="done"><b>You're caught up</b>Next Breakdown tomorrow at ${ready()}</div>
+ ${SAMPLE?'<p class="sample">Sample edition: these stories are made up. Real stories start after the first morning run.</p>':`<p class="sample">Edition built ${esc(EDITION?.locked||'')} · ${STORIES.length} checked stories today</p>`}`},
+
+story(){const s=STORIES.find(x=>x.id===st.sid);if(!s){st.view='today';return V.today()}bar(st.ret);const e=edition().list,i=e.indexOf(s),nx=e[i+1];
+ return `<article><div class="story" style="border:0;padding:12px 0 0"><div class="k">${kick(s)}</div></div><h1 style="font-size:clamp(26px,7vw,32px)">${esc(s.h)}</h1>
+ <p class="date">${esc(s.d)}</p><p class="vline">✓ ${esc(s.check)} · Verified ${s.time} CT</p>${s.b.map(p=>`<p>${esc(p)}</p>`).join('')}
+ <div class="srcs"><b>Sources</b><ul>${s.src.map(x=>`<li>${x.t==='Primary'?'Primary':'Independent'}: <a href="${safeUrl(x.u)}" target="_blank" rel="noopener noreferrer">${esc(x.n)}</a></li>`).join('')}</ul>
+ <details class="how"><summary>How we checked this</summary><ul>${STD.map(c=>`<li>✓ ${c}</li>`).join('')}<li>Passed the chief editor at ${s.time} CT, ${esc(dstr)}</li></ul></details></div>
+ <div class="row2"><button class="btn" data-listen="${s.id}">Listen</button>${nx?`<button class="btn f" data-story="${nx.id}">Next story</button>`:`<button class="btn f" data-go="today">Done</button>`}</div>
+</article>`},
+
+listen(){bar();const l=edition().list;if(!l.length)return `<h1>Listen</h1><p class="note">Today's Breakdown isn't ready yet.</p>`;const q=queue();const cur=q[Math.min(pl.i,q.length-1)];const sIdx=cur?cur.s:0;
+ const ok='speechSynthesis' in window;const c=cache();const T=q.at(-1).end;
+ const exp=new Date(Math.min(...c.map(e=>e.savedAt))+H48);const vs=voices();const cv=pickVoice();
+ return `<div class="np" style="padding-top:22px">
+ <p class="date" style="margin:0">${sIdx<0?'Intro':'Story '+(sIdx+1)+' of '+l.length}</p>
+ <h2>${esc(sIdx<0?'Your Breakdown for '+dstr:l[sIdx].h)}</h2>
+ <input type="range" class="seek" id="seek" min="0" max="${Math.round(T)}" step="1" value="${Math.round(q[pl.i]?.start||0)}" aria-label="Move through today's Breakdown">
+ <div class="times"><span id="el">${mmss(q[pl.i]?.start||0)}</span><span>${mmss(T)}</span></div>
+ <div class="ctr"><button data-act="prev" aria-label="Previous story">‹‹</button><button class="pp" data-act="play">${pl.on?'Pause':'Play'}</button><button data-act="next" aria-label="Next story">››</button></div>
+ <div class="speeds">${[1,1.25,1.5].map(r=>`<button data-rate="${r}" aria-pressed="${pl.rate===r}">${r}x</button>`).join('')}</div>
+ ${ok?(vs.length?`<label class="hint" style="display:block;margin:14px 0 0;text-align:left" for="voice">Voice</label><select id="voice" style="margin-top:4px">${vs.map(v=>`<option value="${esc(v.name)}" ${cv&&v.name===cv.name?'selected':''}>${esc(v.name)}</option>`).join('')}</select>`:''):'<div class="empty">This browser can\'t read aloud. The full app plays recorded audio instead.</div>'}
+ <ol class="q">${l.map((s,i)=>`<li class="${i===sIdx?'on':''}"><button data-play="${i}"><b>${i+1}</b><span>${esc(s.h)}</span></button></li>`).join('')}</ol>
+ <p class="note" style="margin-top:14px">Tap any story to start it. The prototype uses the best voice your device has, which can still sound robotic. The full app would use studio-quality AI voices recorded once per story. Saved on this phone until ${esc(exp.toLocaleString(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'}))}, then deleted.</p></div>`},
+
+brief(){bar();st.pick=[...prefs.topics];st.cust=[...prefs.cust];const c=cache();
+ return `<h1>My brief</h1><p class="date">Saved on this phone only</p>
+ <div class="sec"><b>Topics</b><p class="hint">Tap to turn on or off. Custom topics have a dashed outline.</p>${chipsHTML(true)}${addHTML()}</div>
+ <div class="sec"><b>Want more stories?</b><p class="hint">Your Breakdown stays at 4 to 5 stories. Turn this on to add one extra story for each of your topics, when a good one passed the checks.</p><div class="seg"><button data-more="0" aria-pressed="${!prefs.more}">Just the Breakdown</button><button data-more="1" aria-pressed="${!!prefs.more}">One more per topic</button></div></div>
+ <div class="sec"><b>Color</b><p class="hint">Pick the accent color for your Breakdown.</p><div class="swatches">${COLORS.map(([id,l,c])=>`<button class="sw" data-color="${id}" aria-pressed="${(prefs.color||'blue')===id}"><i style="background:${c}"></i>${l}</button>`).join('')}</div></div>
+ <div class="sec"><b>Text size</b><div class="seg">${[['1','A','16px'],['2','A','19px'],['3','A','23px']].map(([v,l,f])=>`<button data-size="${v}" style="font-size:${f}" aria-pressed="${String(prefs.size||2)===v}">${l}</button>`).join('')}</div></div>
+ <div class="sec"><b>On this phone</b><p class="hint">${c.length} edition${c.length>1?'s':''} saved. Editions and audio are deleted after 48 hours. No account, no tracking.</p><button class="btn" style="width:100%;border-color:var(--mute);color:var(--mute)" data-act="reset">Clear everything</button></div>`}
+};
+
+function chipsHTML(all){
+ const ids=all?TOPICS.map(t=>t[0]):st.pick;
+ return `<div class="chips">${ids.map(id=>`<button class="chip" data-t="${id}" aria-pressed="${st.pick.includes(id)}">${esc(TL[id])}</button>`).join('')}${st.cust.map((c,i)=>`<button class="chip cu" data-c="${i}" aria-pressed="true" aria-label="Remove custom topic ${esc(c)}">${esc(c)} ✕</button>`).join('')}</div>`;
+}
+function addHTML(){return `<div class="add"><input type="text" id="custom" placeholder="Add your own, like &quot;semiconductors&quot;" maxlength="28"><button class="btn" data-act="add">Add</button></div>`}
+
+function queue(){
+ const l=edition().list,q=[{s:-1,t:`Good morning. Here's your Breakdown for ${dstr}.`}];
+ l.forEach((s,i)=>{q.push({s:i,t:`${i?'Next up. ':''}${s.h}.`});s.b.forEach(t=>q.push({s:i,t}));q.push({s:i,t:`That comes from ${s.src.map(x=>x.n).join(' and ')}.`})});
+ q.push({s:l.length-1,t:"And that's your Breakdown. You're caught up."});
+ let t=0;for(const x of q){x.start=t;x.dur=x.t.split(/\s+/).length/(2.6*pl.rate)+.4;t+=x.dur;x.end=t}
+ return q;
+}
+const mmss=v=>{v=Math.max(0,Math.round(v));return Math.floor(v/60)+':'+String(v%60).padStart(2,'0')};
+function voices(){try{return speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang))}catch(e){return[]}}
+function pickVoice(){
+ const vs=voices();if(!vs.length)return null;
+ const mine=prefs?.voice&&vs.find(v=>v.name===prefs.voice);if(mine)return mine;
+ const r=v=>{const n=v.name.toLowerCase();return(/natural|neural|premium|enhanced|siri/.test(n)?10:0)+(/ava|aria|jenny|samantha|google us english|zoe|evan|nathan/.test(n)?5:0)+(v.lang==='en-US'?2:0)-(/compact|espeak/.test(n)?8:0)};
+ return [...vs].sort((a,b)=>r(b)-r(a))[0];
+}
+let tick=null;
+function track(){clearInterval(tick);const q=queue(),x=q[pl.i];if(!x)return;const t0=Date.now();
+ tick=setInterval(()=>{if(!pl.on){clearInterval(tick);return}const v=x.start+Math.min(x.dur,(Date.now()-t0)/1000);const s=document.getElementById('seek'),el=document.getElementById('el');if(s&&!s.matches(':active'))s.value=Math.round(v);if(el)el.textContent=mmss(v)},500)}
+function speak(){
+ if(!('speechSynthesis' in window))return;
+ const q=queue(),tok=++pl.tok;speechSynthesis.cancel();
+ if(pl.i>=q.length){pl.on=false;pl.i=0;render();return}
+ const u=new SpeechSynthesisUtterance(q[pl.i].t);u.rate=pl.rate*.95;u.pitch=1;const v=pickVoice();if(v)u.voice=v;track();
+ u.onend=()=>{if(tok!==pl.tok||!pl.on)return;pl.i++;if(st.view==='listen')render();speak()};
+ speechSynthesis.speak(u);
+}
+function jump(d){const q=queue(),cur=q[Math.min(pl.i,q.length-1)].s,tgt=Math.max(-1,cur+d);let j=q.findIndex(x=>x.s===tgt);if(j<0)j=d>0?q.length-1:0;pl.i=j;if(pl.on)speak();render()}
+function stop(){pl.on=false;pl.tok++;try{speechSynthesis.cancel()}catch(e){}}
+
+function render(){
+ document.body.className='s'+(prefs?.size||2)+' c-'+(prefs?.color||'blue');
+ if(!prefs&&st.view!=='welcome')st.view='welcome';
+ $('#main').innerHTML=V[st.view]();tabs();
+ window.claude?.hot?.snapshot?.(()=>({view:st.view,sid:st.sid,draft:st.draft,mode:st.mode}));
+}
+function go(v){st.view=v;window.scrollTo(0,0);render()}
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.go){if(d.go==='listen'&&!pl.on)pl.i=pl.i||0;go(d.go);return}
+ if(d.story){st.ret=st.view==='story'?st.ret:st.view;st.sid=d.story;go('story');return}
+ if(d.mode){st.mode=d.mode;render();return}
+ if(d.t){const i=st.pick.indexOf(d.t);i<0?st.pick.push(d.t):st.pick.splice(i,1);if(prefs){prefs.topics=[...st.pick];save(K,prefs)}render();return}
+ if(d.c){st.cust.splice(+d.c,1);if(prefs){prefs.cust=[...st.cust];save(K,prefs)}render();return}
+ if(d.color){prefs.color=d.color;save(K,prefs);render();return}
+ if(d.more){prefs.more=d.more==='1';save(K,prefs);render();return}
+ if(d.play){pl.i=queue().findIndex(x=>x.s===+d.play);pl.on=true;render();speak();return}
+ if(d.size){prefs.size=+d.size;save(K,prefs);render();return}
+ if(d.rate){pl.rate=+d.rate;if(prefs){prefs.rate=pl.rate;save(K,prefs)}if(pl.on)speak();render();return}
+ if(d.listen){const l=edition().list,idx=l.findIndex(s=>s.id===d.listen);pl.i=queue().findIndex(x=>x.s===idx);pl.on=true;go('listen');speak();return}
+ const a=d.act;
+ if(a==='read'){st.draft=$('#about').value;const r=parse(st.draft);st.found=true;st.pick=r.topics;st.cust=r.cust;render();return}
+ if(a==='add'){const v=$('#custom').value.trim().toLowerCase().replace(/[^a-z0-9 &+-]/g,'');if(v&&!st.cust.includes(v)&&st.cust.length<8){st.cust.push(v);if(prefs){prefs.cust=[...st.cust];save(K,prefs)}}render();return}
+ if(a==='start'){if(!st.pick.length&&!st.cust.length)return;prefs={topics:[...st.pick],cust:[...st.cust],size:2,rate:1,more:false};save(K,prefs);cache();go('today');return}
+ if(a==='play'){if(pl.on){stop();render()}else{pl.on=true;render();speak()}return}
+ if(a==='next'){jump(1);return}
+ if(a==='prev'){jump(-1);return}
+ if(a==='report'){$('#rep').hidden=false;b.hidden=true;return}
+ if(a==='reset'){stop();try{localStorage.removeItem(K);localStorage.removeItem(CK)}catch(x){}prefs=null;st={view:'welcome',sid:null,mode:'type',draft:'',pick:[],cust:[],found:null,ret:'today'};pl.i=0;go('welcome');return}
+});
+document.addEventListener('input',e=>{if(e.target.id==='about')st.draft=e.target.value;if(e.target.id==='seek'){const el=document.getElementById('el');if(el)el.textContent=mmss(+e.target.value)}});
+document.addEventListener('change',e=>{
+ if(e.target.id==='seek'){const q=queue(),v=+e.target.value;let j=q.findIndex(x=>x.end>v);if(j<0)j=q.length-1;pl.i=j;if(pl.on)speak();render()}
+ if(e.target.id==='voice'){prefs.voice=e.target.value;save(K,prefs);if(pl.on)speak()}
+});
+try{speechSynthesis.onvoiceschanged=()=>{if(st.view==='listen')render()}}catch(e){}
+document.addEventListener('keydown',e=>{if(e.target.id==='custom'&&e.key==='Enter'){e.preventDefault();document.querySelector('[data-act=add]').click()}});
+document.addEventListener('claude:export',e=>e.detail?.setRows?.('#main',STORIES.map(s=>({Topic:s.tags.map(t=>TL[t]).join(', '),Headline:s.h,Breakdown:s.b.join(' '),Check:s.check,Verified:s.time+' CT',Sources:s.src.map(x=>x.n).join('; ')}))));
+
+const start=async d=>{await loadEdition();if(d&&d.view&&V[d.view]&&(prefs||d.view==='welcome')){st.view=d.view;st.sid=d.sid;st.draft=d.draft||'';st.mode=d.mode||'type'}if(prefs)cache();if(st.view==='story'&&!STORIES.some(s=>s.id===st.sid))st.view='today';render()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
