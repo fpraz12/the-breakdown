@@ -313,7 +313,7 @@ welcome(){bar();return `<div class="welcome"><h1>Your news, broken down for the 
 today(){bar();const e=edition(),c=cache();const miss=custMiss();
  if(!e.list.length)return `<h1>Good morning</h1><p class="date">${esc(dstr)}</p><div class="found"><b>Today's Breakdown isn't ready yet</b><p class="note" style="margin:6px 0 0">${STALE?'The last edition is more than two days old, so it was cleared from this phone.':'A new edition is ready by 6:00 AM Central each morning.'} Check back soon.</p></div>`;
  return `<h1>Good morning</h1><p class="date">${esc(dstr)} · Ready at ${ready()}</p>
- <button class="listen" data-go="listen"><i></i><span><b>Listen to today's Breakdown</b><small>${e.list.length} stories · about ${mins(e.list)} min</small></span></button>
+ <button class="listen" data-go="listen" data-start="1"><i></i><span><b>Listen to today's Breakdown</b><small>${e.list.length} stories · about ${recorded()?Math.max(1,Math.round(queue().at(-1).end/60)):mins(e.list)} min</small></span></button>
  ${(()=>{const all=[...topicMiss(),...miss.map(m=>'"'+m+'"')];return all.length?`<div class="empty">No stories on ${esc(all.join(', '))} passed our source checks today, so we don't show any rather than guess.${e.filled?' We added a few stories from outside your topics instead.':''}</div>`:''})()}
  ${e.list.map((s,i)=>`<button class="story ${i?'':'lead'}" data-story="${s.id}"><div class="k">${e.kind[s.id]==='fill'?'Outside the box':e.kind[s.id]==='extra'?'One more · '+kick(s):(i===0?'Top story · ':'')+kick(s)}</div><h2>${s.big&&!e.kind[s.id]?'<span class="big">Big news</span>':''}${esc(s.h)}</h2><p>${esc(s.d)}</p><div class="meta"><span class="ok">✓ ${esc(s.check)}</span><span>Verified ${s.time} CT</span></div></button>`).join('')}
  <div class="done"><b>You're caught up</b>Next Breakdown tomorrow at ${ready()}</div>
@@ -333,8 +333,8 @@ listen(){bar();const l=edition().list;if(!l.length)return `<h1>Listen</h1><p cla
  return `<div class="np" style="padding-top:22px">
  <p class="date" style="margin:0">${sIdx<0?'Intro':'Story '+(sIdx+1)+' of '+l.length}</p>
  <h2>${esc(sIdx<0?'Your Breakdown for '+dstr:l[sIdx].h)}</h2>
- <input type="range" class="seek" id="seek" min="0" max="${Math.round(T)}" step="1" value="${Math.round(q[pl.i]?.start||0)}" aria-label="Move through today's Breakdown">
- <div class="times"><span id="el">${mmss(q[pl.i]?.start||0)}</span><span>${mmss(T)}</span></div>
+ <input type="range" class="seek" id="seek" min="0" max="${Math.round(T)}" step="1" value="${Math.round((q[pl.i]?.start||0)+(pl.off||0))}" aria-label="Move through today's Breakdown">
+ <div class="times"><span id="el">${mmss((q[pl.i]?.start||0)+(pl.off||0))}</span><span>${mmss(T)}</span></div>
  <div class="ctr"><button data-act="prev" aria-label="Previous story">‹‹</button><button class="pp" data-act="play">${pl.on?'Pause':'Play'}</button><button data-act="next" aria-label="Next story">››</button></div>
  <div class="speeds">${[1,1.25,1.5].map(r=>`<button data-rate="${r}" aria-pressed="${pl.rate===r}">${r}x</button>`).join('')}</div>
  ${recorded()?`<div class="found" style="text-align:left"><b>Read by The Breakdown's AI voice</b><p class="note" style="margin:4px 0 6px">Recorded this morning with a free, natural-sounding AI voice.</p><button class="link" data-phonevoice="1">Use my phone's voice instead</button></div>`:AUDIO&&prefs?.phoneVoice?`<button class="link" data-phonevoice="0">Switch back to The Breakdown's AI voice</button>`:''}
@@ -428,7 +428,7 @@ function go(v){st.lastAdd=[];if(v!==st.view)st.sugg=[];st.view=v;window.scrollTo
 
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
- if(d.go){if(d.go==='listen'&&!pl.on)pl.i=pl.i||0;go(d.go);return}
+ if(d.go){if(d.go==='listen'&&!pl.on)pl.i=pl.i||0;go(d.go);if(d.start&&!pl.on){pl.on=true;render();speak(pl.off||0)}return}
  if(d.story){st.ret=st.view==='story'?st.ret:st.view;st.sid=d.story;go('story');return}
  if(d.mode){st.mode=d.mode;render();return}
  if(d.sadd){const [i,id]=d.sadd.split(':');if(!st.pick.includes(id))st.pick.push(id);st.sugg.splice(+i,1);st.lastAdd=[TL[id]];savePicks();render();return}
