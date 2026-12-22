@@ -72,3 +72,10 @@ the app shows "Today's Breakdown isn't ready yet" instead of old news.
   `BREAKDOWN_MAX_STORIES` (default 20), `BREAKDOWN_WRITER_MODEL`, `BREAKDOWN_EDITOR_MODEL`,
   `BREAKDOWN_PROVIDER` (`groq` or `anthropic`).
 - Check which feeds work: `python pipeline/refresh.py --collect` (no key needed).
+
+## Audio
+
+Each build records the edition with **Kokoro**, a free open-source AI voice (Apache 2.0), on the GitHub runner. No paid service is used.
+The MP3s go into `web/audio/` inside the published site only; they are never committed, so the site holds just the current edition.
+Listeners can switch to their phone's own voice in the Listen tab, and the app falls back to it if a recording is missing.
+Change the voice with a repository variable `BREAKDOWN_VOICE` (for example `af_heart`, `af_bella`, `am_michael`).

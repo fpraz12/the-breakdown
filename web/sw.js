@@ -1,5 +1,5 @@
 // The Breakdown service worker: works offline, and never keeps news longer than 48 hours.
-const SHELL = 'bd-shell-v1', NEWS = 'bd-news';
+const SHELL = 'bd-shell-v2', NEWS = 'bd-news';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png'];
 const MAX_AGE = 48 * 3600 * 1000;
 
@@ -19,6 +19,8 @@ async function purgeOld() {
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  // Audio is streamed and left to the browser's own short-lived cache, never kept by the app.
+  if (url.pathname.includes('/audio/')) return;
   if (url.pathname.endsWith('/stories.json')) {
     e.respondWith((async () => {
       const c = await caches.open(NEWS);

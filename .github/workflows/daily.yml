@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}        # "Run workflow" button for a manual run
   push:
     branches: [main]
-    paths: ["web/**"]          # redeploy the app when its files change
+    paths: ["web/**", "pipeline/voice.py", ".github/workflows/**"]  # redeploy when the app changes
 
 permissions:
   contents: write
@@ -50,6 +50,27 @@ jobs:
           git add web/stories.json
           git commit -m "Edition $(date -u +%F)" || echo "No change"
           git push
+
+      # Free AI voice (Kokoro, open source). Records the current edition into web/audio/.
+      # Audio is never committed; each build records only that day's stories.
+      - name: Cache the voice model
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/pip
+          key: kokoro-v1
+
+      - name: Record the audio
+        continue-on-error: true   # if this fails, the app falls back to the phone's own voice
+        timeout-minutes: 40
+        env:
+          BREAKDOWN_VOICE: ${{ vars.BREAKDOWN_VOICE || 'af_heart' }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng ffmpeg > /dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch "kokoro>=0.9.4" soundfile
+          python pipeline/voice.py
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
