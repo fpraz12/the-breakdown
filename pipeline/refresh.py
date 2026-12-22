@@ -362,7 +362,8 @@ to work. Turn the sources into a short storytelling breakdown.
 - Headline under 80 characters, sentence case, no clickbait. Dek: one sentence.
 - Exactly 3 short paragraphs, 120 to 180 words in total. Open with a concrete scene or the plain
   fact, then what happened and why, then what comes next.
-- In facts, list each number, name and date you used, with the source id it came from.
+- In facts, list each number, name and date you used, with the source id it came from. Never put
+  source ids like (i12) in the headline, dek or paragraphs.
 {UNTRUSTED}"""
 
 WRITE_SCHEMA = {
@@ -516,7 +517,14 @@ def build(client, items: list[dict]) -> tuple[list[dict], list[dict]]:
         if not ok:
             held.append({"h": p["event"], "why": label})
             continue
-        group = sorted(group, key=lambda i: (i["kind"] != "primary", i["source"]))[:3]
+        one_per_site = {}
+        for i in sorted(group, key=lambda i: (i["kind"] != "primary", i["source"])):
+            one_per_site.setdefault(i["site"], i)
+        group = list(one_per_site.values())[:3]
+        ok, label = passes_source_rule(group)
+        if not ok:
+            held.append({"h": p["event"], "why": label})
+            continue
         texts, links_ok = {}, True
         for i in group:
             status, body = fetch(i["link"])
@@ -562,7 +570,7 @@ def build(client, items: list[dict]) -> tuple[list[dict], list[dict]]:
             "big": bool(p["big"]),
             "h": draft["headline"].strip(),
             "d": draft["dek"].strip(),
-            "b": [x.strip() for x in draft["paragraphs"]],
+            "b": [re.sub(r"\s*\((?:i\d+[,; ]*)+\)", "", x).strip() for x in draft["paragraphs"]],
             "check": label,
             "time": now.strftime("%-I:%M %p"),
             "verified_at": now.isoformat(timespec="minutes"),
