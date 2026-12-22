@@ -49,8 +49,8 @@ calls = {"writer": 0, "editor": 0}
 
 def fake_groq(model, system, user, schema):
     if "assignment desk" in system:
-        ids = {line.split("|")[1] + line.split("|")[2]: line.split("|")[0]
-               for line in user.splitlines() if line.startswith("i") and line.count("|") >= 2}
+        ids = {line.split("|")[1]: line.split("|")[0]
+               for line in user.splitlines() if line.startswith("i") and "|" in line}
         pick = lambda word: [v for k, v in ids.items() if word in k]
         return {"stories": [
             {"event": "PayLink payments outage", "item_ids": pick("outage") + pick("Card payments"), "topics": ["fintech", "retail"], "importance": 9, "big": True},

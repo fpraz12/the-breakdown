@@ -60,7 +60,7 @@ MAX_STORIES = int(os.environ.get("BREAKDOWN_MAX_STORIES") or 15)
 TPM = int(os.environ.get("BREAKDOWN_TPM") or 7000)  # free tier allows 8,000 tokens a minute per model; stay under it
 SOURCE_CHARS = int(os.environ.get("BREAKDOWN_SOURCE_CHARS") or 2500)  # per source, keeps within free daily tokens
 MIN_GAP = float(os.environ.get("BREAKDOWN_MIN_GAP") or 7)  # seconds between calls to one model (free tier ~10/min)
-MAX_HEADLINES = int(os.environ.get("BREAKDOWN_MAX_HEADLINES") or 170)
+MAX_HEADLINES = int(os.environ.get("BREAKDOWN_MAX_HEADLINES") or 140)
 HOURS = int(os.environ.get("BREAKDOWN_HOURS") or 36)
 UA = "TheBreakdown/1.0 (daily news digest)"
 # Models that accept the server-side refusal fallback ("default" routing).
@@ -245,7 +245,7 @@ def groq_call(model: str, system: str, user: str, schema: dict) -> dict:
     if not key:
         raise SystemExit("GROQ_API_KEY is not set")
     sys_text = system + "\n\nReply with one JSON object only, matching this JSON schema:\n" + json.dumps(schema)
-    prompt_tokens = (len(sys_text) + len(user)) // 3 + 50  # rough, on the safe side
+    prompt_tokens = int((len(sys_text) + len(user)) / 3.4) + 60  # rough, on the safe side
     max_out = max(800, min(3000, TPM - prompt_tokens - 200))
     if prompt_tokens + max_out > TPM:
         raise StepFailed(f"request too big for the free tier ({prompt_tokens} tokens)")
@@ -436,7 +436,13 @@ def copied(draft: str, sources: list[str], n: int = 10) -> str | None:
 # ---------------------------------------------------------------- the run
 
 def headlines_block(items: list[dict]) -> str:
-    rows = [f'{i["id"]}|{i["source"]}|{i["title"][:110]}' for i in items[:MAX_HEADLINES]]
+    # Spread across feeds so one busy feed can't crowd out the rest.
+    per_feed, picked = {}, []
+    for i in items:
+        if per_feed.get(i["source"], 0) < 10:
+            per_feed[i["source"]] = per_feed.get(i["source"], 0) + 1
+            picked.append(i)
+    rows = [f'{i["id"]}|{i["title"][:95]}' for i in picked[:MAX_HEADLINES]]
     return "<headlines>\n" + "\n".join(rows) + "\n</headlines>"
 
 
@@ -453,7 +459,7 @@ def build(client, items: list[dict]) -> tuple[list[dict], list[dict]]:
     allowed = ", ".join(f"{k} ({v})" for k, v in TOPIC_NAMES.items())
     picks = ask_json(client, PICK_SYSTEM,
                      f"Allowed topics: {allowed}\n\n{headlines_block(items)}\n\n"
-                     "Each line is id|source|headline. Return up to 30 stories, most important first. "
+                     "Each line is id|headline. Return up to 30 stories, most important first. "
                      "Keep event to a few words.", PICK_SCHEMA, effort="medium")["stories"]
     picks.sort(key=lambda p: -p["importance"])
     published, held = [], []
