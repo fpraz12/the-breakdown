@@ -1,30 +1,317 @@
 {
-  "_note": "kind=outlet: a newsroom with its own reporting. kind=primary: the original record (government, regulator, league). Two outlets from different domains, or one primary source, are needed before a story can run. A feed that fails is skipped and logged.",
-  "feeds": [
-    {"name": "NPR", "url": "https://feeds.npr.org/1001/rss.xml", "kind": "outlet"},
-    {"name": "NPR Business", "url": "https://feeds.npr.org/1006/rss.xml", "kind": "outlet"},
-    {"name": "NPR Health", "url": "https://feeds.npr.org/1128/rss.xml", "kind": "outlet"},
-    {"name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "kind": "outlet"},
-    {"name": "BBC Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "kind": "outlet"},
-    {"name": "The Guardian US", "url": "https://www.theguardian.com/us-news/rss", "kind": "outlet"},
-    {"name": "The Guardian Business", "url": "https://www.theguardian.com/business/rss", "kind": "outlet"},
-    {"name": "The Guardian Technology", "url": "https://www.theguardian.com/technology/rss", "kind": "outlet"},
-    {"name": "The Guardian Environment", "url": "https://www.theguardian.com/environment/rss", "kind": "outlet"},
-    {"name": "CNBC Top News", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "kind": "outlet"},
-    {"name": "CNBC Finance", "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html", "kind": "outlet"},
-    {"name": "CNBC Technology", "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html", "kind": "outlet"},
-    {"name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories", "kind": "outlet"},
-    {"name": "TechCrunch", "url": "https://techcrunch.com/feed/", "kind": "outlet"},
-    {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "kind": "outlet"},
-    {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "kind": "outlet"},
-    {"name": "ESPN NFL", "url": "https://www.espn.com/espn/rss/nfl/news", "kind": "outlet"},
-    {"name": "ESPN NBA", "url": "https://www.espn.com/espn/rss/nba/news", "kind": "outlet"},
-    {"name": "CBS Sports NFL", "url": "https://www.cbssports.com/rss/headlines/nfl/", "kind": "outlet"},
-    {"name": "CBS Sports NBA", "url": "https://www.cbssports.com/rss/headlines/nba/", "kind": "outlet"},
-    {"name": "Federal Reserve", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "kind": "primary"},
-    {"name": "SEC", "url": "https://www.sec.gov/news/pressreleases.rss", "kind": "primary"},
-    {"name": "Bureau of Labor Statistics", "url": "https://www.bls.gov/feed/bls_latest.rss", "kind": "primary"},
-    {"name": "U.S. Energy Information Administration", "url": "https://www.eia.gov/rss/todayinenergy.xml", "kind": "primary"},
-    {"name": "FDA", "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml", "kind": "primary"}
-  ]
+ "_note": "kind=outlet: a newsroom with its own reporting. kind=primary: the original record (government, regulator, league). Two outlets from different domains, or one primary source, are needed before a story can run. A feed that fails is skipped and logged. group=biz or world: headlines are ranked in two batches so more stories fit the free AI's per-minute limit.",
+ "feeds": [
+  {
+   "name": "NPR",
+   "url": "https://feeds.npr.org/1001/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "NPR Business",
+   "url": "https://feeds.npr.org/1006/rss.xml",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "NPR Health",
+   "url": "https://feeds.npr.org/1128/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC Business",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "BBC Technology",
+   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "The Guardian US",
+   "url": "https://www.theguardian.com/us-news/rss",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "The Guardian Business",
+   "url": "https://www.theguardian.com/business/rss",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "The Guardian Technology",
+   "url": "https://www.theguardian.com/technology/rss",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "The Guardian Environment",
+   "url": "https://www.theguardian.com/environment/rss",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "CNBC Top News",
+   "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "CNBC Finance",
+   "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "CNBC Technology",
+   "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "MarketWatch",
+   "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/feed/",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/rss/index.xml",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "Ars Technica",
+   "url": "https://feeds.arstechnica.com/arstechnica/index",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "ESPN NFL",
+   "url": "https://www.espn.com/espn/rss/nfl/news",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "ESPN NBA",
+   "url": "https://www.espn.com/espn/rss/nba/news",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "CBS Sports NFL",
+   "url": "https://www.cbssports.com/rss/headlines/nfl/",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "CBS Sports NBA",
+   "url": "https://www.cbssports.com/rss/headlines/nba/",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "kind": "primary",
+   "group": "biz"
+  },
+  {
+   "name": "SEC",
+   "url": "https://www.sec.gov/news/pressreleases.rss",
+   "kind": "primary",
+   "group": "biz"
+  },
+  {
+   "name": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/feed/bls_latest.rss",
+   "kind": "primary",
+   "group": "biz"
+  },
+  {
+   "name": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/rss/todayinenergy.xml",
+   "kind": "primary",
+   "group": "biz"
+  },
+  {
+   "name": "FDA",
+   "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+   "kind": "primary",
+   "group": "world"
+  },
+  {
+   "name": "NPR World",
+   "url": "https://feeds.npr.org/1004/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "NPR Politics",
+   "url": "https://feeds.npr.org/1014/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "NPR Science",
+   "url": "https://feeds.npr.org/1007/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC World",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC Asia",
+   "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC India",
+   "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC Europe",
+   "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC Middle East",
+   "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC Latin America",
+   "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC Africa",
+   "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC Science",
+   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC Entertainment",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "BBC Sport",
+   "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "The Guardian World",
+   "url": "https://www.theguardian.com/world/rss",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "The Guardian India",
+   "url": "https://www.theguardian.com/world/india/rss",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "The Guardian Culture",
+   "url": "https://www.theguardian.com/culture/rss",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "The Guardian Science",
+   "url": "https://www.theguardian.com/science/rss",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "NDTV",
+   "url": "https://feeds.feedburner.com/ndtvnews-top-stories",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "url": "https://www.scmp.com/rss/4/feed",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/feed",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "Variety",
+   "url": "https://variety.com/feed/",
+   "kind": "outlet",
+   "group": "world"
+  },
+  {
+   "name": "Electrek",
+   "url": "https://electrek.co/feed/",
+   "kind": "outlet",
+   "group": "biz"
+  },
+  {
+   "name": "NASA",
+   "url": "https://www.nasa.gov/news-release/feed/",
+   "kind": "primary",
+   "group": "world"
+  }
+ ]
 }

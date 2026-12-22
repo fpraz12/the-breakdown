@@ -56,6 +56,8 @@ def fake_groq(model, system, user, schema):
             {"event": "PayLink payments outage", "item_ids": pick("outage") + pick("Card payments"), "topics": ["fintech", "retail"], "importance": 9, "big": True},
             {"event": "Bank merger rumor", "item_ids": pick("rumor"), "topics": ["fintech"], "importance": 5, "big": False},
             {"event": "Fed minutes", "item_ids": pick("minutes"), "topics": ["economy"], "importance": 6, "big": False},
+            {"event": "PayLink card payments outage nationwide", "item_ids": pick("Card payments"), "topics": ["retail"], "importance": 8, "big": False},
+            {"event": "Odd topic", "item_ids": pick("minutes"), "topics": ["not-a-topic"], "importance": "x", "big": False},
         ]}
     if "chief editor" in system:
         calls["editor"] += 1
@@ -101,6 +103,9 @@ def main():
     assert R.copied("one two three four five six seven eight nine ten", ["x one two three four five six seven eight nine ten y"])
     assert not R.copied("checkouts froze across the country", ["PayLink said card payments failed"])
     assert R.passes_source_rule([{"kind": "outlet", "site": "a.com"}, {"kind": "outlet", "site": "a.com"}])[0] is False
+    o = R.order_for_coverage([{"topics": ["ai"], "importance": 9}, {"topics": ["ai"], "importance": 8},
+                              {"topics": ["india"], "importance": 3}])
+    assert [x["importance"] for x in o] == [9, 3, 8], o
     print("offline test passed:", len(pub), "published,", len(held), "held; calls", calls)
 
 

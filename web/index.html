@@ -109,6 +109,11 @@ select{font:inherit;font-size:15px;border:1.5px solid var(--line);background:var
 .chip{border:1.5px solid var(--line);background:none;border-radius:99px;padding:8px 14px;min-height:44px;font-size:.9em}
 .chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
 .chip.cu{border-style:dashed}
+.chip.add{border-color:var(--acc);color:var(--acc);font-weight:700}
+.chip.ghost{border-color:transparent;color:var(--mute)}
+.glabel{font-size:.78em;color:var(--mute);font-weight:700;margin:12px 0 6px}
+.sug{background:var(--acc2);border-radius:14px;padding:12px 14px;margin:12px 0}
+.sug b{display:block;margin-bottom:8px;font-size:.92em}
 .chip.cu[aria-pressed=true]{border-style:solid}
 textarea,input[type=text]{width:100%;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:12px;font-size:16px}
 textarea{min-height:110px;resize:vertical}
@@ -146,22 +151,66 @@ textarea{min-height:110px;resize:vertical}
 </div>
 <script>
 {
+const GROUPS=[['biz','Business & tech'],['world','World & politics'],['life','Life']];
 const TOPICS=[
- ['markets','Markets',['markets','stocks','stock','investing','investor','401k','bonds','trading','wall street','finance','retirement']],
- ['ai','AI',['ai','artificial intelligence','machine learning','automation','software','tech','technology']],
- ['fintech','Fintech',['fintech','payments','banking','bank','banks','insurtech','insurance','lending']],
- ['vc','Startups & VC',['vc','venture','startup','startups','founder','founders','seed','fundraising']],
- ['energy','Energy',['energy','oil','gas','power','electricity','grid','solar','utilities','batteries']],
- ['health','Healthcare',['health','healthcare','hospital','hospitals','nurse','nurses','nursing','medicine','doctor','clinic','patients']],
- ['realestate','Real estate',['real estate','housing','rent','rents','apartments','mortgage','property','homes']],
- ['sports','NFL & NBA',['nfl','nba','football','basketball','sports']],
- ['chips','Semiconductors',['semiconductor','semiconductors','chips','chip','hardware']],
- ['economy','Economy & jobs',['economy','jobs','hiring','inflation','policy','fed','labor','layoffs']],
- ['retail','Retail',['retail','shopping','ecommerce','e-commerce','stores','consumer','returns']],
- ['travel','Travel',['travel','airline','airlines','flights','hotels','airport']],
- ['climate','Climate',['climate','sustainability','emissions','clean energy','renewable']]
+ ['markets','Markets','biz',['markets','stocks','stock','stock market','investing','investment','investments','investor','401k','bonds','trading','wall street','finance','retirement','s&p','dow','nasdaq','earnings']],
+ ['economy','Economy & jobs','biz',['economy','economics','jobs','job market','hiring','inflation','fed','federal reserve','interest rates','rates','labor','layoffs','recession','tariffs','trade']],
+ ['fintech','Fintech','biz',['fintech','payments','banking','bank','banks','insurtech','insurance','lending','neobank']],
+ ['vc','Startups & VC','biz',['vc','venture','venture capital','startup','startups','founder','founders','seed','fundraising','private equity','ipo','ipos']],
+ ['ai','AI','biz',['ai','a.i.','artificial intelligence','machine learning','chatgpt','openai','anthropic','claude','gemini','llm','llms','generative ai','tech','technology','software','big tech']],
+ ['chips','Semiconductors','biz',['semiconductor','semiconductors','chips','chip','nvidia','hardware','tsmc','intel','amd']],
+ ['cyber','Cybersecurity','biz',['cybersecurity','cyber security','cyber','hacking','hackers','hack','data breach','breaches','ransomware','security','privacy']],
+ ['crypto','Crypto','biz',['crypto','cryptocurrency','bitcoin','ethereum','blockchain','web3','stablecoin','stablecoins']],
+ ['energy','Energy','biz',['energy','oil','gas','power','electricity','grid','solar','utilities','batteries','nuclear']],
+ ['realestate','Real estate','biz',['real estate','housing','rent','rents','apartments','mortgage','mortgages','property','homes','home prices','commercial real estate']],
+ ['retail','Retail','biz',['retail','shopping','ecommerce','e-commerce','stores','consumer','consumers','amazon','walmart']],
+ ['autos','Cars & EVs','biz',['cars','car','autos','auto','automotive','ev','evs','electric vehicles','electric cars','tesla','self-driving']],
+ ['us','U.S. politics','world',['politics','us politics','u.s. politics','american politics','congress','white house','president','election','elections','senate','supreme court','government','policy','washington','us','usa','u.s.','america','united states','national']],
+ ['world','World','world',['world','international','global','foreign','geopolitics','war','wars','united nations','un']],
+ ['india','India & South Asia','world',['india','indian','south asia','delhi','new delhi','mumbai','bangalore','bengaluru','kolkata','chennai','hyderabad','pakistan','pakistani','bangladesh','sri lanka','nepal','modi','bollywood','cricket']],
+ ['china','China & East Asia','world',['china','chinese','beijing','shanghai','hong kong','taiwan','japan','japanese','tokyo','korea','korean','south korea','north korea','east asia','asia','asian']],
+ ['europe','Europe & UK','world',['europe','european','eu','european union','uk','u.k.','britain','british','england','london','france','paris','germany','berlin','italy','spain','ukraine','russia','nato','ireland']],
+ ['mideast','Middle East','world',['middle east','israel','gaza','palestine','palestinian','iran','saudi','saudi arabia','uae','dubai','iraq','syria','lebanon','turkey','qatar','egypt','jordan','yemen']],
+ ['latam','Latin America','world',['latin america','latino','latinx','mexico','mexican','brazil','brazilian','argentina','colombia','venezuela','chile','peru','cuba','caribbean','central america','south america']],
+ ['africa','Africa','world',['africa','african','nigeria','kenya','south africa','ethiopia','ghana','egypt','morocco','uganda','tanzania','senegal']],
+ ['health','Healthcare','life',['health','healthcare','health care','hospital','hospitals','nurse','nurses','nursing','medicine','medical','doctor','doctors','clinic','patients','pharma','drugs','fda','vaccines','wellness','mental health']],
+ ['science','Science & space','life',['science','space','nasa','spacex','research','physics','biology','astronomy','moon','mars']],
+ ['climate','Climate','life',['climate','climate change','sustainability','environment','emissions','clean energy','renewable','renewables','weather']],
+ ['sports','Sports','life',['sports','sport','nfl','nba','football','basketball','soccer','baseball','mlb','nhl','hockey','tennis','golf','f1','formula 1','olympics','cricket','college football']],
+ ['entertainment','Entertainment','life',['entertainment','movies','movie','film','films','tv','television','music','celebrities','celebrity','hollywood','bollywood','streaming','netflix','gaming','video games','culture','arts']],
+ ['travel','Travel','life',['travel','airline','airlines','flights','hotels','airport','tourism','vacation']]
 ];
+const LANG={hindi:'india',punjabi:'india',urdu:'india',tamil:'india',telugu:'india',bengali:'india',bangla:'india',marathi:'india',gujarati:'india',malayalam:'india',kannada:'india',nepali:'india',
+ mandarin:'china',cantonese:'china',korean:'china',japanese:'china',spanish:'latam',portuguese:'latam',french:'europe',german:'europe',italian:'europe',polish:'europe',ukrainian:'europe',russian:'europe',
+ arabic:'mideast',farsi:'mideast',persian:'mideast',hebrew:'mideast',turkish:'mideast',swahili:'africa',yoruba:'africa',amharic:'africa',hausa:'africa',igbo:'africa',zulu:'africa'};
+const LANG_EXTRA={hindi:['entertainment'],punjabi:['entertainment'],tamil:['entertainment'],telugu:['entertainment'],spanish:['europe'],portuguese:['europe'],french:['africa']};
+const FILLER=/\b(news|updates?|stories|story|latest|headlines?|about|on|of|in|the|a|an|any|all|stuff|things?|related|industry|sector|happenings?|info|information|daily|today|current events|what'?s happening|going on|topics?)\b/g;
+const STOPW=new Set(['and','the','for','with','from','that','this','news','new','latest','update','updates','story','stories','about']);
+const reEsc=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+function lev(a,b){if(Math.abs(a.length-b.length)>2)return 9;const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;
+ for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]}
+const hasAlias=(core,a)=>new RegExp('(^|[^a-z0-9])'+reEsc(a)+'([^a-z0-9]|$)').test(core);
+// Read one typed request. topic: we know what it means. ask: offer choices. keyword: match stories that mention it.
+function resolve(raw){
+ const p=String(raw).toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9 &+.'-]/g,' ').replace(/\s+/g,' ').trim();
+ const core=p.replace(FILLER,' ').replace(/\s+/g,' ').trim();
+ if(!core)return {raw,kind:'none'};
+ const words=core.split(' ');
+ const lw=words.find(w=>LANG[w]);
+ if(lw){const ids=[LANG[lw],...(LANG_EXTRA[lw]||[])];return {raw,kind:'ask',note:`We write every story in English. Did you mean news about ${TL[LANG[lw]]}?`,ids}}
+ const hits=TOPICS.filter(t=>t[1].toLowerCase()===core||t[3].some(a=>hasAlias(core,a))).map(t=>t[0]);
+ if(hits.length&&(words.length<=3||hits.length>1))return {raw,kind:'topic',ids:[...new Set(hits)].slice(0,3)};
+ const near=[];
+ for(const t of TOPICS)for(const a of [t[1].toLowerCase(),...t[3]]){const ok=a.length>=4&&(lev(core,a)<=(a.length>=7?2:1)||words.some(w=>w.length>=5&&!a.includes(' ')&&lev(w,a)<=(a.length>=7?2:1)));if(ok&&!near.includes(t[0]))near.push(t[0])}
+ if(near.length)return {raw,kind:'ask',note:`We're not sure what "${raw.trim()}" means. Did you mean:`,ids:near.slice(0,3),keep:words.length<=4?core:''};
+ if(hits.length)return {raw,kind:'topic',ids:hits.slice(0,3)};
+ if(words.length>4)return {raw,kind:'ask',note:`We couldn't match "${raw.trim()}". Try a shorter topic, like a company, an industry or a country.`,ids:[]};
+ return {raw,kind:'keyword',kw:core};
+}
+function kwHit(kw,txt){const ws=kw.split(' ').filter(w=>w.length>=3&&!STOPW.has(w));if(!ws.length)return false;
+ return ws.every(w=>new RegExp('(^|[^a-z0-9])'+reEsc(w.replace(/s$/,''))+'(s|es)?([^a-z0-9]|$)','i').test(txt))}
 const TL=Object.fromEntries(TOPICS.map(t=>[t[0],t[1]]));
+const OLD_LABELS={sports:'NFL & NBA'};
 const STD=['Two sources or a primary source','Every link opens','Numbers match the source','No copied sentences','Neutral tone'];
 let STORIES=[],EDITION=null,SAMPLE=false,STALE=false;
 async function loadEdition(){
@@ -181,7 +230,7 @@ const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let prefs=load(K,null);
-let st={view:prefs?'today':'welcome',sid:null,mode:'type',draft:'',pick:[],cust:[],found:null,ret:'today'};
+let st={view:prefs?'today':'welcome',sid:null,mode:'type',draft:'',pick:[],cust:[],sugg:[],lastAdd:[],found:null,ret:'today'};
 let pl={i:0,on:false,rate:prefs?.rate||1,tok:0};
 const now=new Date();
 let dstr=now.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'});
@@ -191,22 +240,22 @@ const dkey=`${now.getFullYear()}-${now.getMonth()+1}-${now.getDate()}`;
 function cache(){let c=load(CK,[]).filter(e=>Date.now()-e.savedAt<H48);if(!c.some(e=>e.date===dkey))c.push({date:dkey,savedAt:Date.now()});save(CK,c);return c}
 
 function parse(text){
- const t=' '+text.toLowerCase()+' ',found=new Set(),cust=[];
- for(const [id,,kw] of TOPICS)if(kw.some(k=>new RegExp('\\b'+k.replace(/[-]/g,'\\-')+'\\b').test(t)))found.add(id);
- for(let piece of text.split(/[,;.\n]|\band\b|\bplus\b/i)){
+ const topics=new Set(),cust=[],sugg=[];
+ for(let piece of String(text).split(/[,;.\n!?]|\band\b|\bplus\b|\balso\b|&(?![a-z])/i)){
   let p=piece.trim().toLowerCase();
-  for(let i=0;i<4;i++)p=p.replace(/^(i\s*(am|'m|’m)|i|also|really|mostly|anything (on|about)|news (on|about)|a|an|the|work(ing)? (in|on|at)|interested in|into|like|love|follow|care about|want|read about|my job is in)\s+/,'');
-  p=p.replace(/[^a-z0-9 &+-]/g,'').trim();
-  if(p.length<3||p.length>28||p.split(' ').length>4)continue;
-  if(TOPICS.some(([,,kw])=>kw.some(k=>new RegExp('\\b'+k+'\\b').test(p))))continue;
-  if(!cust.includes(p))cust.push(p);
+  for(let i=0;i<5;i++)p=p.replace(/^(i\s*(am|'m|’m)|i|me|my|also|really|mostly|especially|anything|everything|work(ing)?\s+(in|on|at|for)|i\s+work|interested\s+in|into|like|love|follow|following|care\s+about|want|read\s+about|my\s+job\s+is\s+in|a\s+fan\s+of|fan\s+of|big|huge|keep\s+up\s+with|news\s+(on|about)|stuff\s+about|give\s+me|show\s+me)\s+/,'');
+  if(!p)continue;
+  const r=resolve(p);
+  if(r.kind==='topic')r.ids.forEach(x=>topics.add(x));
+  else if(r.kind==='keyword'){if(!cust.includes(r.kw))cust.push(r.kw)}
+  else if(r.kind==='ask')sugg.push(r);
  }
- return {topics:[...found],cust:cust.slice(0,5)};
+ return {topics:[...topics],cust:cust.slice(0,6),sugg:sugg.slice(0,4)};
 }
 function score(s){
  let n=0;for(const t of s.tags)if(prefs.topics.includes(t))n+=3;
  const txt=(s.h+' '+s.d+' '+s.b.join(' ')).toLowerCase();
- for(const c of prefs.cust)for(const w of c.split(' '))if(w.length>3&&txt.includes(w.replace(/s$/,'')))n+=2;
+ for(const c of prefs.cust)if(kwHit(c,txt))n+=3;
  return n;
 }
 // Most important first: among stories that match you, rank by how big the news is.
@@ -225,8 +274,9 @@ function edition(){
  const kind={};fill.forEach(s=>kind[s.id]='fill');extra.forEach(s=>kind[s.id]='extra');
  return {list:main.concat(fill,extra),kind,filled:fill.length};
 }
+function topicMiss(){return prefs.topics.filter(t=>!STORIES.some(s=>s.tags.includes(t))).map(t=>TL[t])}
 function custMiss(){
- return prefs.cust.filter(c=>!STORIES.some(s=>{const t=(s.h+' '+s.b.join(' ')).toLowerCase();return c.split(' ').some(w=>w.length>3&&t.includes(w.replace(/s$/,'')))}));
+ return prefs.cust.filter(c=>!STORIES.some(s=>kwHit(c,s.h+' '+s.d+' '+s.b.join(' '))));
 }
 const words=s=>(s.h+' '+s.b.join(' ')).split(/\s+/).length;
 const mins=l=>Math.max(1,Math.round(l.reduce((a,s)=>a+words(s),0)/(160*pl.rate)));
@@ -252,10 +302,10 @@ welcome(){bar();return `<div class="welcome"><h1>Your news, broken down for the 
   <button data-mode="type" aria-pressed="${st.mode==='type'}"><b>Tell us in your own words</b><span>One or two sentences about your work and interests</span></button>
   <button data-mode="tap" aria-pressed="${st.mode==='tap'}"><b>Pick from topics</b><span>Tap popular topics and add your own</span></button>
  </div>
- ${st.mode==='type'?`<label for="about" class="hint">For example: "I work in commercial real estate in Dallas, follow the NBA, and I'm into semiconductors."</label>
+ ${st.mode==='type'?`<label for="about" class="hint">For example: "I work in commercial real estate, follow the NBA, and want news from India."</label>
   <textarea id="about" placeholder="Tell us what you do and what you follow">${esc(st.draft)}</textarea>
   <div class="row2" style="grid-template-columns:1fr"><button class="btn" data-act="read">Find my topics</button></div>
-  ${st.found?`<div class="found"><b>Here's what we picked up</b><p class="hint" style="margin:4px 0 10px">Tap to remove anything that's off.</p>${chipsHTML()}</div>`:''}`
+  ${st.found?`<div class="found"><b>Here's what we picked up</b><p class="hint" style="margin:4px 0 10px">Tap to remove anything that's off.</p>${st.pick.length+st.cust.length?chipsHTML():'<p class="note">Nothing yet. Check the suggestions below, or pick from topics.</p>'}</div>${suggHTML()}`:''}`
  :`<div class="sec">${chipsHTML(true)}${addHTML()}</div>`}
  <div class="priv"><span>No account, no email. Your answers stay on this phone, and the app never sends them anywhere.</span></div>
  <button class="btn f" style="width:100%;${st.pick.length+st.cust.length?'':'opacity:.5'}" data-act="start" ${st.pick.length+st.cust.length?'':'disabled'}>Build my Breakdown</button>`},
@@ -264,7 +314,7 @@ today(){bar();const e=edition(),c=cache();const miss=custMiss();
  if(!e.list.length)return `<h1>Good morning</h1><p class="date">${esc(dstr)}</p><div class="found"><b>Today's Breakdown isn't ready yet</b><p class="note" style="margin:6px 0 0">${STALE?'The last edition is more than two days old, so it was cleared from this phone.':'A new edition is ready by 6:00 AM Central each morning.'} Check back soon.</p></div>`;
  return `<h1>Good morning</h1><p class="date">${esc(dstr)} · Ready at ${ready()}</p>
  <button class="listen" data-go="listen"><i></i><span><b>Listen to today's Breakdown</b><small>${e.list.length} stories · about ${mins(e.list)} min</small></span></button>
- ${miss.length?`<div class="empty">Nothing on ${miss.map(m=>'"'+esc(m)+'"').join(', ')} passed the checks today.${e.filled?' We added a few stories from outside your topics.':''}</div>`:''}
+ ${(()=>{const all=[...topicMiss(),...miss.map(m=>'"'+m+'"')];return all.length?`<div class="empty">No stories on ${esc(all.join(', '))} passed our source checks today, so we don't show any rather than guess.${e.filled?' We added a few stories from outside your topics instead.':''}</div>`:''})()}
  ${e.list.map((s,i)=>`<button class="story ${i?'':'lead'}" data-story="${s.id}"><div class="k">${e.kind[s.id]==='fill'?'Outside the box':e.kind[s.id]==='extra'?'One more · '+kick(s):(i===0?'Top story · ':'')+kick(s)}</div><h2>${s.big&&!e.kind[s.id]?'<span class="big">Big news</span>':''}${esc(s.h)}</h2><p>${esc(s.d)}</p><div class="meta"><span class="ok">✓ ${esc(s.check)}</span><span>Verified ${s.time} CT</span></div></button>`).join('')}
  <div class="done"><b>You're caught up</b>Next Breakdown tomorrow at ${ready()}</div>
  ${SAMPLE?'<p class="sample">Sample edition: these stories are made up. Real stories start after the first morning run.</p>':`<p class="sample">Edition built ${esc(EDITION?.locked||'')} · ${STORIES.length} checked stories today</p>`}`},
@@ -287,13 +337,13 @@ listen(){bar();const l=edition().list;if(!l.length)return `<h1>Listen</h1><p cla
  <div class="times"><span id="el">${mmss(q[pl.i]?.start||0)}</span><span>${mmss(T)}</span></div>
  <div class="ctr"><button data-act="prev" aria-label="Previous story">‹‹</button><button class="pp" data-act="play">${pl.on?'Pause':'Play'}</button><button data-act="next" aria-label="Next story">››</button></div>
  <div class="speeds">${[1,1.25,1.5].map(r=>`<button data-rate="${r}" aria-pressed="${pl.rate===r}">${r}x</button>`).join('')}</div>
- ${ok?(vs.length?`<label class="hint" style="display:block;margin:14px 0 0;text-align:left" for="voice">Voice</label><select id="voice" style="margin-top:4px">${vs.map(v=>`<option value="${esc(v.name)}" ${cv&&v.name===cv.name?'selected':''}>${esc(v.name)}</option>`).join('')}</select>`:''):'<div class="empty">This browser can\'t read aloud. The full app plays recorded audio instead.</div>'}
+ ${ok?(vs.length?`<label class="hint" style="display:block;margin:14px 0 0;text-align:left" for="voice">Voice</label><select id="voice" style="margin-top:4px">${vs.map(v=>`<option value="${esc(v.name)}" ${cv&&v.name===cv.name?'selected':''}>${esc(v.name)}${natural(v)?' · natural':''}</option>`).join('')}</select>${voiceTip()}`:''):'<div class="empty">This browser can\'t read aloud. The full app plays recorded audio instead.</div>'}
  <ol class="q">${l.map((s,i)=>`<li class="${i===sIdx?'on':''}"><button data-play="${i}"><b>${i+1}</b><span>${esc(s.h)}</span></button></li>`).join('')}</ol>
- <p class="note" style="margin-top:14px">Tap any story to start it. The prototype uses the best voice your device has, which can still sound robotic. The full app would use studio-quality AI voices recorded once per story. Saved on this phone until ${esc(exp.toLocaleString(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'}))}, then deleted.</p></div>`},
+ <p class="note" style="margin-top:14px">Tap any story to start it. It uses the best voice your phone has. Voices marked natural sound most human. Saved on this phone until ${esc(exp.toLocaleString(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'}))}, then deleted.</p></div>`},
 
 brief(){bar();st.pick=[...prefs.topics];st.cust=[...prefs.cust];const c=cache();
  return `<h1>My brief</h1><p class="date">Saved on this phone only</p>
- <div class="sec"><b>Topics</b><p class="hint">Tap to turn on or off. Custom topics have a dashed outline.</p>${chipsHTML(true)}${addHTML()}</div>
+ <div class="sec"><b>Topics</b><p class="hint">Tap to turn on or off, or type your own below. Your own topics have a dashed outline.</p>${chipsHTML(true)}${addHTML()}</div>
  <div class="sec"><b>Want more stories?</b><p class="hint">Your Breakdown stays at 4 to 5 stories. Turn this on to add one extra story for each of your topics, when a good one passed the checks.</p><div class="seg"><button data-more="0" aria-pressed="${!prefs.more}">Just the Breakdown</button><button data-more="1" aria-pressed="${!!prefs.more}">One more per topic</button></div></div>
  <div class="sec"><b>Color</b><p class="hint">Pick the accent color for your Breakdown.</p><div class="swatches">${COLORS.map(([id,l,c])=>`<button class="sw" data-color="${id}" aria-pressed="${(prefs.color||'blue')===id}"><i style="background:${c}"></i>${l}</button>`).join('')}</div></div>
  <div class="sec"><b>Text size</b><div class="seg">${[['1','A','16px'],['2','A','19px'],['3','A','23px']].map(([v,l,f])=>`<button data-size="${v}" style="font-size:${f}" aria-pressed="${String(prefs.size||2)===v}">${l}</button>`).join('')}</div></div>
@@ -301,10 +351,24 @@ brief(){bar();st.pick=[...prefs.topics];st.cust=[...prefs.cust];const c=cache();
 };
 
 function chipsHTML(all){
- const ids=all?TOPICS.map(t=>t[0]):st.pick;
- return `<div class="chips">${ids.map(id=>`<button class="chip" data-t="${id}" aria-pressed="${st.pick.includes(id)}">${esc(TL[id])}</button>`).join('')}${st.cust.map((c,i)=>`<button class="chip cu" data-c="${i}" aria-pressed="true" aria-label="Remove custom topic ${esc(c)}">${esc(c)} ✕</button>`).join('')}</div>`;
+ const chip=id=>`<button class="chip" data-t="${id}" aria-pressed="${st.pick.includes(id)}">${esc(TL[id])}</button>`;
+ const cust=st.cust.map((c,i)=>`<button class="chip cu" data-c="${i}" aria-pressed="true" aria-label="Remove custom topic ${esc(c)}">${esc(c)} ✕</button>`).join('');
+ if(!all)return `<div class="chips">${st.pick.map(chip).join('')}${cust}</div>`;
+ return GROUPS.map(([g,l])=>`<p class="glabel">${l}</p><div class="chips">${TOPICS.filter(t=>t[2]===g).map(t=>chip(t[0])).join('')}</div>`).join('')+(cust?`<p class="glabel">Your own</p><div class="chips">${cust}</div>`:'');
 }
-function addHTML(){return `<div class="add"><input type="text" id="custom" placeholder="Add your own, like &quot;semiconductors&quot;" maxlength="28"><button class="btn" data-act="add">Add</button></div>`}
+function suggHTML(){
+ return (st.sugg||[]).map((g,i)=>`<div class="sug" role="group" aria-label="Suggestion"><b>${esc(g.note)}</b><div class="chips">${g.ids.map(id=>`<button class="chip add" data-sadd="${i}:${id}">+ ${esc(TL[id])}</button>`).join('')}${g.keep?`<button class="chip cu" data-skeep="${i}">Keep "${esc(g.keep)}"</button>`:''}<button class="chip ghost" data-sskip="${i}">${g.ids.length?'Skip':'OK'}</button></div></div>`).join('');
+}
+function takeRequest(text){
+ const r=parse(text);
+ r.topics.forEach(x=>{if(!st.pick.includes(x))st.pick.push(x)});
+ r.cust.forEach(x=>{if(!st.cust.includes(x)&&st.cust.length<8)st.cust.push(x)});
+ st.sugg=[...(st.sugg||[]),...r.sugg].slice(-4);
+ st.lastAdd=r.topics.map(x=>TL[x]).concat(r.cust.map(x=>'"'+x+'"'));
+ savePicks();
+}
+function savePicks(){if(prefs){prefs.topics=[...st.pick];prefs.cust=[...st.cust];save(K,prefs)}}
+function addHTML(){return `${suggHTML()}${st.lastAdd&&st.lastAdd.length?`<p class="hint" role="status">Added ${esc(st.lastAdd.join(', '))}.</p>`:''}<div class="add"><input type="text" id="custom" placeholder="Add your own, like &quot;Formula 1&quot; or &quot;Nigeria&quot;" maxlength="40"><button class="btn" data-act="add">Add</button></div>`}
 
 function queue(){
  const l=edition().list,q=[{s:-1,t:`Good morning. Here's your Breakdown for ${dstr}.`}];
@@ -314,6 +378,9 @@ function queue(){
  return q;
 }
 const mmss=v=>{v=Math.max(0,Math.round(v));return Math.floor(v/60)+':'+String(v%60).padStart(2,'0')};
+const natural=v=>/premium|enhanced|natural|neural|siri/i.test(v.name);
+function voiceTip(){const ios=/iphone|ipad|mac os/i.test(navigator.userAgent||'');
+ return `<details class="how" style="text-align:left"><summary>Make the voice sound more natural (free)</summary><ul><li>${ios?'On iPhone: Settings &gt; Accessibility &gt; Read &amp; Speak (or Spoken Content) &gt; Voices &gt; English. Download a voice marked Enhanced or Premium, such as Ava or Zoe, then pick it here.':'On Android: Settings &gt; Accessibility &gt; Text-to-speech &gt; Preferred engine &gt; Install voice data, and download a high-quality English voice. On a computer, Microsoft Edge has natural voices built in.'}</li><li>The download is free and stays on your phone.</li></ul></details>`}
 function voices(){try{return speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang))}catch(e){return[]}}
 function pickVoice(){
  const vs=voices();if(!vs.length)return null;
@@ -341,13 +408,16 @@ function render(){
  $('#main').innerHTML=V[st.view]();tabs();
  window.claude?.hot?.snapshot?.(()=>({view:st.view,sid:st.sid,draft:st.draft,mode:st.mode}));
 }
-function go(v){st.view=v;window.scrollTo(0,0);render()}
+function go(v){st.lastAdd=[];if(v!==st.view)st.sugg=[];st.view=v;window.scrollTo(0,0);render()}
 
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.go){if(d.go==='listen'&&!pl.on)pl.i=pl.i||0;go(d.go);return}
  if(d.story){st.ret=st.view==='story'?st.ret:st.view;st.sid=d.story;go('story');return}
  if(d.mode){st.mode=d.mode;render();return}
+ if(d.sadd){const [i,id]=d.sadd.split(':');if(!st.pick.includes(id))st.pick.push(id);st.sugg.splice(+i,1);st.lastAdd=[TL[id]];savePicks();render();return}
+ if(d.skeep){const g=st.sugg[+d.skeep];if(g&&g.keep&&!st.cust.includes(g.keep))st.cust.push(g.keep);st.sugg.splice(+d.skeep,1);st.lastAdd=g?['"'+g.keep+'"']:[];savePicks();render();return}
+ if(d.sskip){st.sugg.splice(+d.sskip,1);st.lastAdd=[];render();return}
  if(d.t){const i=st.pick.indexOf(d.t);i<0?st.pick.push(d.t):st.pick.splice(i,1);if(prefs){prefs.topics=[...st.pick];save(K,prefs)}render();return}
  if(d.c){st.cust.splice(+d.c,1);if(prefs){prefs.cust=[...st.cust];save(K,prefs)}render();return}
  if(d.color){prefs.color=d.color;save(K,prefs);render();return}
@@ -357,14 +427,14 @@ document.addEventListener('click',e=>{
  if(d.rate){pl.rate=+d.rate;if(prefs){prefs.rate=pl.rate;save(K,prefs)}if(pl.on)speak();render();return}
  if(d.listen){const l=edition().list,idx=l.findIndex(s=>s.id===d.listen);pl.i=queue().findIndex(x=>x.s===idx);pl.on=true;go('listen');speak();return}
  const a=d.act;
- if(a==='read'){st.draft=$('#about').value;const r=parse(st.draft);st.found=true;st.pick=r.topics;st.cust=r.cust;render();return}
- if(a==='add'){const v=$('#custom').value.trim().toLowerCase().replace(/[^a-z0-9 &+-]/g,'');if(v&&!st.cust.includes(v)&&st.cust.length<8){st.cust.push(v);if(prefs){prefs.cust=[...st.cust];save(K,prefs)}}render();return}
+ if(a==='read'){st.draft=$('#about').value;const r=parse(st.draft);st.found=true;st.pick=r.topics;st.cust=r.cust;st.sugg=r.sugg;render();return}
+ if(a==='add'){const v=$('#custom').value.trim();if(v)takeRequest(v);render();return}
  if(a==='start'){if(!st.pick.length&&!st.cust.length)return;prefs={topics:[...st.pick],cust:[...st.cust],size:2,rate:1,more:false};save(K,prefs);cache();go('today');return}
  if(a==='play'){if(pl.on){stop();render()}else{pl.on=true;render();speak()}return}
  if(a==='next'){jump(1);return}
  if(a==='prev'){jump(-1);return}
  if(a==='report'){$('#rep').hidden=false;b.hidden=true;return}
- if(a==='reset'){stop();try{localStorage.removeItem(K);localStorage.removeItem(CK)}catch(x){}prefs=null;st={view:'welcome',sid:null,mode:'type',draft:'',pick:[],cust:[],found:null,ret:'today'};pl.i=0;go('welcome');return}
+ if(a==='reset'){stop();try{localStorage.removeItem(K);localStorage.removeItem(CK)}catch(x){}prefs=null;st={view:'welcome',sid:null,mode:'type',draft:'',pick:[],cust:[],sugg:[],lastAdd:[],found:null,ret:'today'};pl.i=0;go('welcome');return}
 });
 document.addEventListener('input',e=>{if(e.target.id==='about')st.draft=e.target.value;if(e.target.id==='seek'){const el=document.getElementById('el');if(el)el.textContent=mmss(+e.target.value)}});
 document.addEventListener('change',e=>{

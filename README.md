@@ -21,6 +21,10 @@ or to you.
 6. Writes web/stories.json and publishes the app
 ```
 
+- **Topics:** 26 topics in three groups (business and tech, world and politics, life), fed by about 50 news feeds
+  including India, China, Europe, the Middle East, Latin America and Africa. People can also type their own
+  requests. The app maps them to topics, asks "did you mean" when unsure (for example "hindi news"), and
+  otherwise matches stories that mention the words.
 - **Free AI:** Groq's free tier. The writer is `openai/gpt-oss-120b` and the chief editor is
   `qwen/qwen3.8-27b`, so a different model checks every story. A normal day uses roughly 50 to 60
   requests and well under 200,000 tokens per model. Free-tier limits can change: if Groq lowers them,
