@@ -347,7 +347,7 @@ PICK_SCHEMA = {
         "properties": {
             "event": {"type": "string"},
             "item_ids": {"type": "array", "items": {"type": "string"}},
-            "topics": {"type": "array", "items": {"type": "string", "enum": TOPICS}},
+            "topics": {"type": "array", "items": {"type": "string"}},  # off-list topics are dropped in code
             "importance": {"type": "integer"},
             "big": {"type": "boolean"},
         }}}},
@@ -491,11 +491,16 @@ def sources_block(items: list[dict], texts: dict[str, str]) -> str:
 def build(client, items: list[dict]) -> tuple[list[dict], list[dict]]:
     by_id = {i["id"]: i for i in items}
     allowed = ", ".join(f"{k} ({v})" for k, v in TOPIC_NAMES.items())
-    picks = ask_json(client, PICK_SYSTEM,
+    pick_args = (client, PICK_SYSTEM,
                      f"Allowed topics: {allowed}\n\n{headlines_block(items)}\n\n"
                      "Each line is id|headline. Return 25 to 30 stories, most important first. When several "
                      "headlines cover the same event, put all of their ids in one story. "
-                     "Keep event to a few words.", PICK_SCHEMA, effort="medium")["stories"]
+                     "Keep event to a few words. Use only the allowed topic ids.", PICK_SCHEMA)
+    try:
+        picks = ask_json(*pick_args, effort="medium")["stories"]
+    except StepFailed as e:
+        log(f"  pick step failed once ({e}); trying again")
+        picks = ask_json(*pick_args, effort="medium")["stories"]
     picks.sort(key=lambda p: -p["importance"])
     published, held = [], []
     for p in picks:
