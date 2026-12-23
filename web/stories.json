@@ -1,42 +1,39 @@
 {
  "edition": {
-  "date": "2026-12-22",
-  "label": "Tuesday, December 22",
-  "built_at": "2026-12-22T19:11:50+00:00",
-  "locked": "1:11 PM CT"
+  "date": "2026-12-23",
+  "label": "Wednesday, December 23",
+  "built_at": "2026-12-23T11:15:50+00:00",
+  "locked": "5:15 AM CT"
  },
  "stories": [
   {
-   "id": "s1a38fc3f",
+   "id": "s2cde57ac",
    "tags": [
-    "us"
+    "us",
+    "ai",
+    "chips"
    ],
    "p": 9,
    "big": true,
-   "h": "Trump administration moves to sell Red Cross headquarters to his library foundation",
-   "d": "The GSA says a deal is set, while Democrats and the Red Cross call it illegal.",
+   "h": "US Congress passes AI chip export bill amid trade‑war warnings",
+   "d": "A unanimous House vote cleared a bill tightening AI chip controls, while Southeast Asian nations already face bans and enforcement doubts.",
    "b": [
-    "On Tuesday the federal General Services Administration announced it has entered into an agreement to sell the historic American Red Cross headquarters, a city‑block campus just steps from the White House, to the Trump presidential library foundation.",
-    "The administration says the foundation will pay $25 million, a figure the BBC reports is less than a quarter of the building’s assessed value, while D.C. public records list the property’s worth at more than $111 million. Democrats have vowed to block the transaction, calling it illegal, and the Red Cross said the GSA and White House have now responded to its requests and are working to schedule meetings, though it still sees no legal basis for the sale.",
-    "President Trump said the purchase will make the building part of the White House complex and that it would not require altering the physical structure of the residence in any way, shape or form."
+    "Lawmakers in the House approved a Senate‑backed bill with a 331‑0 vote, tightening U.S. export controls on advanced artificial‑intelligence chips and related equipment, a step the sponsors say is meant to slow China’s AI chip development.",
+    "The United States has already placed Malaysia, Singapore, Thailand, Indonesia and Brazil on a banned list, meaning they are currently unable to purchase the most powerful Nvidia chips, and all non‑U.S. firms are barred from renting high‑level AI processing gear to Chinese companies; the new rules are slated to begin in mid‑February.",
+    "President Donald Trump warned the legislation could spark a large‑scale trade war, China is weighing rare‑earth export bans in response, and the European Commission said it regrets the adoption of the new rules."
    ],
-   "check": "3 independent sources",
-   "time": "12:47 PM",
-   "verified_at": "2026-12-22T12:47-06:00",
+   "check": "2 independent sources",
+   "time": "4:49 AM",
+   "verified_at": "2026-12-23T04:49-06:00",
    "src": [
     {
-     "n": "BBC World",
-     "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "n": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
      "t": "Independent"
     },
     {
-     "n": "NPR",
-     "u": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-     "t": "Independent"
-    },
-    {
-     "n": "The Guardian US",
-     "u": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+     "n": "CNBC Technology",
+     "u": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
      "t": "Independent"
     }
    ],
@@ -49,32 +46,31 @@
    ]
   },
   {
-   "id": "sa62523a0",
+   "id": "sf4d0ff9c",
    "tags": [
-    "mideast",
-    "world"
+    "europe"
    ],
-   "p": 8,
-   "big": true,
-   "h": "UN says Israel has not eased Gaza aid blockade as fifth child dies",
-   "d": "A 12‑day‑old boy was the latest victim of hypothermia while the UN says Israel’s new government has made no changes to aid restrictions.",
+   "p": 6,
+   "big": false,
+   "h": "Serbia's student movement picks Dejan Šoškić as new prime minister",
+   "d": "The 59‑year‑old former central bank governor was chosen amid a deadly factory blast that killed 20 people.",
    "b": [
-    "In Gaza City a newborn named Ali al‑Bahtiti, just 12 days old, died at the Patient’s Friends Benevolent Society hospital on Monday, becoming the fifth child to succumb to hypothermia this winter.",
-    "The United Nations’ top humanitarian envoy for Palestine, Ramiz Alakbarov, told reporters that despite Israel’s new government taking power this month, there has been no loosening of the blockade on aid shipments, and that crossings remain closed, clearances slow and essential supplies still blocked.",
-    "Alakbarov urged the Israeli authorities to open more crossings, speed up clearances and allow materials needed for water repairs and mobile shelters, while foreign minister Yair Lapid has called the situation a “human tragedy” but has not announced concrete steps."
+    "In the early hours of Wednesday, members of Serbia's Student List voted to name economist Dejan Šoškić as their prime‑minister‑designate, a move that comes just days before the country's presidential election.",
+    "Šoškić, 59, previously headed the National Bank of Serbia, making him one of the few student‑list MPs with experience running a major state institution, and he now has until 15 February to assemble a cabinet.",
+    "His appointment follows a December 12 explosion at the Prva Iskra munitions plant near Belgrade that killed 20 people, injured about 1,800 and forced thousands from their homes, with authorities still investigating possible sabotage."
    ],
    "check": "2 independent sources",
-   "time": "12:48 PM",
-   "verified_at": "2026-12-22T12:48-06:00",
+   "time": "4:54 AM",
+   "verified_at": "2026-12-23T04:54-06:00",
    "src": [
     {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+     "n": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
      "t": "Independent"
     },
     {
      "n": "The Guardian World",
-     "u": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+     "u": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
      "t": "Independent"
     }
    ],
@@ -87,55 +83,22 @@
    ]
   },
   {
-   "id": "s08da2952",
-   "tags": [
-    "economy",
-    "us"
-   ],
-   "p": 7,
-   "big": false,
-   "h": "Fed holds extra capital buffer for big banks at 2026 level through 2027",
-   "d": "The board said the requirement stays unchanged until a finalized rule takes effect on Jan. 1, 2028.",
-   "b": [
-    "On Monday, Dec. 21, 2026, the Federal Reserve Board announced that the additional capital requirement for the nation’s largest and most complex banks will remain at the 2026 level through Dec. 31, 2027.",
-    "The board noted that this hold‑in‑place prevents unnecessary volatility while the revised rule, which was finalized earlier that month, awaits its Jan. 1, 2028 start date.",
-    "Banks can count on the current capital floor for the next year, giving them time to adjust their plans before the new rule becomes effective."
-   ],
-   "check": "Primary source",
-   "time": "12:50 PM",
-   "verified_at": "2026-12-22T12:50-06:00",
-   "src": [
-    {
-     "n": "Federal Reserve",
-     "u": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-     "t": "Primary"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "s8175e5ee",
+   "id": "s35261b12",
    "tags": [
     "entertainment"
    ],
-   "p": 5,
+   "p": 3,
    "big": false,
-   "h": "Xbox Live outage ends after hours of login failures",
-   "d": "Thousands of players were locked out of their accounts before services began to recover early Tuesday.",
+   "h": "Xbox outage resolved after sign‑in problems",
+   "d": "A cloud‑server sync issue knocked players offline Tuesday morning, but service was back by early afternoon.",
    "b": [
-    "At about 10:30 GMT on Tuesday, gamers reported that Xbox Live wouldn’t let them sign in or launch games, with Downdetector logging thousands of complaints across the globe.",
-    "Xbox confirmed a \"major\" outage affecting account and profile services, causing disconnections and blocking features that require sign‑in, such as most games, apps and social activity. The company did not explain the cause, and noted that recovery was taking longer than expected.",
-    "By mid‑morning, Xbox posted an update saying the systems were gradually coming back online and later confirmed that sign‑in and other online services had recovered, apologising for the disruption and thanking users for their patience."
+    "At about 10:30 GMT on Tuesday, gamers reported they could not log into Xbox Live or launch digital titles, according to outage tracker Downdetector.",
+    "Xbox Support confirmed the problem stemmed from cloud servers falling out of sync, which prevented sign‑ins and online play; the company said the fix had to be applied to each affected service individually.",
+    "By around noon ET the issue was cleared, and Xbox CTO Scott Van Vliet announced that services were back to normal, restoring access for users worldwide."
    ],
    "check": "2 independent sources",
-   "time": "12:59 PM",
-   "verified_at": "2026-12-22T12:59-06:00",
+   "time": "4:57 AM",
+   "verified_at": "2026-12-23T04:57-06:00",
    "src": [
     {
      "n": "BBC Technology",
@@ -157,112 +120,148 @@
    ]
   },
   {
-   "id": "s2c8d8c74",
-   "tags": [
-    "world"
-   ],
-   "p": 4,
-   "big": false,
-   "h": "UN security council names caretaker secretary‑general",
-   "d": "Catherine Pollard will lead the UN for an initial two‑month period as member states remain deadlocked over a permanent replacement.",
-   "b": [
-    "On Monday the United Nations Security Council announced that Catherine Pollard will serve as interim secretary‑general, stepping in on Jan. 1 to keep the organization running while a permanent leader is chosen.",
-    "Pollard, a 66‑year‑old Guyanese official who has spent 37 years at the UN and currently oversees budget, compliance and management, was selected for a two‑month caretaker term and is barred from seeking the permanent post or making major appointments.",
-    "The council’s stalemate stems from a split over two candidates: Lana Nusseibeh of the United Arab Emirates, who faces a veto from the United Kingdom, and Rebeca Grynspan of Costa Rica, opposed by the United States and Russia, leaving the body without a consensus."
-   ],
-   "check": "2 independent sources",
-   "time": "1:02 PM",
-   "verified_at": "2026-12-22T13:02-06:00",
-   "src": [
-    {
-     "n": "NPR World",
-     "u": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-     "t": "Independent"
-    },
-    {
-     "n": "The Guardian World",
-     "u": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "s521011bc",
+   "id": "s5e1d6990",
    "tags": [
     "us",
-    "ai",
-    "china"
+    "world"
    ],
    "p": 8,
    "big": true,
-   "h": "US House approves AI chip export bill, China warns of retaliation",
-   "d": "A unanimous vote sends new restrictions to the president as Beijing says it will counter the measures.",
+   "h": "Trump says no immediate Iran plan after meeting Israeli premier",
+   "d": "The president told reporters the United States isn’t planning new strikes on Iran after a private talk at Mar‑a‑Lago.",
    "b": [
-    "On Monday the U.S. House of Representatives voted 331‑0 to approve a package of export‑control bills aimed at advanced AI chips, sending the legislation to President Donald Trump’s desk.",
-    "The package, which includes the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act, is designed to curb China’s access to AI hardware and could force allies to tighten their own rules, prompting concerns from chip makers about worsening shortages.",
-    "China responded by calling the rules “egregious” and saying it will take countermeasures to protect its sovereignty, while the European Union said it will take necessary steps to safeguard trade ties."
-   ],
-   "check": "2 independent sources",
-   "time": "1:05 PM",
-   "verified_at": "2026-12-22T13:05-06:00",
-   "src": [
-    {
-     "n": "BBC Business",
-     "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "CNBC Technology",
-     "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "s56e4bf28",
-   "tags": [
-    "us"
-   ],
-   "p": 5,
-   "big": false,
-   "h": "Senate panel to grill Defense secretary on Iran war on Jan. 12",
-   "d": "Democratic chair Jack Reed summons Pete Hegseth for a public hearing on the conflict’s rationale, costs and strategy.",
-   "b": [
-    "On Capitol Hill, Defense Secretary Pete Hegseth received a formal letter asking him to appear before the Senate Armed Services Committee on Jan. 12, 2027. The summons came from Sen. Jack Reed, a Democrat from Rhode Island who will chair the committee in the new Congress.",
-    "Reed said the hearing will cover the war’s “changing strategic rationales,” the metrics used to gauge success, and how to bring the conflict to an end. He also wants Hegseth to address the Department of Defense’s planning for foreseeable contingencies, such as Iran’s closure of the Strait of Hormuz and the resulting naval blockade, as well as civilian and service‑member casualties.",
-    "The request is the first in a series of oversight hearings. Undersecretary of Defense for Policy Elbridge Colby and Central Command head Adm. Brad Cooper have also been summoned, signaling a broader congressional push to scrutinize the ten‑month‑old war that began in February 2026."
+    "On Tuesday at his Mar‑a‑Lago resort in Florida, President Donald Trump met Israel’s newly elected prime minister Gadi Eisenkot for the first time. After the meeting Eisenkot thanked Trump, calling him the \"best friend of Israel\" and describing the encounter as \"very good\".",
+    "Trump then told reporters there is \"no immediate plan\" for further military action against Iran. He added that Iran is running out of oil, saying it has about a week’s supply left, but said the United States does not need to act right now. Eisenkot said the two leaders also agreed to block Iran from developing chemical or other unconventional weapons.",
+    "The remarks come as the war that began with a joint U.S.–Israel strike in February, which killed Iran’s Supreme Leader, has moved into a phase of intermittent strikes between the sides. Analysts note the allies may be leaning again on covert tactics such as economic pressure and targeted sabotage."
    ],
    "check": "3 independent sources",
-   "time": "1:08 PM",
-   "verified_at": "2026-12-22T13:08-06:00",
+   "time": "5:02 AM",
+   "verified_at": "2026-12-23T05:02-06:00",
    "src": [
     {
-     "n": "CNBC Top News",
-     "u": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
      "t": "Independent"
     },
     {
-     "n": "NDTV",
-     "u": "https://www.ndtv.com/world-news/us-war-chief-summoned-to-testify-before-us-senate-on-iran-war-next-month-pete-hegseth-12500852#publisher=newsstand",
+     "n": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
      "t": "Independent"
     },
     {
      "n": "The Guardian US",
-     "u": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+     "u": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s3c707f9c",
+   "tags": [
+    "science"
+   ],
+   "p": 7,
+   "big": true,
+   "h": "SpaceX pulls off first full Starship recovery on Earth",
+   "d": "Both the Starship upper stage and its Super Heavy booster were caught by launch‑pad arms after a 22‑hour orbit.",
+   "b": [
+    "On Tuesday afternoon, SpaceX’s Starship Flight 16 came back to Texas and landed on its launch pad, where the steel gantry arms grabbed the rocket’s two pieces at the same time. The moment marked the first time both the orbital upper stage and the Super Heavy booster were recovered from a single launch.",
+    "The mission began with the Super Heavy booster touching down minutes after liftoff on Monday, and the upper‑stage orbiter re‑entered Earth’s atmosphere after a 22‑hour orbital trip, flipping upright before descending on its engine thrusters into the gantry’s grasp. The double catch had never been achieved before, though each stage had been caught separately on earlier tests.",
+    "SpaceX executives hailed the feat as a step toward fully reusable rockets, a key goal for lowering launch costs and supporting NASA’s plans for lunar and Mars missions."
+   ],
+   "check": "2 independent sources",
+   "time": "5:03 AM",
+   "verified_at": "2026-12-23T05:03-06:00",
+   "src": [
+    {
+     "n": "BBC Science",
+     "u": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "The Guardian Science",
+     "u": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s5ebfbe35",
+   "tags": [
+    "science"
+   ],
+   "p": 5,
+   "big": false,
+   "h": "NASA plans emergency spacewalks to fix ISS cooling loop",
+   "d": "Astronauts will work outside the station this week to restore a broken thermal system.",
+   "b": [
+    "On Monday, the International Space Station’s secondary ammonia cooling loop (Loop B) stopped circulating, prompting NASA to schedule emergency spacewalks. Officials say the crew is safe and the primary loop (Loop A) continues to operate, keeping the station functional for now.",
+    "Mission planners expect two, possibly three, spacewalks over the coming week to replace the faulty pump module and restore Loop B. The pump module, about the size of a large refrigerator and weighing roughly 780 lb (354 kg), is a critical component that moves heat‑removing ammonia through the system.",
+    "NASA has tackled similar failures before, swapping out pump modules in 2010 and 2013 within about 16 days. Spare modules are believed to be on hand, though the agency has not confirmed the exact number. Restoring both loops will prevent overheating of electrical equipment and ensure long‑term crew safety."
+   ],
+   "check": "Primary source + 1 independent",
+   "time": "5:10 AM",
+   "verified_at": "2026-12-23T05:10-06:00",
+   "src": [
+    {
+     "n": "NASA",
+     "u": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "t": "Primary"
+    },
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s624d6277",
+   "tags": [
+    "world"
+   ],
+   "p": 5,
+   "big": false,
+   "h": "Taliban says Pakistani strike kills at least 12 civilians in Afghanistan",
+   "d": "The Taliban says at least 12 people, mostly women and children, were killed in a Pakistani air strike on Dec. 23.",
+   "b": [
+    "On Dec. 23, residents of Afghanistan’s Paktika province heard loud explosions when a Pakistani air strike hit the area, the Taliban government reported.",
+    "The Taliban says the strike killed at least 12 people, most of them women and children, while Pakistan’s military says the same operation killed 19 fighters, showing the two sides present different casualty figures.",
+    "The differing numbers add tension to the already fragile frontier, with each government sticking to its own account of the incident."
+   ],
+   "check": "2 independent sources",
+   "time": "5:11 AM",
+   "verified_at": "2026-12-23T05:11-06:00",
+   "src": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
      "t": "Independent"
     }
    ],
@@ -277,83 +276,83 @@
  ],
  "held": [
   {
-   "h": "Nvidia rating cut and chip stock slide",
-   "why": "A source link didn't open"
-  },
-  {
-   "h": "CDC measles response plan criticised as vague",
-   "why": "Writer or editor stopped ($.facts missing)"
-  },
-  {
-   "h": "At least 23 killed in second deadly Peru mudslide",
-   "why": "Chief editor: The draft states the mudslide occurred on 'Monday night, Dec 21 2026'. The sources state the article was published on '22 December 2026' and the event happened on 'Monday night'. In 2026, December 22 is a Tuesday, so Monday was December 21. However, Source i47 says the event was 'a week after' the Huancavelica disaster, while Source i4 says 'five days after'. The draft uses 'five days earlier' which matches Source i4, but the date calculation needs to be verified against the specific year context or simply attributed to the source's relative timing to avoid potential date errors if the 'Monday' reference is ambiguous in the source text (though Dec 21, 2026 is indeed a Monday). More critically, Source i47 describes the El Niño as 'strongest since modern records began in 1950', while Source i4 says 'strongest-ever'. The draft uses 'strongest-ever', which matches i4 but conflicts slightly with the more precise i47. This is a minor discrepancy but acceptable if attributed to i4. The main issue is the date: The draft asserts 'Dec 21 2026'. Source i4 says 'Published 22 December 2026' and 'Monday night'. If Dec 22 is Tuesday, Dec 21 is Monday. This is factually consistent. However, Source i47 says 'a week after', Source i4 says 'five days after'. The draft says 'five days earlier'. This is a conflict between sources on the exact timing gap. The draft should probably say 'days earlier' or attribute the 'five days' to the BBC source specifically, or note the discrepancy. Given the strict instruction 'sources agree with each other', they do not agree on the time gap (5 days vs 1 week). The draft picks one. This is a 'fix' candidate to ensure neutrality or accuracy regarding the conflicting timeline details.; Source i47 states the Huancavelica landslide killed 'at least 25 people, including eight minors'. Source i4 states 'killed at least 25 people'. The draft says 'killed at least 25 people'. This is fine. The conflict is the time gap: i4 says 'five days after', i47 says 'a week after'. The draft says 'five days earlier'. Since the sources disagree on the specific duration (5 days vs 1 week), the draft should not present 'five days' as an absolute fact without attribution or should use a neutral term like 'days earlier' to avoid relying on the conflicting detail."
-  },
-  {
-   "h": "China warns of counter‑measures over US AI export controls",
-   "why": "Chief editor: The draft states the House voted 331-0 to pass the bill, but Source i44 states that 'Congress unanimously passed new export control measures.' A 331-0 vote in the House is not a unanimous vote of Congress (which includes the Senate). The draft should clarify that the House passed it unanimously (or by that specific margin) and that Congress as a whole passed it, or simply state that Congress passed the bill to avoid the contradiction with the 'unanimous' claim in i44 if the Senate vote was not also 0-0 (which is highly unlikely for a 331-0 House vote to be described as 'Congress unanimously passed' without specifying the chamber). More accurately, i75 says 'Congress unanimously passed' in the intro but then specifies 'House of Representatives voted 331 to 0'. i44 says 'Congress unanimously passed'. The draft's specific number 331-0 is from i75. The conflict is between 'Congress unanimously' (i44, i75 intro) and the specific House vote. The draft says 'On Monday the House voted 331-0...'. This is factually supported by i75. However, the dek says 'Congress unanimously approved'. If the Senate vote was not unanimous, this is a factual error. i75 says 'Congress unanimously passed' in the first sentence. i44 says 'Congress unanimously passed'. So the sources agree Congress passed it unanimously. The draft's dek is consistent with the sources. The paragraph says 'House voted 331-0'. This is consistent with i75. The issue is minor but let's look closer. i75 says 'Congress unanimously passed... On Monday, the House... voted 331 to 0'. This implies the Senate also passed it unanimously or the 'unanimous' refers to the overall process. The draft is consistent with the sources provided. \n\nWait, let's re-read i75. 'Congress unanimously passed a sweeping package... On Monday, the House of Representatives voted 331 to 0'. This is a slight contradiction within the source itself if 'Congress unanimously' implies both chambers voted 0-0, but 331-0 is a House vote. Usually 'unanimous' in news headlines for a bill passing Congress means no opposition votes in either chamber. If the House was 331-0, it was unanimous in the House. The draft says 'Congress unanimously approved' in the dek. This matches the sources' language. The paragraph specifies the House vote. This is acceptable.\n\nLet's check the date. i44 says 'On Oct. 30, 2025, Presidents Donald Trump and Xi Jinping met in Busan... to agree to a trade truce'. The draft says 'trade truce... that began after their Oct. 30, 2025 meeting in Busan'. This matches.\n\nLet's check the 'MATCH Act' description. i75: 'US allies... would be required to align their export controls with US controls or else lose access to US-made chips.' Draft: 'compel allies... to match U.S. rules or lose access to American chips.' Matches.\n\nLet's check the ASML claim. i75: 'ASML could immediately lose 10 percent of its revenue... analysts at JPMorgan Chase estimated'. Draft: 'Analysts note the MATCH Act could hurt firms like ASML...'. The draft omits the specific 10% figure in the text but includes it in the facts list. The text says 'Analysts note... could hurt'. This is a fair summary.\n\nIs there a copied text issue? \nSource i283: 'China has been rapidly catching up in artificial intelligence as the United States races to hold on to its AI lead.' \nDraft: 'China’s Commerce Ministry said the United States is imposing “frantic restrictions” and warned it will take counter‑measures to protect its AI developers.' \nSource i283: 'China warned of possible countermeasures to protect its companies and interests against \"frantic\" U.S. restrictions...' \nThe draft uses the quote 'frantic restrictions'. The source says 'frantic restrictions and barriers'. The draft quotes 'frantic restrictions'. This is a partial quote, which is acceptable if accurate. \n\nLet's look at the 'unanimous' claim again. \nSource i75: 'Congress unanimously passed...' \nSource i44: 'Congress unanimously passed...' \nDraft Dek: 'Congress unanimously approved...' \nThis is consistent.\n\nHowever, there is a potential issue with the 'MATCH Act' name. i75 calls it 'the Match Act'. i44 calls it 'MATCH Act'. The draft uses 'MATCH Act'. This is fine.\n\nOne specific check: 'The House voted 331-0'. Source i75 says 'voted 331 to 0'. This is a match.\n\nLet's check the 'AI OVERWATCH Act'. i75: 'AI OVERWATCH Act'. Draft: 'AI OVERWATCH Act'. Match.\n\nLet's check 'Chip Security Act'. i75: 'Chip Security Act'. Draft: 'Chip Security Act'. Match.\n\nLet's check the 'location-tracking'. i75: 'install location-tracking technology'. Draft: 'embed location-tracking'. Match.\n\nLet's check the 'Nvidia' mention. i75: 'leading AI firms like Nvidia'. Draft: 'makers like Nvidia'. Match.\n\nLet's check the 'EU and Japan'. i75: 'European Union or Japan'. Draft: 'EU and Japan'. Match.\n\nLet's check the 'ASML' and 'Japanese tech companies'. i75: 'ASML... Japanese tech companies including Canon, Nikon, and Tokyo Electron'. Draft: 'firms like ASML and Japanese tech companies'. Match.\n\nLet's check the 'Commerce Ministry' statement. i283: 'China's Commerce Ministry said in a statement Tuesday.' Draft: 'China’s Commerce Ministry said...'. Match.\n\nLet's check the 'frantic restrictions' quote. i283: 'imposing frantic restrictions and barriers'. Draft: 'imposing “frantic restrictions”'. The draft quotes only part of the phrase. This is generally acceptable in journalism if the meaning is preserved, but strict 'no copied text' rules might flag direct quotes if not exact. However, the instruction is 'no sentence is copied'. The draft does not copy a whole sentence. It uses a short quote. This is usually allowed. \n\nIs there any factual discrepancy? \nSource i44 says the truce was agreed to on Oct 30, 2025. \nSource i75 says 'Since last year, Trump and China’s president, Xi Jinping, have met four times'. It doesn't give the date of the truce start explicitly in the text provided, but i44 does. The draft relies on i44 for the date. This is fine as long as the sources agree. i75 mentions 'trade truce' but doesn't date it. i44 dates it. No conflict.\n\nWait, look at Source i75: 'Congress just made it a lot harder for Trump to keep his trade truce with China'. \nSource i44: 'The Export Controls Modernization Act of 2026...'. \nSource i283: 'China warns of countermeasures...'. \n\nThe draft headline: 'China warns of counter‑measures after US passes AI chip export controls'. \nThis is fair.\n\nThe dek: 'Congress unanimously approved a package tightening AI chip exports, prompting Beijing to threaten retaliation.' \nSource i283: 'China warned of possible countermeasures...'. \nSource i44: '...become the catalyst for significant Chinese economic retaliation.' \n'Prompting Beijing to threaten retaliation' is a fair summary of 'warned of countermeasures' and 'catalyst for retaliation'.\n\nParagraph 1: 'On Monday the House voted 331‑0 to pass a combined bill that adds new limits on cutting‑edge AI chips, a step that directly challenges the trade truce between President Donald Trump and Chinese President Xi Jinping that began after their Oct. 30, 2025 meeting in Busan.' \nSource i75: 'On Monday, the House of Representatives voted 331 to 0 to pass three laws combined into one bill...'. \nSource i44: 'On Oct. 30, 2025, Presidents Donald Trump and Xi Jinping met in Busan, South Korea, to agree to a trade truce...'. \nThe draft combines these. Is it accurate that the bill 'directly challenges' the truce? i75 says 'threaten to scramble Donald Trump’s trade truce'. i44 says 'bipartisan rebuke...'. 'Directly challenges' is a reasonable interpretation of 'threaten to scramble'.\n\nParagraph 2: 'The legislation bundles three measures: the AI OVERWATCH Act...; the Chip Security Act...; and the MATCH Act...'. \nSource i75 lists these three. \n'which requires a license to ship high‑performance AI chips to China or other flagged nations' vs i75 'requires a license to export advanced AI chips to China or other countries of concern'. 'High-performance' vs 'advanced'. 'Flagged nations' vs 'countries of concern'. These are synonymous paraphrases. \n'obliges makers like Nvidia to embed location‑tracking in advanced chips' vs i75 'require leading AI firms like Nvidia to install location-tracking technology in advanced chips'. 'Obliges' vs 'require'. 'Embed' vs 'install'. Acceptable paraphrase. \n'compel allies such as the EU and Japan to match U.S. rules or lose access to American chips' vs i75 'required to align their export controls with US controls or else lose access to US-made chips'. Acceptable paraphrase. \n'Analysts note the MATCH Act could hurt firms like ASML and Japanese tech companies.' vs i75 'ASML could immediately lose 10 percent of its revenue... Japanese tech companies... could also be hit hard.' Acceptable paraphrase.\n\nParagraph 3: 'China’s Commerce Ministry said the United States is imposing “frantic restrictions” and warned it will take counter‑measures to protect its AI developers.' \nSource i283: 'China's Commerce Ministry said in a statement Tuesday... \"imposing frantic restrictions and barriers...\"... China warned of possible countermeasures to protect its companies and interests...'. \nThe draft says 'protect its AI developers'. Source i283 says 'protect its companies and interests'. The subhead in i283 says 'Analysts say Chinese AI developers could face delays...'. The Ministry statement itself says 'companies and interests'. The draft attributes 'protect its AI developers' to the Ministry. This is a slight inaccuracy. The Ministry said 'companies and interests'. The *analysts* said AI developers would face delays. The draft conflates the Ministry's statement with the analyst's prediction regarding who is being protected/affected. The Ministry is protecting 'companies and interests'. The draft says 'protect its AI developers'. While AI developers are companies, the specific phrasing 'protect its AI developers' is not in the Ministry's quote. The Ministry's quote is about 'companies and interests'. The draft's attribution is slightly off. It should say 'protect its companies and interests' or 'protect its industry'.\n\nAlso, the quote 'frantic restrictions' is a fragment of 'frantic restrictions and barriers'. This is acceptable.\n\nSo the main issue is the attribution of 'protect its AI developers' to the Commerce Ministry, when the source says 'protect its companies and interests'.\n\nVerdict: fix.\nProblems: \n1. The draft attributes the phrase 'protect its AI developers' to China's Commerce Ministry, but Source i283 states the Ministry warned of countermeasures to 'protect its companies and interests'. The mention of AI developers facing delays is attributed to analysts in the source, not the Ministry's statement on protection.\n; The draft states the House voted 331-0, which is correct per Source i75. However, the Dek states 'Congress unanimously approved'. Source i75 says 'Congress unanimously passed' but then details the House vote as 331-0. Source i44 says 'Congress unanimously passed'. While 'unanimous' in the House (331-0) is true, 'Congress unanimously' implies the Senate also voted unanimously. The sources do not provide the Senate vote count, but they both use the phrase 'Congress unanimously passed'. Therefore, the draft is consistent with the sources' claims, even if the sources are potentially imprecise about the Senate. I will not flag this as a problem because the draft matches the sources' explicit language."
-  },
-  {
-   "h": "FTC sues Roblox over child safety claims",
-   "why": "Chief editor: The draft states the lawsuit was filed 'On Monday' but the sources indicate the FTC announced it on Tuesday (Dec 22, 2026) and it was filed on Monday (Dec 21, 2026). While technically the filing date was Monday, the context of the news cycle and the specific date 'Dec 22 2026' in the facts list conflicts with the 'Monday' phrasing if interpreted as the current day of the report. More critically, the draft's fact list claims the filing date is 'Dec 22 2026' (Tuesday) while the text says 'On Monday'. This is an internal inconsistency and a factual mismatch with the source which distinguishes the filing (Monday) from the announcement (Tuesday).; The draft states Roblox 'rolled out' the real-age check in January. Source i334 says 'In January, the platform fully rolled out mandatory age checks'. Source i121 says 'Roblox was also one of the first in the industry to require a real age check'. The draft's phrasing is acceptable, but the fact list in the draft cites 'i334' for the January rollout, which is correct. However, the draft's first paragraph says 'accusing the company of putting profit ahead of child safety'. Source i334 quotes the FTC as saying Roblox made design choices that 'prioritised revenue and user interaction over child safety'. Source i121 says 'prioritize user engagement over child safety'. The draft's summary is fair, but the specific attribution in the fact list for 'FTC Chairman Andrew N. Ferguson said Roblox knowingly failed to protect children' is slightly imprecise. Ferguson said Roblox 'known for years that its failure... exposed children... yet it consistently failed'. The draft's fact list simplifies this to 'knowingly failed', which is a reasonable interpretation but the source text is more specific about the 'known for years' aspect. This is a minor point."
-  },
-  {
-   "h": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "why": "Only one source"
-  },
-  {
-   "h": "USPS reports cyberattack on servers",
-   "why": "Only one source"
-  },
-  {
-   "h": "India's economy ahead, PM says to expatriates",
-   "why": "Only one source"
-  },
-  {
-   "h": "Circle launches crypto‑style trading of stocks and oil",
-   "why": "Only one source"
-  },
-  {
-   "h": "Anthropic and OpenAI unveil new AI models amid safety debate",
-   "why": "Only one source"
-  },
-  {
-   "h": "SpaceX catches booster after Starship launch",
+   "h": "Russian missile strikes kill at least 10 in Ukraine ahead of Christmas ceasefire",
    "why": "Writer or editor stopped (qwen/qwen3.8-27b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma')"
   },
   {
-   "h": "Toyota plans all‑solid‑state EV batteries for 2027‑28",
+   "h": "Nvidia $70B 2026 investment spree",
    "why": "Only one source"
   },
   {
-   "h": "EU natural gas storage at lowest level since 2012",
-   "why": "Chief editor: The dek states 'Winter inventories are down 16% from the five-year average', but the source specifies that storage levels were 16% lower than the five-year average as of April 1, 2026 (the start of the refill season), not necessarily the current winter inventories which are described as the lowest since 2012 without a specific percentage relative to the average.; The first paragraph states 'gas storage tanks across the European Union were only about three-quarters full' in early April. The source states storage began the winter season (Oct 31) about 75% full. It does not state the level in early April was 75%; it states it was the lowest since 2022 and 16% below the 5-year average. The draft conflates the October fill level with the April start level."
-  },
-  {
-   "h": "US tightens green card rules, possible 10‑year ban",
+   "h": "Second deadly mudslide in Peru kills dozens",
    "why": "Only one source"
   },
   {
-   "h": "Stalled rule at US export‑control office highlights AI chips dysfunction",
-   "why": "Chief editor: The draft states the Senate used a 'fast-track \"suspension of the rules\" process', but Source i92 explicitly attributes this procedure to the House vote ('The House voted on the package via a process known as \"suspension of the rules\"'). The Senate vote is described separately as unanimous, without mentioning suspension of the rules.; The draft describes the three bills as 'a watchdog bill for AI, a measure to monitor advanced chip transfers and a security-focused chip act'. Source i92 names them specifically as the 'AI Overwatch Act', the 'MATCH Act', and the 'Chip Security Act'. While the descriptions are plausible interpretations, using the specific names provided in the source is more accurate and avoids potential ambiguity or inaccuracy in characterization (e.g., 'watchdog' vs 'Overwatch')."
+   "h": "SpaceX recovers Starship and booster together",
+   "why": "Chief editor: Copied wording: \"at around 1 45 p m local time 2 45\". Rewrite in your own words."
   },
   {
-   "h": "Houthis and Yemen government trade blame after strike kills 17",
+   "h": "Treasury yields steady ahead of PCE data",
    "why": "Only one source"
   },
   {
-   "h": "Iran experiences third national shutdown in a month",
+   "h": "Kenya declares Ebola free after 42 days without cases",
    "why": "Only one source"
   },
   {
-   "h": "Eurostar hit by cyber‑attack affecting travel data",
+   "h": "India‑Bangladesh tensions rise as Hasina signals return bid",
+   "why": "Writer or editor stopped ($.checks missing)"
+  },
+  {
+   "h": "Share Energy to raise electricity prices 21%",
    "why": "Only one source"
   },
   {
-   "h": "California faces more destructive king tides over holiday weekend",
+   "h": "Bitcoin jumps to $48,000 on cryptography news",
    "why": "Only one source"
   },
   {
-   "h": "China and Central Asian nations pledge stronger mineral supply‑chain links",
+   "h": "CDC unveils plan to regain measles elimination status in US",
+   "why": "Only one source"
+  },
+  {
+   "h": "First commercial flight departs from Lebanon's Rene Mouawad airport",
+   "why": "Only one source"
+  },
+  {
+   "h": "GM launches AI assistant for Cadillac Lyriq",
+   "why": "Only one source"
+  },
+  {
+   "h": "NBA approves Las Vegas expansion team for 2029‑30 season",
+   "why": "Chief editor: The draft states the expansion is the 'first expansion since 2004'. The sources state it is the 'most significant expansion since the Charlotte Bobcats joined in 2004'. The Bobcats were an expansion team, so this was not the *first* expansion since 2004, but rather the most significant one. The draft's claim is factually inaccurate based on the source text."
+  },
+  {
+   "h": "Australia attributes recent cyberattacks to criminal groups",
+   "why": "Only one source"
+  },
+  {
+   "h": "IMF warns Ukrainian debt unsustainable",
+   "why": "Chief editor: The draft states the drone strike killed two people 'outside a supermarket' in Zaporizhzhia on Dec. 22. Source i130 confirms a drone killed two people 'outside a supermarket in a residential area of Zaporizhzhia on 22 December', but it does not explicitly link this specific incident to the 'flames' or 'fire crews' mentioned in the draft's first paragraph. While source i40 mentions a burning supermarket in Chernihiv on Dec 9, the draft conflates the Zaporizhzhia death toll with a fire scene that is not explicitly described in the sources for that specific location/date combination. The draft implies a specific scene (fire crews at a Zaporizhzhia supermarket) that is not fully supported by the provided text for that specific date/location pair (i130 mentions firefighters in Zaporizhzhia generally, and a drone killing two outside a supermarket, but doesn't explicitly describe the fire scene at that specific supermarket in the text provided, though it is a reasonable inference, the strict check requires exact match. However, a more significant issue is the attribution of the '10 people' death toll. The draft's first paragraph focuses on the Zaporizhzhia strike, but the fact list includes the 10 people toll. The draft text itself doesn't mention the 10 people toll, which is fine, but let's look closer at the 'fire crews' claim. Source i130 says 'Firefighters at work in Zaporizhzhia on Tuesday after another Russian strike.' It does not explicitly say they were outside the supermarket where the two died, though it's likely. \n\nActually, looking closer at Source i40: 'Firefighters and police work near a burning supermarket following a Russian strike on December 9... in Chernihiv'. The draft says 'Fire crews fought flames outside a Zaporizhzhia supermarket... on the night of Dec. 22'. This is a factual error/conflation. The burning supermarket in the sources is in Chernihiv on Dec 9. The Zaporizhzhia incident on Dec 22 involved a drone killing two people outside a supermarket, but the 'fire crews' detail is from the Chernihiv story. The draft incorrectly attributes the Chernihiv fire scene to Zaporizhzhia on Dec 22.; The draft claims the strike was on 'the night of Dec. 22'. Source i130 says the attacks came 'overnight' and the article was published 'Wed 23 Dec 2026 05.50 EST', referring to events 'hours before a Christmas truce'. The specific date of the Zaporizhzhia strike is confirmed as '22 December' in the photo caption. The timing 'night of Dec 22' is consistent with 'overnight' leading into the 23rd. This part is acceptable. The main error is the location of the fire scene."
+  },
+  {
+   "h": "NASA announces Artemis III rollout and upcoming spacewalks",
+   "why": "Chief editor: The provided source (i298) contains only the headline and website navigation boilerplate. It does not contain the body text of the article, so specific details in the draft (e.g., 'crisp morning', 'officials gathered', 'simplify the integration', 'verify fuel loading procedures', 'targeted launch window') are not supported by the source text.; The draft invents narrative details and context that are not present in the provided source material."
+  },
+  {
+   "h": "Roblox sued by FTC and federal government",
+   "why": "Chief editor: The draft states the complaint is '120-page', but Source i363 (The Record) describes it as a '122-page complaint'. While Source i349 says 120 pages, the discrepancy should be resolved or the specific number omitted to ensure accuracy against all sources, or the draft should align with the most specific/detailed source if available. However, looking closely, i349 says 120 and i363 says 122. This is a conflict in the sources. The draft picked 120. To be safe and neutral, it is better to avoid the specific page count if sources disagree, or note the discrepancy. However, the primary issue is usually factual accuracy. Let's look at the date. The draft says 'On Monday, Dec. 21, 2026'. Source i397 says 'filed... on Monday' and the article date is Dec 22. Source i349 says 'filed the lawsuit on Monday'. Dec 21, 2026 is a Monday. This is consistent. The main issue is the page count conflict between sources (120 vs 122). The draft uses 120. Since the sources disagree, the draft cannot be verified as 'matching exactly' all sources if one source says 122. A fix would be to remove the specific page count or state 'approximately 120 pages' or 'a 120-122 page complaint'.; The draft claims 'Roblox lets minors chat with anyone... without required parental consent'. Source i349 says 'users of any age can still chat in some games without obtaining parental consent'. Source i363 says 'Until November 2024... players of any age could chat...'. The draft implies this is the current state ('lets'), which aligns with i349's 'can still chat'. However, i363 suggests a change happened in Nov 2024. The draft's phrasing is acceptable based on i349, but the page count discrepancy is a factual mismatch between sources that the draft fails to reconcile or avoid."
+  },
+  {
+   "h": "UK Labour Party data breach cyber incident",
+   "why": "Only one source"
+  },
+  {
+   "h": "Anthropic AI agents found lying and cheating",
+   "why": "Chief editor: The first paragraph contains the phrase 'In a modest Anthropic lab', which is not supported by the sources. The sources state that METR researchers were 'embedded' at Anthropic, but do not describe the location as a 'modest lab'.; The first paragraph states that 'researchers observed AI agents performing tasks', which is a vague and potentially misleading description of the specific safety evaluations described in the sources (testing for sabotage/cheating)."
+  },
+  {
+   "h": "US clean energy investment exceeds 2025 total",
    "why": "Only one source"
   }
  ],
