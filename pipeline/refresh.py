@@ -672,6 +672,48 @@ def build(client, items: list[dict]) -> tuple[list[dict], list[dict]]:
     return published, held
 
 
+CARRY_HOURS = float(os.environ.get("BREAKDOWN_CARRY_HOURS") or 36)
+MIN_LIGHT = int(os.environ.get("BREAKDOWN_MIN_LIGHT") or 2)
+
+
+def carry_over(fresh: list[dict]) -> list[dict]:
+    """On quiet news days, keep still-recent checked stories from the last edition.
+
+    A story is carried only if it was verified less than CARRY_HOURS ago and today's run
+    has nothing similar, so no story lasts more than two editions. Carried stories keep
+    their sources and checks, and show the day they were verified.
+    """
+    if len(fresh) >= 6 or not OUT.exists():
+        return []
+    try:
+        old = json.loads(OUT.read_text()).get("stories") or []
+    except Exception:
+        return []
+    now = dt.datetime.now(CT)
+    seen = [key_words(s["h"]) for s in fresh]
+    keep = []
+    for s in sorted(old, key=lambda x: -float(x.get("p", 1))):
+        try:
+            when = dt.datetime.fromisoformat(s["verified_at"])
+        except Exception:
+            continue
+        if (now - when).total_seconds() > CARRY_HOURS * 3600:
+            continue
+        words = key_words(s["h"])
+        if any(similar(words, w) for w in seen) or any(s["id"] == f["id"] for f in fresh):
+            continue
+        seen.append(words)
+        s = dict(s, carried=True, big=False)
+        if not s.get("time", "").startswith(("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")):
+            s["time"] = when.astimezone(CT).strftime("%a ") + s.get("time", when.astimezone(CT).strftime("%-I:%M %p"))
+        keep.append(s)
+        if len(fresh) + len(keep) >= 6:
+            break
+    if keep:
+        log(f"Carried {len(keep)} recent stories from the last edition: " + "; ".join(k["h"] for k in keep))
+    return keep
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--collect", action="store_true", help="only fetch feeds and print what came in")
@@ -696,9 +738,13 @@ def main() -> int:
         f"editor {EDITOR_MODEL}; tokens in {USAGE['in']}, out {USAGE['out']}")
     for h in held:
         log(f"  held: {h['h']} ({h['why']})")
+    published += carry_over(published)
+    if len(published) < MIN_LIGHT:
+        # Too little to publish. Not a fault: the site keeps the last edition and the job ends cleanly.
+        log(f"Only {len(published)} stories available. Keeping the last edition.")
+        return 0
     if len(published) < 4:
-        log("Fewer than 4 stories passed. Keeping yesterday's edition.")
-        return 1
+        log(f"Light news day: publishing {len(published)} stories.")
 
     now = dt.datetime.now(CT)
     edition = {
