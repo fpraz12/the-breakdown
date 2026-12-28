@@ -1,11 +1,172 @@
 {
  "edition": {
-  "date": "2026-12-27",
-  "label": "Sunday, December 27",
-  "built_at": "2026-12-27T22:10:54+00:00",
-  "locked": "4:10 PM CT"
+  "date": "2026-12-28",
+  "label": "Monday, December 28",
+  "built_at": "2026-12-28T11:10:13+00:00",
+  "locked": "5:10 AM CT"
  },
  "stories": [
+  {
+   "id": "s201e1e63",
+   "tags": [
+    "us",
+    "world"
+   ],
+   "p": 10,
+   "big": true,
+   "h": "US says it hit Cuban naval base, Cuba calls strike illegal",
+   "d": "President Trump says a precision attack destroyed a Havana facility, while Cuba’s ambassador denounces it as a breach of law.",
+   "b": [
+    "Early Monday morning, smoke rose from a warehouse at a Cuban navy base in the Port of Havana as U.S. fighter jets flew over the island, according to President Donald Trump’s post on Truth Social.",
+    "Trump said the strike, carried out by F‑35 jets from the Southern Command, dropped 32 bombs on a military facility and naval shipyard, claiming it eliminated an offensive drone and missile program; Defence Secretary Pete Hegseth warned any retaliation would meet “overwhelming force.” No casualties have been reported. Cuba’s communications ministry and its ambassador to Qatar, Enrique Enríquez, described the attack as a violation of international law.",
+    "The episode has heightened diplomatic tension, with the ambassador’s rebuke echoing a broader debate in Washington over possible U.S. intervention in Cuba, a discussion that grew after a cruise ship reported seeing a U.S. Navy warship off Cuba’s coast on Christmas Eve."
+   ],
+   "check": "3 independent sources",
+   "time": "4:53 AM",
+   "verified_at": "2026-12-28T04:53-06:00",
+   "src": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "NPR Politics",
+     "u": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s2ba4beb4",
+   "tags": [
+    "mideast",
+    "world"
+   ],
+   "p": 8,
+   "big": false,
+   "h": "Sudan recalls ambassador to Ethiopia amid border tensions",
+   "d": "Khartoum says Ethiopia is aiding the RSF and plans to close a key crossing.",
+   "b": [
+    "On Sunday Sudan’s foreign ministry announced the recall of its ambassador to Ethiopia, saying the move came as Khartoum accused Addis Ababa of supporting the Rapid Support Forces (RSF). The ministry also said it would shut the Gallabat‑Metema border crossing over security concerns.",
+    "Sudan’s Security and Defence Council labelled Ethiopia an \"aggressor state\" after alleging the RSF used Ethiopian territory to launch attacks into Sudan’s eastern Gadarif region. The civil war, which erupted in April 2023, has already killed thousands and displaced millions of people.",
+    "The International Organisation for Migration reported that 4,975 people fled the border town of Gallabat on Friday and that a further 5,750 residents have been displaced in the surrounding Basunda area since Dec. 5. Sudan’s foreign minister said Khartoum is consulting other countries on whether the African Union headquarters should remain in Addis Ababa."
+   ],
+   "check": "2 independent sources",
+   "time": "4:57 AM",
+   "verified_at": "2026-12-28T04:57-06:00",
+   "src": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "BBC Africa",
+     "u": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s1e759446",
+   "tags": [
+    "cyber",
+    "europe"
+   ],
+   "p": 6,
+   "big": false,
+   "h": "Vodafone reports cyberattack that exposed limited data of under 25,000 customers",
+   "d": "The UK carrier said an unauthorised party accessed a small set of customer details on Dec. 22 and the firm has since notified those customers and secured its systems.",
+   "b": [
+    "On Dec. 22, 2026, Vodafone’s UK network was hit by a cyberattack that breached “limited parts” of its digital environment, according to the company’s statement.",
+    "The investigation found that the intruder accessed “limited information about some customers,” affecting fewer than 25,000 of the carrier’s roughly 30 million users. Vodafone immediately took the affected systems offline, notified each impacted customer with guidance on protection steps, and reported the incident to law‑enforcement and regulators.",
+    "Vodafone says it has detected no further suspicious activity since the breach and that its communication services remain uninterrupted, while it continues to monitor its networks for any new threats."
+   ],
+   "check": "2 independent sources",
+   "time": "5:02 AM",
+   "verified_at": "2026-12-28T05:02-06:00",
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "t": "Independent"
+    },
+    {
+     "n": "The Guardian Technology",
+     "u": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s9a540713",
+   "tags": [
+    "sports"
+   ],
+   "p": 2,
+   "big": false,
+   "h": "Chiefs win, Patriots shut out, Curry out with knee injury",
+   "d": "Sunday saw Kansas City beat San Francisco, New England get blanked by New York, and Stephen Curry miss Monday’s game.",
+   "b": [
+    "In Kansas City, the Chiefs held the 49ers to just nine points, winning 20‑9 and moving to 10‑5 on the season, while San Francisco’s quarterback Brock Purdy threw three turnovers.",
+    "On the AFC wild‑card trail, the New York Jets blanked the Patriots 34‑0, the first shutout New England has suffered with a winning record since 2016.",
+    "Meanwhile, Golden State announced that Stephen Curry will undergo an MRI on his hyper‑extended right knee and will miss the Warriors’ Monday night game in Phoenix."
+   ],
+   "check": "3 independent sources",
+   "time": "5:03 AM",
+   "verified_at": "2026-12-28T05:03-06:00",
+   "src": [
+    {
+     "n": "BBC Sport",
+     "u": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "CBS Sports NFL",
+     "u": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+     "t": "Independent"
+    },
+    {
+     "n": "ESPN NBA",
+     "u": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
   {
    "id": "s41f3551e",
    "tags": [
@@ -13,7 +174,7 @@
     "climate"
    ],
    "p": 8,
-   "big": true,
+   "big": false,
    "h": "Powerful nor'easter bears down on the US East Coast",
    "d": "A fast‑strengthening storm threatens rain, snow and high winds as travelers head home for the holidays.",
    "b": [
@@ -22,7 +183,7 @@
     "Officials urge caution: New Jersey has flood, high‑wind and coastal‑flood watches, and New York Governor Kathy Hochul told residents to pack emergency supplies and avoid travel during the storm’s peak. With about 60 million people across 14 states in its path, the storm could exacerbate recent flooding and cause widespread power outages."
    ],
    "check": "2 independent sources",
-   "time": "3:51 PM",
+   "time": "Sun 3:51 PM",
    "verified_at": "2026-12-27T15:51-06:00",
    "src": [
     {
@@ -42,45 +203,8 @@
     "Numbers match the source",
     "No copied sentences",
     "Neutral tone"
-   ]
-  },
-  {
-   "id": "s65da34c6",
-   "tags": [
-    "fintech",
-    "ai"
    ],
-   "p": 5,
-   "big": false,
-   "h": "Google adds guardrails to Gemini AI to protect encryption",
-   "d": "Google is tightening Gemini after talks with U.S. officials to stop the model from being used to weaken common cryptography.",
-   "b": [
-    "On Dec 27 2026 Google said it will roll out new safety limits for its Gemini AI, beginning with the Carbon and Neon versions. The company said the step comes after detailed talks with security experts and U.S. officials.",
-    "The updated policy now clearly forbids using Gemini to lower the strength of widely used cryptographic schemes, to weaken the mathematical assumptions that underlie encryption, or to narrow the gap between complexity classes in ways that could affect security. Google says the changes are meant to keep the AI from being turned into a tool for breaking internet‑level encryption.",
-    "The move follows a broader industry reaction to a recent NSA‑linked warning and research from Anthropic and OpenAI that identified potential weaknesses in some cryptographic methods, though they said the risk was not immediate. Google joins other firms pledging to speed up the shift to post‑quantum cryptography while tightening AI use rules."
-   ],
-   "check": "2 independent sources",
-   "time": "3:57 PM",
-   "verified_at": "2026-12-27T15:57-06:00",
-   "src": [
-    {
-     "n": "TechCrunch",
-     "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-     "t": "Independent"
-    },
-    {
-     "n": "The Times of India",
-     "u": "https://timesofindia.indiatimes.com/technology/tech-news/google-ceo-sundar-pichai-on-advice-he-takes-from-gemini-before-he-meets-other-ceos-that-he-says-makes-for-a-more-human-connection/articleshow/137065055.cms",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
+   "carried": true
   },
   {
    "id": "sc541c78d",
@@ -98,7 +222,7 @@
     "Health workers say insecurity continues to slow vaccination trials and community outreach, leaving the outbreak the fastest‑growing in Congo’s history and raising concerns about further spread."
    ],
    "check": "2 independent sources",
-   "time": "4:02 PM",
+   "time": "Sun 4:02 PM",
    "verified_at": "2026-12-27T16:02-06:00",
    "src": [
     {
@@ -118,128 +242,91 @@
     "Numbers match the source",
     "No copied sentences",
     "Neutral tone"
-   ]
-  },
-  {
-   "id": "s9f88ef36",
-   "tags": [
-    "world",
-    "europe"
    ],
-   "p": 6,
-   "big": false,
-   "h": "Zelensky warns of massive Russian strikes before New Year ceasefire",
-   "d": "Ukraine’s president says Russia is gearing up for large attacks just days before the holiday pause.",
-   "b": [
-    "At 23:00 local time (21:00 GMT) on the night the Christmas truce ended, a Russian ballistic missile hit Kyiv, killing at least one person and cutting water to a large part of the city, while another strike killed a person in Sloviansk and damage was reported in Zaporizhzhia and Odesa.",
-    "President Volodymyr Zelensky said Ukrainian intelligence has \"clear information\" that Russia is preparing new strikes and warned of a \"massive attack a few days before New Year\" as the second of three short ceasefires approaches, with the next 48‑hour pause set for New Year's Eve and Day and a third scheduled for Jan 5‑7.",
-    "He also highlighted Ukraine’s own offensive, noting that Ukrainian forces hit the Elektrodetal plant in Russia’s Bryansk region – a facility that makes electronics for Kinzhal and Iskander missiles – using only domestically produced FP‑5, Neptune cruise, Sapsan and the new FP‑7 ballistic missiles."
-   ],
-   "check": "2 independent sources",
-   "time": "4:05 PM",
-   "verified_at": "2026-12-27T16:05-06:00",
-   "src": [
-    {
-     "n": "BBC Europe",
-     "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "NDTV",
-     "u": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
+   "carried": true
   }
  ],
  "held": [
   {
-   "h": "Vodafone cyberattack affects limited customer data",
-   "why": "Chief editor: Copied wording: \"unauthorized access to limited parts of its digital environment and\". Rewrite in your own words."
-  },
-  {
-   "h": "Iran nuclear activities intensify",
+   "h": "China begins review of first comprehensive AI law",
    "why": "Only one source"
   },
   {
-   "h": "Israel escalates military action in Lebanon and Hezbollah commander funeral",
-   "why": "Chief editor: The draft states that the funeral took place 'On Saturday', but Source i103 (published 26 December 2026) reports the funeral was held for the commander killed in a strike on Saturday, implying the funeral occurred on Sunday (27 December), which aligns with Source i83's publication date of 27 December. The draft conflates the day of the strike with the day of the funeral.; The draft claims the strike on Abu Issa was 'south of the capital' (Beirut). Source i103 states he was killed in 'the south of the Lebanese capital' (which is ambiguous but likely means South Beirut) and later says he was targeted in 'an area south of Beirut'. Source i83 states the strike was 'south of Beirut'. However, Source i103 also says the IDF hit him 'in the Mount Lebanon area'. While 'south of Beirut' is consistent, the draft's phrasing 'killed him south of the capital' is acceptable, but the timing error is the primary issue. More critically, Source i83 identifies the victim as 'Mohammed Ali Sharf, known as Abu Issa', while Source i103 only uses 'Abu Issa'. The draft uses 'Abu Issa', which is supported by both, so this is not an error, but the date discrepancy is."
+   "h": "Singapore charges Megaspeed in Nvidia AI chip smuggling scandal",
+   "why": "Writer or editor stopped (qwen/qwen3.8-27b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma')"
   },
   {
-   "h": "World’s largest offshore wind farm generates first power",
+   "h": "Cameroon concert crush fatalities and subsequent arrests",
+   "why": "Chief editor: Copied wording: \"tour out of respect for the victims and their families\". Rewrite in your own words."
+  },
+  {
+   "h": "Mt. Gox moves $1.6 billion in bitcoin after months of inactivity",
    "why": "Only one source"
   },
   {
-   "h": "China EVs pose existential threat to U.S. auto market",
-   "why": "Chief editor: Copied wording: \"has ranked among the u k s best selling cars\". Rewrite in your own words."
-  },
-  {
-   "h": "Sudan declares Ethiopia an aggressor state",
-   "why": "Only one source"
-  },
-  {
-   "h": "China rolls out unified PLA data‑sharing system for joint drills",
-   "why": "Only one source"
-  },
-  {
-   "h": "Santa‑Claus‑rally hopes clash with chip export concerns",
-   "why": "A source link didn't open"
-  },
-  {
-   "h": "UK rail disruptions prompt travel warnings",
-   "why": "Writer or editor stopped (openai/gpt-oss-120b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\\\')"
-  },
-  {
-   "h": "Record rush to court before no‑fault evictions end",
-   "why": "Only one source"
-  },
-  {
-   "h": "AI‑driven rogue agents could empty bank accounts, experts warn",
-   "why": "Only one source"
-  },
-  {
-   "h": "First cyclone of the season heads for Queensland, Australia",
-   "why": "Only one source"
-  },
-  {
-   "h": "Astronauts complete six‑hour ISS spacewalk to fix pump",
-   "why": "Only one source"
-  },
-  {
-   "h": "Historic Paris BHV department store closes after 170 years",
-   "why": "Only one source"
-  },
-  {
-   "h": "Bitcoin ‘Santa rally’ reputation largely myth, study finds",
-   "why": "Only one source"
-  },
-  {
-   "h": "US report says it vastly underestimated Iran war campaign",
-   "why": "A source link didn't open"
-  },
-  {
-   "h": "U.S. Navy warship spotted near Cuba amid strike fears",
-   "why": "Chief editor: The draft states the White House and Defense Department 'declined comment,' but the source (i348) says they 'did not immediately respond to CNBC's request for comment.' These are different actions; 'declined' implies a refusal, while the source indicates a lack of immediate response.; The draft states the ship 'vanished from tracking screens,' which is a slightly dramatic interpretation of 'position ceased to appear on tracking platforms.' While close, 'ceased to appear' is more precise and neutral."
-  },
-  {
-   "h": "US Congress passes chips export bill",
-   "why": "Only one source"
+   "h": "Heavy snowfall in Indian-administered Kashmir kills at least nine",
+   "why": "Chief editor: The dek states the event left 'dozens dead or missing', but the sources only confirm at least nine deaths (Guardian) or at least 12 deaths (BBC) and do not provide a figure for missing persons or support the claim of 'dozens' dead.; The headline and dek specify 'Indian-administered Kashmir', but the death toll of 'at least nine' provided by The Guardian (source i55) explicitly includes 'neighbouring Ladakh'. While the draft body text correctly includes Ladakh, the headline/dek attribution is slightly imprecise regarding the geographic scope of the specific number cited, though the BBC source (i13) cites 12 deaths for Indian-administered Kashmir specifically. The primary issue is the 'dozens' claim in the dek which is unsupported."
   },
   {
    "h": "BYD introduces 1,500 kW flash charging on China’s coldest highways",
    "why": "Only one source"
   },
   {
-   "h": "Europe’s push into world‑class EVs may raise U.S. prices",
+   "h": "Record rush to court before no‑fault evictions ended",
+   "why": "Only one source"
+  },
+  {
+   "h": "Google adds guardrails to Gemini to protect cryptography",
+   "why": "Only one source"
+  },
+  {
+   "h": "First cyclone of season threatens Queensland, Victoria and SA",
+   "why": "Only one source"
+  },
+  {
+   "h": "Historic Paris BHV department store closes after 170 years",
+   "why": "Only one source"
+  },
+  {
+   "h": "UK rail passengers urged not to travel due to service disruptions",
+   "why": "Only one source"
+  },
+  {
+   "h": "UK trade deal amendment discussion over Indian whisky stocks",
+   "why": "Only one source"
+  },
+  {
+   "h": "Trump warns AI chip export bill could spark Taiwan attack",
+   "why": "Chief editor: The draft states that 'China’s foreign ministry said it would take \"resolute countermeasures\"', but source i309 attributes this statement to 'China' generally, following Trump's Thursday statement, while source i99 quotes the foreign ministry using different language ('disrupt the international economic and trade order'). The specific phrase 'resolute countermeasures' is not attributed to the foreign ministry in the sources.; The draft claims the bill is 'set to take effect automatically if Trump does not veto it before the end of the year'. Source i309 states 'The bill will become law unless Trump vetoes it before the end of the year.' While similar, 'become law' is the precise legal status mentioned; 'take effect automatically' is an interpretation not explicitly stated in the text, though often implied. More critically, the draft implies a specific timeline for 'taking effect' which isn't in the source, only 'become law'."
+  },
+  {
+   "h": "Lido shifts $400 million in ether after staking breach",
+   "why": "Only one source"
+  },
+  {
+   "h": "Bitcoin mining difficulty set for first annual decline since 2009",
+   "why": "Only one source"
+  },
+  {
+   "h": "Tamil Nadu identifies nine heavily polluted river stretches",
+   "why": "Only one source"
+  },
+  {
+   "h": "Telangana announces ₹80,000 crore road development plan",
+   "why": "Only one source"
+  },
+  {
+   "h": "Japan megabanks pour billions into India’s credit boom",
+   "why": "Only one source"
+  },
+  {
+   "h": "Indian courts explore AI to tackle 50 million pending cases",
+   "why": "Only one source"
+  },
+  {
+   "h": "Yemen war escalation hurts consumers and businesses",
    "why": "Only one source"
   }
  ],
- "feeds_ok": 50
+ "feeds_ok": 52
 }
