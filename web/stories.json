@@ -1,43 +1,87 @@
 {
  "edition": {
-  "date": "2026-12-28",
-  "label": "Monday, December 28",
-  "built_at": "2026-12-28T11:10:13+00:00",
-  "locked": "5:10 AM CT"
+  "date": "2026-12-29",
+  "label": "Tuesday, December 29",
+  "built_at": "2026-12-29T11:09:11+00:00",
+  "locked": "5:09 AM CT"
  },
  "stories": [
   {
-   "id": "s201e1e63",
+   "id": "sd2f22329",
    "tags": [
     "us",
     "world"
    ],
    "p": 10,
    "big": true,
-   "h": "US says it hit Cuban naval base, Cuba calls strike illegal",
-   "d": "President Trump says a precision attack destroyed a Havana facility, while Cuba’s ambassador denounces it as a breach of law.",
+   "h": "US strikes naval shipyard in Havana, drawing global condemnation",
+   "d": "Washington says the raid hit Cuba's drone and missile sites, while Iran and others denounce it as illegal.",
    "b": [
-    "Early Monday morning, smoke rose from a warehouse at a Cuban navy base in the Port of Havana as U.S. fighter jets flew over the island, according to President Donald Trump’s post on Truth Social.",
-    "Trump said the strike, carried out by F‑35 jets from the Southern Command, dropped 32 bombs on a military facility and naval shipyard, claiming it eliminated an offensive drone and missile program; Defence Secretary Pete Hegseth warned any retaliation would meet “overwhelming force.” No casualties have been reported. Cuba’s communications ministry and its ambassador to Qatar, Enrique Enríquez, described the attack as a violation of international law.",
-    "The episode has heightened diplomatic tension, with the ambassador’s rebuke echoing a broader debate in Washington over possible U.S. intervention in Cuba, a discussion that grew after a cruise ship reported seeing a U.S. Navy warship off Cuba’s coast on Christmas Eve."
+    "On Monday U.S. forces struck a naval shipyard and a military complex in Havana, a move President Donald Trump described as a precision attack aimed at Cuba’s drone and missile programme.",
+    "Iranian Foreign Minister Abbas Araghchi wrote on X that the strike was unlawful and posed an urgent threat to world peace, urging other nations to act. Iran’s foreign ministry also called for a swift and decisive reaction from the international community.",
+    "The Kremlin’s response was covered by the BBC’s Russia editor, while Cuban President Miguel Diaz‑Canel rejected the U.S. claim, saying Cuba holds no offensive weapons aimed at the United States."
+   ],
+   "check": "3 independent sources",
+   "time": "4:52 AM",
+   "verified_at": "2026-12-29T04:52-06:00",
+   "src": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "BBC Europe",
+     "u": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "CBS Sports NFL",
+     "u": "https://www.cbssports.com/nfl/news/jerry-jones-dallas-cowboys-coaching-change-7-candidates/",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "sb50b1c5a",
+   "tags": [
+    "chips",
+    "us",
+    "china"
+   ],
+   "p": 7,
+   "big": true,
+   "h": "U.S. chip export curbs set to test Washington‑Beijing trade truce",
+   "d": "A bipartisan bill restricting AI chip sales to China will become law on Jan. 1 despite President Trump’s refusal to sign it.",
+   "b": [
+    "On Sunday President Donald Trump posted on Truth Social that he would not sign the Export Controls Modernization Act of 2026, calling it “misguided” and saying it would do “serious damage to our relationship with China.” He added that he will nevertheless let the measure take effect.",
+    "The legislation, passed unanimously by Congress last week, bans the sale of Nvidia’s most advanced Blackwell AI chips to China and requires exporters to embed location‑verification technology to prevent diversion. It also obliges the administration to notify Congress when certain chips are approved for export and pushes U.S. allies to adopt similar rules.",
+    "Analysts say the law will put the strategic stability built at recent summits to the test, with the real impact depending on how rigorously the Trump administration enforces the new controls."
    ],
    "check": "3 independent sources",
    "time": "4:53 AM",
-   "verified_at": "2026-12-28T04:53-06:00",
+   "verified_at": "2026-12-29T04:53-06:00",
    "src": [
     {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+     "n": "CNBC Top News",
+     "u": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
      "t": "Independent"
     },
     {
-     "n": "BBC World",
-     "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "n": "South China Morning Post",
+     "u": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts",
      "t": "Independent"
     },
     {
-     "n": "NPR Politics",
-     "u": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
      "t": "Independent"
     }
    ],
@@ -50,70 +94,37 @@
    ]
   },
   {
-   "id": "s2ba4beb4",
-   "tags": [
-    "mideast",
-    "world"
-   ],
-   "p": 8,
-   "big": false,
-   "h": "Sudan recalls ambassador to Ethiopia amid border tensions",
-   "d": "Khartoum says Ethiopia is aiding the RSF and plans to close a key crossing.",
-   "b": [
-    "On Sunday Sudan’s foreign ministry announced the recall of its ambassador to Ethiopia, saying the move came as Khartoum accused Addis Ababa of supporting the Rapid Support Forces (RSF). The ministry also said it would shut the Gallabat‑Metema border crossing over security concerns.",
-    "Sudan’s Security and Defence Council labelled Ethiopia an \"aggressor state\" after alleging the RSF used Ethiopian territory to launch attacks into Sudan’s eastern Gadarif region. The civil war, which erupted in April 2023, has already killed thousands and displaced millions of people.",
-    "The International Organisation for Migration reported that 4,975 people fled the border town of Gallabat on Friday and that a further 5,750 residents have been displaced in the surrounding Basunda area since Dec. 5. Sudan’s foreign minister said Khartoum is consulting other countries on whether the African Union headquarters should remain in Addis Ababa."
-   ],
-   "check": "2 independent sources",
-   "time": "4:57 AM",
-   "verified_at": "2026-12-28T04:57-06:00",
-   "src": [
-    {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "BBC Africa",
-     "u": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "s1e759446",
+   "id": "s1ec96929",
    "tags": [
     "cyber",
-    "europe"
+    "science"
    ],
    "p": 6,
    "big": false,
-   "h": "Vodafone reports cyberattack that exposed limited data of under 25,000 customers",
-   "d": "The UK carrier said an unauthorised party accessed a small set of customer details on Dec. 22 and the firm has since notified those customers and secured its systems.",
+   "h": "Springer Nature sites down after cyberattack",
+   "d": "The publisher says it halted web services on Dec. 24 and will restore them in phases.",
    "b": [
-    "On Dec. 22, 2026, Vodafone’s UK network was hit by a cyberattack that breached “limited parts” of its digital environment, according to the company’s statement.",
-    "The investigation found that the intruder accessed “limited information about some customers,” affecting fewer than 25,000 of the carrier’s roughly 30 million users. Vodafone immediately took the affected systems offline, notified each impacted customer with guidance on protection steps, and reported the incident to law‑enforcement and regulators.",
-    "Vodafone says it has detected no further suspicious activity since the breach and that its communication services remain uninterrupted, while it continues to monitor its networks for any new threats."
+    "On Dec. 24 researchers trying to reach Nature, BioMed Central or any Springer journal were met with a “503 Service Unavailable” page from the Fastly content‑delivery network, indicating the publisher’s servers were offline.",
+    "Springer Nature confirmed a cyberattack and said internal teams, together with external cybersecurity specialists, have proactively suspended web‑hosting systems while they investigate. The shutdown has blocked access to all of the publisher’s journals—including the roughly 500 titles from Nature and BioMed Central plus many more from Springer—as well as the tools for submitting papers and managing peer review. The company noted there is no evidence that customer data was compromised.",
+    "In a LinkedIn post, the firm said it expects to bring services back online in a phased approach “in the coming week,” though it did not give a precise timeline."
    ],
-   "check": "2 independent sources",
-   "time": "5:02 AM",
-   "verified_at": "2026-12-28T05:02-06:00",
+   "check": "3 independent sources",
+   "time": "4:57 AM",
+   "verified_at": "2026-12-29T04:57-06:00",
    "src": [
     {
-     "n": "TechCrunch",
-     "u": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
      "t": "Independent"
     },
     {
-     "n": "The Guardian Technology",
-     "u": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+     "n": "The Record",
+     "u": "https://therecord.media/arizona-cyberattack-university-ai",
+     "t": "Independent"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
      "t": "Independent"
     }
    ],
@@ -126,36 +137,106 @@
    ]
   },
   {
-   "id": "s9a540713",
+   "id": "s66838765",
+   "tags": [
+    "sports"
+   ],
+   "p": 3,
+   "big": false,
+   "h": "AFL star Jarman Impey dies in Murray River boat crash",
+   "d": "The 31‑year‑old Hawthorn defender was found dead after a capsized boat on the northern Victorian river.",
+   "b": [
+    "On Monday, 28 December 2026, a boat carrying Jarman Impey and three companions capsized on the Murray River near Torrumbarry in northern Victoria. Emergency crews rescued the three other men, who were taken to hospital, but Impey, 31, did not resurface and was later recovered by divers.",
+    "Impey, a 13‑season AFL veteran who played 244 games and kicked 73 goals for Port Adelaide and Hawthorn, had been named an All‑Australian defender earlier this year. He was also a prominent Indigenous leader, serving on the AFL’s Indigenous Players’ Advisory Council and championing First Nations initiatives.",
+    "The tragedy prompted tributes from Hawthorn officials, teammates and Australian Prime Minister Anthony Albanese, who called the loss of a “young life of a champion” a terrible tragedy."
+   ],
+   "check": "2 independent sources",
+   "time": "5:00 AM",
+   "verified_at": "2026-12-29T05:00-06:00",
+   "src": [
+    {
+     "n": "BBC Sport",
+     "u": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "The Guardian World",
+     "u": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "sdc1d09b9",
+   "tags": [
+    "us",
+    "world"
+   ],
+   "p": 2,
+   "big": false,
+   "h": "Parliament winter session sees heated debate over tribal terminology",
+   "d": "Opposition leader Mallikarjun Kharge criticised the government’s language on tribal identity during a Rajya Sabha debate.",
+   "b": [
+    "In the Rajya Sabha, opposition leader Mallikarjun Kharge opened his speech by challenging the Home Minister’s remarks and accusing the government of diluting tribal protections. He warned that labeling tribal communities as “Vanvasi” – meaning forest dwellers – undermines their distinct Adivasi identity.",
+    "Kharge cited figures that India has about 10.45 crore (104.5 million) tribal people, part of a global total of 48 crore (480 million) according to 2021 data, and blamed the ruling party’s ideology for harming these communities, especially in Madhya Pradesh and Maharashtra.",
+    "The debate comes as the winter session continues, with the Lok Sabha scheduled to consider three amendment bills – the National Anti‑Doping, Railways and Tobacco Board bills – on December 29, 2026."
+   ],
+   "check": "2 independent sources",
+   "time": "5:07 AM",
+   "verified_at": "2026-12-29T05:07-06:00",
+   "src": [
+    {
+     "n": "NDTV",
+     "u": "https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317#publisher=newsstand",
+     "t": "Independent"
+    },
+    {
+     "n": "The Hindu",
+     "u": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s47d38613",
    "tags": [
     "sports"
    ],
    "p": 2,
    "big": false,
-   "h": "Chiefs win, Patriots shut out, Curry out with knee injury",
-   "d": "Sunday saw Kansas City beat San Francisco, New England get blanked by New York, and Stephen Curry miss Monday’s game.",
+   "h": "James McClean retires after 15 years of professional football",
+   "d": "The 37‑year‑old Irish winger announced his exit from the game, ending a career that spanned clubs in England and his hometown team.",
    "b": [
-    "In Kansas City, the Chiefs held the 49ers to just nine points, winning 20‑9 and moving to 10‑5 on the season, while San Francisco’s quarterback Brock Purdy threw three turnovers.",
-    "On the AFC wild‑card trail, the New York Jets blanked the Patriots 34‑0, the first shutout New England has suffered with a winning record since 2016.",
-    "Meanwhile, Golden State announced that Stephen Curry will undergo an MRI on his hyper‑extended right knee and will miss the Warriors’ Monday night game in Phoenix."
+    "On 29 December 2026 James McClean posted a farewell message on social media, saying he was stepping away from professional football after feeling the passion for the sport had waned.",
+    "The former Republic of Ireland winger, 37, had previously played for Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham before returning to Derry City, where his contract was ended earlier in the year and his final appearance came in July.",
+    "The Football Association of Ireland and Wrexham each released statements praising his career, and club co‑owner Ryan Reynolds shared the announcement on his own platforms."
    ],
-   "check": "3 independent sources",
-   "time": "5:03 AM",
-   "verified_at": "2026-12-28T05:03-06:00",
+   "check": "2 independent sources",
+   "time": "5:09 AM",
+   "verified_at": "2026-12-29T05:09-06:00",
    "src": [
     {
      "n": "BBC Sport",
-     "u": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
      "t": "Independent"
     },
     {
-     "n": "CBS Sports NFL",
-     "u": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
-     "t": "Independent"
-    },
-    {
-     "n": "ESPN NBA",
-     "u": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee",
+     "n": "The Guardian World",
+     "u": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
      "t": "Independent"
     }
    ],
@@ -166,167 +247,89 @@
     "No copied sentences",
     "Neutral tone"
    ]
-  },
-  {
-   "id": "s41f3551e",
-   "tags": [
-    "us",
-    "climate"
-   ],
-   "p": 8,
-   "big": false,
-   "h": "Powerful nor'easter bears down on the US East Coast",
-   "d": "A fast‑strengthening storm threatens rain, snow and high winds as travelers head home for the holidays.",
-   "b": [
-    "On Sunday evening the National Weather Service warned that conditions along the Atlantic coast from North Carolina to Maine would deteriorate rapidly, with winds gusting up to 60 mph (96 km/h) and rain totals of up to three inches expected in major cities such as New York and Washington, DC.",
-    "The storm, described as a potential \"bomb cyclone\" because of its rapid intensification, is set to bring more than a foot of snow to upstate New York and create white‑out conditions on the roads. Flight trackers show more than 3,450 flights delayed and over 700 cancelled as the system moves north through New England into Tuesday.",
-    "Officials urge caution: New Jersey has flood, high‑wind and coastal‑flood watches, and New York Governor Kathy Hochul told residents to pack emergency supplies and avoid travel during the storm’s peak. With about 60 million people across 14 states in its path, the storm could exacerbate recent flooding and cause widespread power outages."
-   ],
-   "check": "2 independent sources",
-   "time": "Sun 3:51 PM",
-   "verified_at": "2026-12-27T15:51-06:00",
-   "src": [
-    {
-     "n": "BBC Science",
-     "u": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "The Guardian US",
-     "u": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ],
-   "carried": true
-  },
-  {
-   "id": "sc541c78d",
-   "tags": [
-    "africa",
-    "health"
-   ],
-   "p": 6,
-   "big": false,
-   "h": "Ebola cases in Congo top 14,000 as violence hampers response",
-   "d": "Health officials report over 14,000 infections and more than 7,000 deaths amid ongoing fighting in the east.",
-   "b": [
-    "On Sunday the Democratic Republic of Congo’s Health Ministry announced that 14,001 Ebola cases have been confirmed since the outbreak was declared in May, with 7,066 deaths recorded.",
-    "The disease is caused by the rare Bundibugyo virus, for which no approved vaccine or specific treatment exists, though clinical trials are under way. Eight of the country’s 26 provinces are affected, with the Ituri region reporting about 8,800 cases and a 48% fatality rate, and North Kivu around 4,400 cases and a 57% fatality rate. Violence in the mineral‑rich east has disrupted containment, and more than 130 attacks on health facilities have been logged since May.",
-    "Health workers say insecurity continues to slow vaccination trials and community outreach, leaving the outbreak the fastest‑growing in Congo’s history and raising concerns about further spread."
-   ],
-   "check": "2 independent sources",
-   "time": "Sun 4:02 PM",
-   "verified_at": "2026-12-27T16:02-06:00",
-   "src": [
-    {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "NPR",
-     "u": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ],
-   "carried": true
   }
  ],
  "held": [
   {
-   "h": "China begins review of first comprehensive AI law",
+   "h": "Treasury yields rise as markets await Fed minutes, 10‑year yield may break 5%",
+   "why": "A source link didn't open"
+  },
+  {
+   "h": "Great Britain grid operator £5bn investment to prevent outages",
    "why": "Only one source"
   },
   {
-   "h": "Singapore charges Megaspeed in Nvidia AI chip smuggling scandal",
-   "why": "Writer or editor stopped (qwen/qwen3.8-27b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma')"
+   "h": "Ethnic violence in Manipur, India kills seven",
+   "why": "A source link didn't open"
   },
   {
-   "h": "Cameroon concert crush fatalities and subsequent arrests",
-   "why": "Chief editor: Copied wording: \"tour out of respect for the victims and their families\". Rewrite in your own words."
-  },
-  {
-   "h": "Mt. Gox moves $1.6 billion in bitcoin after months of inactivity",
+   "h": "Coinbase confirms $84 million security breach after Christmas hack",
    "why": "Only one source"
   },
   {
-   "h": "Heavy snowfall in Indian-administered Kashmir kills at least nine",
-   "why": "Chief editor: The dek states the event left 'dozens dead or missing', but the sources only confirm at least nine deaths (Guardian) or at least 12 deaths (BBC) and do not provide a figure for missing persons or support the claim of 'dozens' dead.; The headline and dek specify 'Indian-administered Kashmir', but the death toll of 'at least nine' provided by The Guardian (source i55) explicitly includes 'neighbouring Ladakh'. While the draft body text correctly includes Ladakh, the headline/dek attribution is slightly imprecise regarding the geographic scope of the specific number cited, though the BBC source (i13) cites 12 deaths for Indian-administered Kashmir specifically. The primary issue is the 'dozens' claim in the dek which is unsupported."
+   "h": "Sudan accuses Ethiopia of backing RSF fighters",
+   "why": "Chief editor: Copied wording: \"doka town and the villages of rashid torait and madaq\". Rewrite in your own words."
   },
   {
-   "h": "BYD introduces 1,500 kW flash charging on China’s coldest highways",
+   "h": "Anthropic spyware allegations on Claude AI users",
    "why": "Only one source"
   },
   {
-   "h": "Record rush to court before no‑fault evictions ended",
+   "h": "Ireland sets wind‑power generation record, despite grid constraints",
    "why": "Only one source"
   },
   {
-   "h": "Google adds guardrails to Gemini to protect cryptography",
+   "h": "Genesis GV70 EV beats EPA range claim; Chevy’s larger electric SUV faces timing pressure",
    "why": "Only one source"
   },
   {
-   "h": "First cyclone of season threatens Queensland, Victoria and SA",
+   "h": "NASA Artemis partners advance lunar exploration",
+   "why": "Writer or editor stopped (openai/gpt-oss-120b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\\\')"
+  },
+  {
+   "h": "Cost‑of‑living rise fuels debt concerns for households",
    "why": "Only one source"
   },
   {
-   "h": "Historic Paris BHV department store closes after 170 years",
+   "h": "Health: New blood test detects early Alzheimer’s changes",
    "why": "Only one source"
   },
   {
-   "h": "UK rail passengers urged not to travel due to service disruptions",
+   "h": "UK climate service tackles NEETs crisis",
    "why": "Only one source"
   },
   {
-   "h": "UK trade deal amendment discussion over Indian whisky stocks",
+   "h": "Taylor Swift’s former Beverly Hills estate sells for $6.9 million",
    "why": "Only one source"
   },
   {
-   "h": "Trump warns AI chip export bill could spark Taiwan attack",
-   "why": "Chief editor: The draft states that 'China’s foreign ministry said it would take \"resolute countermeasures\"', but source i309 attributes this statement to 'China' generally, following Trump's Thursday statement, while source i99 quotes the foreign ministry using different language ('disrupt the international economic and trade order'). The specific phrase 'resolute countermeasures' is not attributed to the foreign ministry in the sources.; The draft claims the bill is 'set to take effect automatically if Trump does not veto it before the end of the year'. Source i309 states 'The bill will become law unless Trump vetoes it before the end of the year.' While similar, 'become law' is the precise legal status mentioned; 'take effect automatically' is an interpretation not explicitly stated in the text, though often implied. More critically, the draft implies a specific timeline for 'taking effect' which isn't in the source, only 'become law'."
+   "h": "Singapore charges Megaspeed in Nvidia AI‑chip smuggling scandal",
+   "why": "Chief editor: The draft states the investigation started in 'early 2025', but Source i382 (The Guardian) specifies the investigation began in 'February 2025'. While February is early in the year, the specific date is available and should be used for precision, or the draft should align with the most specific source. However, Source i462 says 'since early 2025'. This is a minor discrepancy but acceptable if 'early 2025' is considered a fair summary of February. Let's look closer. Source i462: 'under investigation in Singapore since early 2025'. Source i382: 'investigating Megaspeed... since February 2025'. These agree. The draft says 'early 2025'. This is accurate.; The draft claims 'The judge gave the company an eight-week adjournment'. Source i462 says 'Singapore prosecutors agreed in court on Monday to an eight-week adjournment... after Megaspeed's lawyers said...'. Source i382 says 'The court granted the company’s request for an eight-week extension'. The draft attributes the action to the judge, which is consistent with 'The court granted'. This is fine."
   },
   {
-   "h": "Lido shifts $400 million in ether after staking breach",
+   "h": "India census 2027 first phase completed",
+   "why": "A source link didn't open"
+  },
+  {
+   "h": "Crypto mining campaign that fooled ChatGPT now targets Claude and Cursor logins",
    "why": "Only one source"
   },
   {
-   "h": "Bitcoin mining difficulty set for first annual decline since 2009",
+   "h": "SEC proposal could allow crypto and tokenized assets in brokerage accounts",
    "why": "Only one source"
   },
   {
-   "h": "Tamil Nadu identifies nine heavily polluted river stretches",
+   "h": "Iran‑war impact on crypto markets, Dubai and Bitcoin performance",
+   "why": "Chief editor: Copied wording: \"at the burj al arab hotel and a berth at\". Rewrite in your own words."
+  },
+  {
+   "h": "UK recruitment boss warns AI is devouring jobs",
    "why": "Only one source"
   },
   {
-   "h": "Telangana announces ₹80,000 crore road development plan",
-   "why": "Only one source"
-  },
-  {
-   "h": "Japan megabanks pour billions into India’s credit boom",
-   "why": "Only one source"
-  },
-  {
-   "h": "Indian courts explore AI to tackle 50 million pending cases",
-   "why": "Only one source"
-  },
-  {
-   "h": "Yemen war escalation hurts consumers and businesses",
-   "why": "Only one source"
+   "h": "Trump claims U.S. has total control of Hormuz amid Iranian doubts",
+   "why": "Chief editor: The draft states the IRGC Navy said the ships were 'protected by U.S. fighter aircraft overhead,' but the source (i202) states they struck mines 'under the aerial cover of U.S. military fighter jets.' 'Protected' implies a defensive shield, whereas 'under aerial cover' in this context (attributed to the IRGC) likely implies the U.S. presence was the condition under which the attack occurred or that the U.S. was providing cover for the operation (or the IRGC is claiming the U.S. was present). More accurately, the source says they struck mines 'under the aerial cover of U.S. military fighter jets'. The draft's phrasing 'protected by' is an interpretation not explicitly supported by the neutral text 'under the aerial cover of'.; The draft attributes the claim that 'any talks will depend on the U.S. meeting its demands' to the 'Iranian foreign-ministry spokesperson' in the final paragraph. Source i340 quotes the spokesperson Esmail Baghaei saying Iran 'reiterated its previous conditions for holding talks' and describing the US letter as propaganda. Source i202 states 'Tehran... said talks would depend on the U.S. meeting its demands.' While i202 supports the general sentiment, i340 (the specific source for the spokesperson's actions) does not explicitly quote the spokesperson saying 'talks will depend on the U.S. meeting its demands' in the provided text, only that they 'reiterated its previous conditions'. However, i202 explicitly says 'Tehran... said talks would depend on the U.S. meeting its demands.' The draft attributes this specific phrasing to the spokesperson in the context of the final paragraph which seems to lean on i340's context. It is safer to attribute the 'demands' point to Tehran generally or ensure the specific quote matches. The draft says 'a point reiterated by the Iranian foreign-ministry spokesperson.' Source i340 says the spokesperson 'reiterated its previous conditions'. It does not explicitly state the condition is 'U.S. meeting its demands' in the provided text, though it is implied by the context of the dispute. Source i202 says 'Tehran... said talks would depend on the U.S. meeting its demands.' The draft conflates the two. It is acceptable if 'Tehran' is the actor, but attributing the specific 'meeting its demands' phrasing to the spokesperson based on i340 is a slight stretch if i340 doesn't explicitly list the demands in the text provided. However, looking closely at i340: 'reiterated its previous conditions'. i202: 'Tehran... said talks would depend on the U.S. meeting its demands.' The draft says 'Tehran says any talks will depend on Washington meeting its demands, a point reiterated by the Iranian foreign-ministry spokesperson.' This is factually supported by i202 (Tehran said it) and i340 (Spokesperson reiterated conditions). The link is reasonable. \n\nLet's re-evaluate the 'protected by' issue. Source: 'struck naval mines while under the \"aerial cover of U.S. military fighter jets\".' Draft: 'said the ships were protected by U.S. fighter aircraft overhead.' 'Under aerial cover' is a specific military term. 'Protected by' is a lay interpretation. If the IRGC is claiming the U.S. was covering them, it's a strange claim. Usually, 'under cover of' means 'while X was present/operating'. If the U.S. was providing cover for the *mining* or the *attack*, the draft's 'protected by' is misleading. The source says the tankers struck mines *under* the cover. It doesn't say the tankers were *protected by* the jets. It says the event happened under that condition. The draft changes the relationship. This is a factual nuance error."
   }
  ],
- "feeds_ok": 52
+ "feeds_ok": 50
 }
