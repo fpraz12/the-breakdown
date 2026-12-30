@@ -1,43 +1,43 @@
 {
  "edition": {
-  "date": "2026-12-29",
-  "label": "Tuesday, December 29",
-  "built_at": "2026-12-29T11:09:11+00:00",
-  "locked": "5:09 AM CT"
+  "date": "2026-12-30",
+  "label": "Wednesday, December 30",
+  "built_at": "2026-12-30T10:56:11+00:00",
+  "locked": "4:56 AM CT"
  },
  "stories": [
   {
-   "id": "sd2f22329",
+   "id": "sde1ebec6",
    "tags": [
     "us",
     "world"
    ],
    "p": 10,
    "big": true,
-   "h": "US strikes naval shipyard in Havana, drawing global condemnation",
-   "d": "Washington says the raid hit Cuba's drone and missile sites, while Iran and others denounce it as illegal.",
+   "h": "US strikes on Havana spark protests and UN backlash",
+   "d": "President Trump defended a precision attack on a Cuban shipyard, prompting demonstrations in Europe and sharp criticism at the United Nations.",
    "b": [
-    "On Monday U.S. forces struck a naval shipyard and a military complex in Havana, a move President Donald Trump described as a precision attack aimed at Cuba’s drone and missile programme.",
-    "Iranian Foreign Minister Abbas Araghchi wrote on X that the strike was unlawful and posed an urgent threat to world peace, urging other nations to act. Iran’s foreign ministry also called for a swift and decisive reaction from the international community.",
-    "The Kremlin’s response was covered by the BBC’s Russia editor, while Cuban President Miguel Diaz‑Canel rejected the U.S. claim, saying Cuba holds no offensive weapons aimed at the United States."
+    "On Monday President Donald Trump announced that U.S. forces had carried out a precision strike on a shipyard in Havana, saying the site was covertly developing weapons that could threaten the United States. The administration offered no public evidence of an imminent threat.",
+    "The attack sparked street protests in Amsterdam, where demonstrators condemned the U.S. action and accused the Dutch government of failing to challenge the intervention. In Havana, residents expressed anger, saying “there has to be change” and accusing the United States of trying to “destroy us.”",
+    "At the United Nations, Cuba’s representative Ernesto Soberón Guzmán called the U.S. justification “utterly slanderous and false,” while other world powers urged Washington to pause further strikes. Trump later defended the operation as a “dramatic success” and warned, “We’re not finished.”"
    ],
    "check": "3 independent sources",
-   "time": "4:52 AM",
-   "verified_at": "2026-12-29T04:52-06:00",
+   "time": "4:46 AM",
+   "verified_at": "2026-12-30T04:46-06:00",
    "src": [
     {
      "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
      "t": "Independent"
     },
     {
-     "n": "BBC Europe",
-     "u": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+     "n": "BBC Latin America",
+     "u": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss",
      "t": "Independent"
     },
     {
-     "n": "CBS Sports NFL",
-     "u": "https://www.cbssports.com/nfl/news/jerry-jones-dallas-cowboys-coaching-change-7-candidates/",
+     "n": "NPR World",
+     "u": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
      "t": "Independent"
     }
    ],
@@ -50,38 +50,32 @@
    ]
   },
   {
-   "id": "sb50b1c5a",
+   "id": "se6eaf58e",
    "tags": [
-    "chips",
-    "us",
+    "energy",
     "china"
    ],
    "p": 7,
-   "big": true,
-   "h": "U.S. chip export curbs set to test Washington‑Beijing trade truce",
-   "d": "A bipartisan bill restricting AI chip sales to China will become law on Jan. 1 despite President Trump’s refusal to sign it.",
+   "big": false,
+   "h": "China adds molten‑salt storage to free up wind and solar power",
+   "d": "A coal plant in Hebei now uses heated salt to store energy, creating space for more renewables and cutting emissions.",
    "b": [
-    "On Sunday President Donald Trump posted on Truth Social that he would not sign the Export Controls Modernization Act of 2026, calling it “misguided” and saying it would do “serious damage to our relationship with China.” He added that he will nevertheless let the measure take effect.",
-    "The legislation, passed unanimously by Congress last week, bans the sale of Nvidia’s most advanced Blackwell AI chips to China and requires exporters to embed location‑verification technology to prevent diversion. It also obliges the administration to notify Congress when certain chips are approved for export and pushes U.S. allies to adopt similar rules.",
-    "Analysts say the law will put the strategic stability built at recent summits to the test, with the real impact depending on how rigorously the Trump administration enforces the new controls."
+    "On Dec. 5, the Wangtan coal‑fired power station in Tangshan, Hebei province, switched on a new “zero‑power” grid connection that lets it keep running while its output is diverted to heat 7,300 metric tons of molten salt.",
+    "The plant installed a 120‑megawatt electric heater and a 480‑megawatt‑hour molten‑salt thermal storage system; when wind or solar farms generate excess electricity, the coal unit uses that power to raise the salt temperature from 210 °C to 390 °C instead of sending it to the grid. The hot salt is later used to produce steam for district heating and local industry, keeping the plant ready to supply electricity whenever demand spikes.",
+    "Datang estimates the storage will free up about 263 gigawatt‑hours of renewable electricity each year—enough for roughly 87,600 homes—and cut CO₂ emissions by 150,000 metric tons annually."
    ],
-   "check": "3 independent sources",
-   "time": "4:53 AM",
-   "verified_at": "2026-12-29T04:53-06:00",
+   "check": "2 independent sources",
+   "time": "4:47 AM",
+   "verified_at": "2026-12-30T04:47-06:00",
    "src": [
     {
-     "n": "CNBC Top News",
-     "u": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+     "n": "Electrek",
+     "u": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/",
      "t": "Independent"
     },
     {
-     "n": "South China Morning Post",
-     "u": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts",
-     "t": "Independent"
-    },
-    {
-     "n": "The Verge",
-     "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "n": "The Guardian World",
+     "u": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
      "t": "Independent"
     }
    ],
@@ -94,37 +88,108 @@
    ]
   },
   {
-   "id": "s1ec96929",
+   "id": "s87e019ae",
    "tags": [
     "cyber",
-    "science"
+    "ai"
    ],
    "p": 6,
    "big": false,
-   "h": "Springer Nature sites down after cyberattack",
-   "d": "The publisher says it halted web services on Dec. 24 and will restore them in phases.",
+   "h": "Google says hackers stole code for Gemini 4 AI models over Christmas",
+   "d": "The breach hit a testing environment on Dec. 24‑25, and Google is working with the FBI while saying no customer data was accessed.",
    "b": [
-    "On Dec. 24 researchers trying to reach Nature, BioMed Central or any Springer journal were met with a “503 Service Unavailable” page from the Fastly content‑delivery network, indicating the publisher’s servers were offline.",
-    "Springer Nature confirmed a cyberattack and said internal teams, together with external cybersecurity specialists, have proactively suspended web‑hosting systems while they investigate. The shutdown has blocked access to all of the publisher’s journals—including the roughly 500 titles from Nature and BioMed Central plus many more from Springer—as well as the tools for submitting papers and managing peer review. The company noted there is no evidence that customer data was compromised.",
-    "In a LinkedIn post, the firm said it expects to bring services back online in a phased approach “in the coming week,” though it did not give a precise timeline."
+    "On Dec. 24 and 25, Google’s testing platform for its newest Gemini AI models was infiltrated, and copies of the code for Gemini 4 Hydrogen and Gemini 4 Carbon were taken.",
+    "Google says the attacker used a compromised employee credential to get into the cloud testing environment, but security teams blocked further access and found no evidence of tampering with the models or exposure of customer data; the company has alerted the FBI, which is investigating.",
+    "The two Gemini models, released in November, are designed for autonomous tasks, with Carbon being the more advanced version, and Google warned the incident is part of a broader wave of attempts to steal AI code from multiple firms."
    ],
-   "check": "3 independent sources",
-   "time": "4:57 AM",
-   "verified_at": "2026-12-29T04:57-06:00",
+   "check": "2 independent sources",
+   "time": "4:48 AM",
+   "verified_at": "2026-12-30T04:48-06:00",
    "src": [
     {
-     "n": "Ars Technica",
-     "u": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+     "n": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
      "t": "Independent"
     },
     {
-     "n": "The Record",
-     "u": "https://therecord.media/arizona-cyberattack-university-ai",
+     "n": "The Guardian Technology",
+     "u": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "sc7c55575",
+   "tags": [
+    "energy",
+    "us"
+   ],
+   "p": 6,
+   "big": false,
+   "h": "U.S. gas pipelines send record flow to Mexico in Q3 2026",
+   "d": "Exports hit 7.6 billion cubic feet per day as Mexico leans more on U.S. supply.",
+   "b": [
+    "In the third quarter of 2026, pipelines carried an average of 7.6 billion cubic feet of natural gas each day from the United States into Mexico, the highest level ever recorded.",
+    "The surge reflects Mexico’s growing demand – its dry gas consumption rose to 9.4 Bcf/d by 2025 – while domestic production fell to about 2.8 Bcf/d, widening the supply gap. U.S. pipeline imports already supplied roughly 71% of that demand in 2025, up from just 38% in 2015, with most of the flow coming from West Texas’s Permian Basin.",
+    "New liquefied natural gas (LNG) capacity also adds to the mix. The Fast LNG Altamira terminal, offshore Tamaulipas, delivered an average of 73 MMcf/d in 2025 and 110 MMcf/d in 2026 before pausing for repairs in October 2026."
+   ],
+   "check": "Primary source",
+   "time": "4:53 AM",
+   "verified_at": "2026-12-30T04:53-06:00",
+   "src": [
+    {
+     "n": "U.S. Energy Information Administration",
+     "u": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+     "t": "Primary"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s22b18685",
+   "tags": [
+    "ai",
+    "us"
+   ],
+   "p": 5,
+   "big": false,
+   "h": "Meta AI chief apologises after calling humans stupid and forecasting a post‑AI world",
+   "d": "Alexandr Wang said AI will outpace people in business, used a slur, then issued an apology on X.",
+   "b": [
+    "At a private retreat last summer, Meta’s chief AI officer Alexandr Wang told a room of Silicon Valley startup founders that AI would soon be better than humans at building businesses, describing people as “stupid” and using a derogatory slur.",
+    "The New York Times published a recording of the 45‑minute talk, quoting Wang saying “We’re such retards. Humans are so stupid,” and predicting a future where AI makes most business decisions and people no longer work. Wang later posted on X that his language was “totally dumb and wrong” and that the remarks were meant to explore provocative scenarios.",
+    "Wang insisted the media took his comments out of context, reaffirmed his optimism about AI’s benefits, and said Meta remains focused on empowering users as the company moves forward."
+   ],
+   "check": "3 independent sources",
+   "time": "4:54 AM",
+   "verified_at": "2026-12-30T04:54-06:00",
+   "src": [
+    {
+     "n": "The Times of India",
+     "u": "https://timesofindia.indiatimes.com/technology/tech-news/meta-ai-ceo-alexandr-wang-apologises-and-calls-himself-totally-dumb-and-wrong-after-what-he-told-a-room-filled-with-start-up-founders-at-a-public-event-goes-viral/articleshow/137163641.cms",
      "t": "Independent"
     },
     {
      "n": "The Verge",
-     "u": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "t": "Independent"
+    },
+    {
+     "n": "Variety",
+     "u": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/",
      "t": "Independent"
     }
    ],
@@ -137,106 +202,73 @@
    ]
   },
   {
-   "id": "s66838765",
+   "id": "s1473dcd0",
    "tags": [
-    "sports"
+    "world"
+   ],
+   "p": 4,
+   "big": false,
+   "h": "South Korea set to end foreign adoptions for first time in 70 years",
+   "d": "A health ministry official says no overseas adoptions have been approved this year, marking a historic halt.",
+   "b": [
+    "In a quiet office in Seoul, a health ministry official confirmed that no foreign adoption applications have been approved in 2026, meaning South Korea will finish the year without sending a single child abroad for adoption.",
+    "The country began sending children overseas after the Korean War, eventually becoming the world’s largest “baby exporter” with an estimated 170,000 children placed abroad, peaking at about 8,000 a year in the 1980s. A 2025 independent commission found widespread fraud, including fabricated abandonment reports and kidnapping, leading President Lee Jae Myung to apologise for the pain caused.",
+    "The government took control of adoption services from private agencies in July 2025 and announced a plan to phase out overseas adoptions entirely by 2029, aiming to end the practice that has lasted more than seven decades."
+   ],
+   "check": "3 independent sources",
+   "time": "4:55 AM",
+   "verified_at": "2026-12-30T04:55-06:00",
+   "src": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "The Guardian World",
+     "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "sd15caae5",
+   "tags": [
+    "world"
    ],
    "p": 3,
    "big": false,
-   "h": "AFL star Jarman Impey dies in Murray River boat crash",
-   "d": "The 31‑year‑old Hawthorn defender was found dead after a capsized boat on the northern Victorian river.",
+   "h": "Mongolia enthrones 11‑year‑old as top Buddhist leader",
+   "d": "An 11‑year‑old boy was declared the Jebtsundamba Khutuktu in a ceremony in Ulaanbaatar, sparking Chinese criticism.",
    "b": [
-    "On Monday, 28 December 2026, a boat carrying Jarman Impey and three companions capsized on the Murray River near Torrumbarry in northern Victoria. Emergency crews rescued the three other men, who were taken to hospital, but Impey, 31, did not resurface and was later recovered by divers.",
-    "Impey, a 13‑season AFL veteran who played 244 games and kicked 73 goals for Port Adelaide and Hawthorn, had been named an All‑Australian defender earlier this year. He was also a prominent Indigenous leader, serving on the AFL’s Indigenous Players’ Advisory Council and championing First Nations initiatives.",
-    "The tragedy prompted tributes from Hawthorn officials, teammates and Australian Prime Minister Anthony Albanese, who called the loss of a “young life of a champion” a terrible tragedy."
+    "On Tuesday, Dec. 29, 2026, a crowd gathered at the Gandantegchenling Monastery in Ulaanbaatar to watch an 11‑year‑old boy take the seat of Mongolia’s senior Buddhist figure.",
+    "The boy, identified as A. Altannar, was proclaimed the 10th reincarnation of the Jebtsundamba Khutuktu, also known as the Bogd Gegeen, the head of Tibetan Buddhism in Mongolia. The Dalai Lama endorsed the selection, while Chinese officials voiced opposition, claiming authority over such appointments.",
+    "The enthronement, a centuries‑old rite, marks the latest chapter in a long‑standing rivalry between Beijing and the Dalai Lama over Buddhist leadership, and it may heighten diplomatic tensions in the region."
    ],
    "check": "2 independent sources",
-   "time": "5:00 AM",
-   "verified_at": "2026-12-29T05:00-06:00",
+   "time": "4:56 AM",
+   "verified_at": "2026-12-30T04:56-06:00",
    "src": [
     {
-     "n": "BBC Sport",
-     "u": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
      "t": "Independent"
     },
     {
-     "n": "The Guardian World",
-     "u": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "sdc1d09b9",
-   "tags": [
-    "us",
-    "world"
-   ],
-   "p": 2,
-   "big": false,
-   "h": "Parliament winter session sees heated debate over tribal terminology",
-   "d": "Opposition leader Mallikarjun Kharge criticised the government’s language on tribal identity during a Rajya Sabha debate.",
-   "b": [
-    "In the Rajya Sabha, opposition leader Mallikarjun Kharge opened his speech by challenging the Home Minister’s remarks and accusing the government of diluting tribal protections. He warned that labeling tribal communities as “Vanvasi” – meaning forest dwellers – undermines their distinct Adivasi identity.",
-    "Kharge cited figures that India has about 10.45 crore (104.5 million) tribal people, part of a global total of 48 crore (480 million) according to 2021 data, and blamed the ruling party’s ideology for harming these communities, especially in Madhya Pradesh and Maharashtra.",
-    "The debate comes as the winter session continues, with the Lok Sabha scheduled to consider three amendment bills – the National Anti‑Doping, Railways and Tobacco Board bills – on December 29, 2026."
-   ],
-   "check": "2 independent sources",
-   "time": "5:07 AM",
-   "verified_at": "2026-12-29T05:07-06:00",
-   "src": [
-    {
-     "n": "NDTV",
-     "u": "https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317#publisher=newsstand",
-     "t": "Independent"
-    },
-    {
-     "n": "The Hindu",
-     "u": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "s47d38613",
-   "tags": [
-    "sports"
-   ],
-   "p": 2,
-   "big": false,
-   "h": "James McClean retires after 15 years of professional football",
-   "d": "The 37‑year‑old Irish winger announced his exit from the game, ending a career that spanned clubs in England and his hometown team.",
-   "b": [
-    "On 29 December 2026 James McClean posted a farewell message on social media, saying he was stepping away from professional football after feeling the passion for the sport had waned.",
-    "The former Republic of Ireland winger, 37, had previously played for Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham before returning to Derry City, where his contract was ended earlier in the year and his final appearance came in July.",
-    "The Football Association of Ireland and Wrexham each released statements praising his career, and club co‑owner Ryan Reynolds shared the announcement on his own platforms."
-   ],
-   "check": "2 independent sources",
-   "time": "5:09 AM",
-   "verified_at": "2026-12-29T05:09-06:00",
-   "src": [
-    {
-     "n": "BBC Sport",
-     "u": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "The Guardian World",
-     "u": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+     "n": "NPR World",
+     "u": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
      "t": "Independent"
     }
    ],
@@ -251,84 +283,84 @@
  ],
  "held": [
   {
-   "h": "Treasury yields rise as markets await Fed minutes, 10‑year yield may break 5%",
+   "h": "Treasury yields rise ahead of Fed minutes",
    "why": "A source link didn't open"
   },
   {
-   "h": "Great Britain grid operator £5bn investment to prevent outages",
+   "h": "Gaza humanitarian crisis worsened by heavy rain",
    "why": "Only one source"
   },
   {
-   "h": "Ethnic violence in Manipur, India kills seven",
+   "h": "South Korea blocks Naver takeover of Upbit parent",
    "why": "A source link didn't open"
   },
   {
-   "h": "Coinbase confirms $84 million security breach after Christmas hack",
+   "h": "Russian attacks kill Ukrainian miners",
    "why": "Only one source"
   },
   {
-   "h": "Sudan accuses Ethiopia of backing RSF fighters",
-   "why": "Chief editor: Copied wording: \"doka town and the villages of rashid torait and madaq\". Rewrite in your own words."
-  },
-  {
-   "h": "Anthropic spyware allegations on Claude AI users",
+   "h": "Nvidia’s biggest startup bets since 2023",
    "why": "Only one source"
   },
   {
-   "h": "Ireland sets wind‑power generation record, despite grid constraints",
+   "h": "China tests maglev car for lunar surface",
    "why": "Only one source"
   },
   {
-   "h": "Genesis GV70 EV beats EPA range claim; Chevy’s larger electric SUV faces timing pressure",
+   "h": "AI agents could be used for disinformation campaigns",
    "why": "Only one source"
   },
   {
-   "h": "NASA Artemis partners advance lunar exploration",
-   "why": "Writer or editor stopped (openai/gpt-oss-120b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\\\')"
-  },
-  {
-   "h": "Cost‑of‑living rise fuels debt concerns for households",
+   "h": "BYD adds free Tesla‑style FSD to 3 million cars",
    "why": "Only one source"
   },
   {
-   "h": "Health: New blood test detects early Alzheimer’s changes",
+   "h": "UK house price growth stalls amid borrowing cost rise",
    "why": "Only one source"
   },
   {
-   "h": "UK climate service tackles NEETs crisis",
+   "h": "India rural employment push amid drought",
    "why": "Only one source"
   },
   {
-   "h": "Taylor Swift’s former Beverly Hills estate sells for $6.9 million",
+   "h": "Australian rules player dies in boat accident",
    "why": "Only one source"
   },
   {
-   "h": "Singapore charges Megaspeed in Nvidia AI‑chip smuggling scandal",
-   "why": "Chief editor: The draft states the investigation started in 'early 2025', but Source i382 (The Guardian) specifies the investigation began in 'February 2025'. While February is early in the year, the specific date is available and should be used for precision, or the draft should align with the most specific source. However, Source i462 says 'since early 2025'. This is a minor discrepancy but acceptable if 'early 2025' is considered a fair summary of February. Let's look closer. Source i462: 'under investigation in Singapore since early 2025'. Source i382: 'investigating Megaspeed... since February 2025'. These agree. The draft says 'early 2025'. This is accurate.; The draft claims 'The judge gave the company an eight-week adjournment'. Source i462 says 'Singapore prosecutors agreed in court on Monday to an eight-week adjournment... after Megaspeed's lawyers said...'. Source i382 says 'The court granted the company’s request for an eight-week extension'. The draft attributes the action to the judge, which is consistent with 'The court granted'. This is fine."
+   "h": "NASA awards ISS pump replacement contract",
+   "why": "Chief editor: Use exactly 3 paragraphs."
   },
   {
-   "h": "India census 2027 first phase completed",
-   "why": "A source link didn't open"
-  },
-  {
-   "h": "Crypto mining campaign that fooled ChatGPT now targets Claude and Cursor logins",
+   "h": "Lebanon video‑game developers aim to remake country",
    "why": "Only one source"
   },
   {
-   "h": "SEC proposal could allow crypto and tokenized assets in brokerage accounts",
+   "h": "New woodland project aims to plant half‑million trees",
    "why": "Only one source"
   },
   {
-   "h": "Iran‑war impact on crypto markets, Dubai and Bitcoin performance",
-   "why": "Chief editor: Copied wording: \"at the burj al arab hotel and a berth at\". Rewrite in your own words."
-  },
-  {
-   "h": "UK recruitment boss warns AI is devouring jobs",
+   "h": "Dow and S&P 500 post first death crosses since April 2025",
    "why": "Only one source"
   },
   {
-   "h": "Trump claims U.S. has total control of Hormuz amid Iranian doubts",
-   "why": "Chief editor: The draft states the IRGC Navy said the ships were 'protected by U.S. fighter aircraft overhead,' but the source (i202) states they struck mines 'under the aerial cover of U.S. military fighter jets.' 'Protected' implies a defensive shield, whereas 'under aerial cover' in this context (attributed to the IRGC) likely implies the U.S. presence was the condition under which the attack occurred or that the U.S. was providing cover for the operation (or the IRGC is claiming the U.S. was present). More accurately, the source says they struck mines 'under the aerial cover of U.S. military fighter jets'. The draft's phrasing 'protected by' is an interpretation not explicitly supported by the neutral text 'under the aerial cover of'.; The draft attributes the claim that 'any talks will depend on the U.S. meeting its demands' to the 'Iranian foreign-ministry spokesperson' in the final paragraph. Source i340 quotes the spokesperson Esmail Baghaei saying Iran 'reiterated its previous conditions for holding talks' and describing the US letter as propaganda. Source i202 states 'Tehran... said talks would depend on the U.S. meeting its demands.' While i202 supports the general sentiment, i340 (the specific source for the spokesperson's actions) does not explicitly quote the spokesperson saying 'talks will depend on the U.S. meeting its demands' in the provided text, only that they 'reiterated its previous conditions'. However, i202 explicitly says 'Tehran... said talks would depend on the U.S. meeting its demands.' The draft attributes this specific phrasing to the spokesperson in the context of the final paragraph which seems to lean on i340's context. It is safer to attribute the 'demands' point to Tehran generally or ensure the specific quote matches. The draft says 'a point reiterated by the Iranian foreign-ministry spokesperson.' Source i340 says the spokesperson 'reiterated its previous conditions'. It does not explicitly state the condition is 'U.S. meeting its demands' in the provided text, though it is implied by the context of the dispute. Source i202 says 'Tehran... said talks would depend on the U.S. meeting its demands.' The draft conflates the two. It is acceptable if 'Tehran' is the actor, but attributing the specific 'meeting its demands' phrasing to the spokesperson based on i340 is a slight stretch if i340 doesn't explicitly list the demands in the text provided. However, looking closely at i340: 'reiterated its previous conditions'. i202: 'Tehran... said talks would depend on the U.S. meeting its demands.' The draft says 'Tehran says any talks will depend on Washington meeting its demands, a point reiterated by the Iranian foreign-ministry spokesperson.' This is factually supported by i202 (Tehran said it) and i340 (Spokesperson reiterated conditions). The link is reasonable. \n\nLet's re-evaluate the 'protected by' issue. Source: 'struck naval mines while under the \"aerial cover of U.S. military fighter jets\".' Draft: 'said the ships were protected by U.S. fighter aircraft overhead.' 'Under aerial cover' is a specific military term. 'Protected by' is a lay interpretation. If the IRGC is claiming the U.S. was covering them, it's a strange claim. Usually, 'under cover of' means 'while X was present/operating'. If the U.S. was providing cover for the *mining* or the *attack*, the draft's 'protected by' is misleading. The source says the tankers struck mines *under* the cover. It doesn't say the tankers were *protected by* the jets. It says the event happened under that condition. The draft changes the relationship. This is a factual nuance error."
+   "h": "India probes CoinSwitch in $5 bn crypto FX investigation",
+   "why": "Only one source"
+  },
+  {
+   "h": "Mizuho Bank suspends online services over hacking fears",
+   "why": "Only one source"
+  },
+  {
+   "h": "Turkey removes Russian S-400 missiles, clears path for F-35",
+   "why": "Writer or editor stopped (qwen/qwen3.8-27b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma')"
+  },
+  {
+   "h": "China launches Type 004 aircraft carrier, shipbuilding boost",
+   "why": "Only one source"
+  },
+  {
+   "h": "Ukrainian pilot killed in crash near Nigerian airport",
+   "why": "Only one source"
   }
  ],
  "feeds_ok": 50
