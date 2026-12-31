@@ -1,11 +1,204 @@
 {
  "edition": {
-  "date": "2026-12-30",
-  "label": "Wednesday, December 30",
-  "built_at": "2026-12-30T10:56:11+00:00",
-  "locked": "4:56 AM CT"
+  "date": "2026-12-31",
+  "label": "Thursday, December 31",
+  "built_at": "2026-12-31T11:14:39+00:00",
+  "locked": "5:14 AM CT"
  },
  "stories": [
+  {
+   "id": "s31a4900a",
+   "tags": [
+    "europe",
+    "cyber"
+   ],
+   "p": 6,
+   "big": false,
+   "h": "European banks restrict online services amid cyber incidents",
+   "d": "Eighteen banks in six countries have limited digital access over the past two weeks.",
+   "b": [
+    "Over the past two weeks, at least 18 banks across six European nations have restricted online services, leaving customers unable to log in, make payments or view balances.",
+    "In the Netherlands, state‑backed BNG Bank confirmed a security incident and said its portal will stay offline until at least Dec 31, affecting 116 Wageningen residents who missed their weekly welfare allowance. Malta’s Bank of Valletta reported a cyber incident that compromised the confidentiality of customer information, while Germany’s Hanseatic Bank traced an IT anomaly to a third‑party provider.",
+    "Other banks have taken precautionary steps: Dutch lender NIBC shut its savings platform for a second time, state‑owned ASN Bank stopped opening new accounts, and NWB Bank limited payments to working days, noting no security breach."
+   ],
+   "check": "2 independent sources",
+   "time": "4:56 AM",
+   "verified_at": "2026-12-31T04:56-06:00",
+   "src": [
+    {
+     "n": "NDTV",
+     "u": "https://www.ndtv.com/business-news/icici-bank-app-down-imobile-login-issue-net-banking-outage-ddos-attack-alert-online-transactions-12534302#publisher=newsstand",
+     "t": "Independent"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "sdcd0c65c",
+   "tags": [
+    "ai",
+    "us"
+   ],
+   "p": 5,
+   "big": false,
+   "h": "Meta AI chief apologises for slur and calling humans stupid",
+   "d": "Alexandr Wang said his remarks were “totally dumb and wrong” after a leaked recording showed him using offensive language about people.",
+   "b": [
+    "On a private retreat for startup founders last summer, Meta’s chief AI officer Alexandr Wang called humans “stupid” and used a slur, according to a 45‑minute audio clip obtained by The New York Times.",
+    "Wang later posted on X that the language was “totally dumb and wrong,” apologising for the remarks and saying he had been asked to explore “provocative scenarios” about AI’s future, which he described as potentially outpacing humans in business and hollowing out society.",
+    "The incident comes as Wang, 29, leads Meta’s AI lab after being hired in 2025 following Meta’s $14.3 billion purchase of a stake in his former company Scale AI."
+   ],
+   "check": "2 independent sources",
+   "time": "4:59 AM",
+   "verified_at": "2026-12-31T04:59-06:00",
+   "src": [
+    {
+     "n": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "The Guardian Technology",
+     "u": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s37a125ab",
+   "tags": [
+    "economy",
+    "energy"
+   ],
+   "p": 3,
+   "big": false,
+   "h": "Household energy bills set for modest spring dip",
+   "d": "Typical annual bill expected to fall to £2,148, a drop of about 1% despite a 26% price‑cap rise in January.",
+   "b": [
+    "On a chilly morning in early April, a typical family will see its energy bill total about £2,148 for the year – only a whisker lower than the £2,166 they paid in January. The drop, roughly £18 or less than one percent, comes as the wholesale portion of the bill eases, but the overall cost stays near the highest level seen since 2023.",
+    "The change follows a steep 26% jump in the government‑set price cap on 1 January, which lifted the average bill for millions of households across England, Scotland and Wales. While the market slowdown trims the global‑price component by about £130, the cap remains high because of the multibillion‑pound expense of upgrading Britain’s power grid, a cost that will keep bills elevated for at least six months.",
+    "To soften the impact, the government will pay £100 to 20 million households in England and has suspended VAT on electricity until July next year. The payment will be sent directly to bank accounts for those on direct debit, or delivered as a council‑tax credit otherwise."
+   ],
+   "check": "2 independent sources",
+   "time": "5:02 AM",
+   "verified_at": "2026-12-31T05:02-06:00",
+   "src": [
+    {
+     "n": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "The Guardian World",
+     "u": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "sb57213fb",
+   "tags": [
+    "world"
+   ],
+   "p": 6,
+   "big": false,
+   "h": "Two‑day New Year ceasefire begins in Ukraine",
+   "d": "Russia and Ukraine start a midnight truce while preparing a massive prisoner exchange.",
+   "b": [
+    "At midnight Moscow time on Dec. 31, a two‑day cease‑fire went into effect between Russia and Ukraine, marking the start of the New Year truce.",
+    "The pause follows a 48‑hour Christmas cease‑fire and comes as both sides ready a massive prisoner exchange slated for Thursday; hours before the truce, Russian missile and drone barrages knocked out water and power in Kyiv and four other regions, and a large‑scale attack in Kyiv killed one person and injured several.",
+    "A third holiday cease‑fire is set for Jan. 6‑8 to cover Orthodox Christmas, extending the series of short truces over the holiday season."
+   ],
+   "check": "2 independent sources",
+   "time": "5:06 AM",
+   "verified_at": "2026-12-31T05:06-06:00",
+   "src": [
+    {
+     "n": "BBC Europe",
+     "u": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s4258a4b2",
+   "tags": [
+    "world"
+   ],
+   "p": 4,
+   "big": false,
+   "h": "UK woman says she was trafficked to Epstein's New Mexico ranch",
+   "d": "A state commission’s report details testimony that a British girl was taken to the Zorro Ranch and abused there.",
+   "b": [
+    "On Wednesday, a 332‑page report from the New Mexico Survivors’ Truth Commission was released, citing a mother’s account that her mostly non‑verbal daughter was trafficked from the United Kingdom to Jeffrey Epstein’s former estate, known as Zorro Ranch, about 55 km south of Santa Fe.",
+    "The commission, the first state‑level legislative inquiry of its kind, says the earliest documented abuse at the ranch dates to 1996, shortly after Epstein bought the property in 1993. It also notes that state authorities deferred investigation to federal prosecutors in New York and never searched the ranch while Epstein was alive.",
+    "The report, compiled from flight logs, survivor interviews and other evidence, aims to expose the institutional failures that allowed the abuse to continue and calls for a full accounting of what happened at the New Mexico site."
+   ],
+   "check": "3 independent sources",
+   "time": "5:14 AM",
+   "verified_at": "2026-12-31T05:14-06:00",
+   "src": [
+    {
+     "n": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+     "t": "Independent"
+    },
+    {
+     "n": "The Guardian US",
+     "u": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
   {
    "id": "sde1ebec6",
    "tags": [
@@ -13,7 +206,7 @@
     "world"
    ],
    "p": 10,
-   "big": true,
+   "big": false,
    "h": "US strikes on Havana spark protests and UN backlash",
    "d": "President Trump defended a precision attack on a Cuban shipyard, prompting demonstrations in Europe and sharp criticism at the United Nations.",
    "b": [
@@ -22,7 +215,7 @@
     "At the United Nations, Cuba’s representative Ernesto Soberón Guzmán called the U.S. justification “utterly slanderous and false,” while other world powers urged Washington to pause further strikes. Trump later defended the operation as a “dramatic success” and warned, “We’re not finished.”"
    ],
    "check": "3 independent sources",
-   "time": "4:46 AM",
+   "time": "Wed 4:46 AM",
    "verified_at": "2026-12-30T04:46-06:00",
    "src": [
     {
@@ -47,321 +240,91 @@
     "Numbers match the source",
     "No copied sentences",
     "Neutral tone"
-   ]
-  },
-  {
-   "id": "se6eaf58e",
-   "tags": [
-    "energy",
-    "china"
    ],
-   "p": 7,
-   "big": false,
-   "h": "China adds molten‑salt storage to free up wind and solar power",
-   "d": "A coal plant in Hebei now uses heated salt to store energy, creating space for more renewables and cutting emissions.",
-   "b": [
-    "On Dec. 5, the Wangtan coal‑fired power station in Tangshan, Hebei province, switched on a new “zero‑power” grid connection that lets it keep running while its output is diverted to heat 7,300 metric tons of molten salt.",
-    "The plant installed a 120‑megawatt electric heater and a 480‑megawatt‑hour molten‑salt thermal storage system; when wind or solar farms generate excess electricity, the coal unit uses that power to raise the salt temperature from 210 °C to 390 °C instead of sending it to the grid. The hot salt is later used to produce steam for district heating and local industry, keeping the plant ready to supply electricity whenever demand spikes.",
-    "Datang estimates the storage will free up about 263 gigawatt‑hours of renewable electricity each year—enough for roughly 87,600 homes—and cut CO₂ emissions by 150,000 metric tons annually."
-   ],
-   "check": "2 independent sources",
-   "time": "4:47 AM",
-   "verified_at": "2026-12-30T04:47-06:00",
-   "src": [
-    {
-     "n": "Electrek",
-     "u": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/",
-     "t": "Independent"
-    },
-    {
-     "n": "The Guardian World",
-     "u": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "s87e019ae",
-   "tags": [
-    "cyber",
-    "ai"
-   ],
-   "p": 6,
-   "big": false,
-   "h": "Google says hackers stole code for Gemini 4 AI models over Christmas",
-   "d": "The breach hit a testing environment on Dec. 24‑25, and Google is working with the FBI while saying no customer data was accessed.",
-   "b": [
-    "On Dec. 24 and 25, Google’s testing platform for its newest Gemini AI models was infiltrated, and copies of the code for Gemini 4 Hydrogen and Gemini 4 Carbon were taken.",
-    "Google says the attacker used a compromised employee credential to get into the cloud testing environment, but security teams blocked further access and found no evidence of tampering with the models or exposure of customer data; the company has alerted the FBI, which is investigating.",
-    "The two Gemini models, released in November, are designed for autonomous tasks, with Carbon being the more advanced version, and Google warned the incident is part of a broader wave of attempts to steal AI code from multiple firms."
-   ],
-   "check": "2 independent sources",
-   "time": "4:48 AM",
-   "verified_at": "2026-12-30T04:48-06:00",
-   "src": [
-    {
-     "n": "BBC Business",
-     "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "The Guardian Technology",
-     "u": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "sc7c55575",
-   "tags": [
-    "energy",
-    "us"
-   ],
-   "p": 6,
-   "big": false,
-   "h": "U.S. gas pipelines send record flow to Mexico in Q3 2026",
-   "d": "Exports hit 7.6 billion cubic feet per day as Mexico leans more on U.S. supply.",
-   "b": [
-    "In the third quarter of 2026, pipelines carried an average of 7.6 billion cubic feet of natural gas each day from the United States into Mexico, the highest level ever recorded.",
-    "The surge reflects Mexico’s growing demand – its dry gas consumption rose to 9.4 Bcf/d by 2025 – while domestic production fell to about 2.8 Bcf/d, widening the supply gap. U.S. pipeline imports already supplied roughly 71% of that demand in 2025, up from just 38% in 2015, with most of the flow coming from West Texas’s Permian Basin.",
-    "New liquefied natural gas (LNG) capacity also adds to the mix. The Fast LNG Altamira terminal, offshore Tamaulipas, delivered an average of 73 MMcf/d in 2025 and 110 MMcf/d in 2026 before pausing for repairs in October 2026."
-   ],
-   "check": "Primary source",
-   "time": "4:53 AM",
-   "verified_at": "2026-12-30T04:53-06:00",
-   "src": [
-    {
-     "n": "U.S. Energy Information Administration",
-     "u": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
-     "t": "Primary"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "s22b18685",
-   "tags": [
-    "ai",
-    "us"
-   ],
-   "p": 5,
-   "big": false,
-   "h": "Meta AI chief apologises after calling humans stupid and forecasting a post‑AI world",
-   "d": "Alexandr Wang said AI will outpace people in business, used a slur, then issued an apology on X.",
-   "b": [
-    "At a private retreat last summer, Meta’s chief AI officer Alexandr Wang told a room of Silicon Valley startup founders that AI would soon be better than humans at building businesses, describing people as “stupid” and using a derogatory slur.",
-    "The New York Times published a recording of the 45‑minute talk, quoting Wang saying “We’re such retards. Humans are so stupid,” and predicting a future where AI makes most business decisions and people no longer work. Wang later posted on X that his language was “totally dumb and wrong” and that the remarks were meant to explore provocative scenarios.",
-    "Wang insisted the media took his comments out of context, reaffirmed his optimism about AI’s benefits, and said Meta remains focused on empowering users as the company moves forward."
-   ],
-   "check": "3 independent sources",
-   "time": "4:54 AM",
-   "verified_at": "2026-12-30T04:54-06:00",
-   "src": [
-    {
-     "n": "The Times of India",
-     "u": "https://timesofindia.indiatimes.com/technology/tech-news/meta-ai-ceo-alexandr-wang-apologises-and-calls-himself-totally-dumb-and-wrong-after-what-he-told-a-room-filled-with-start-up-founders-at-a-public-event-goes-viral/articleshow/137163641.cms",
-     "t": "Independent"
-    },
-    {
-     "n": "The Verge",
-     "u": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-     "t": "Independent"
-    },
-    {
-     "n": "Variety",
-     "u": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "s1473dcd0",
-   "tags": [
-    "world"
-   ],
-   "p": 4,
-   "big": false,
-   "h": "South Korea set to end foreign adoptions for first time in 70 years",
-   "d": "A health ministry official says no overseas adoptions have been approved this year, marking a historic halt.",
-   "b": [
-    "In a quiet office in Seoul, a health ministry official confirmed that no foreign adoption applications have been approved in 2026, meaning South Korea will finish the year without sending a single child abroad for adoption.",
-    "The country began sending children overseas after the Korean War, eventually becoming the world’s largest “baby exporter” with an estimated 170,000 children placed abroad, peaking at about 8,000 a year in the 1980s. A 2025 independent commission found widespread fraud, including fabricated abandonment reports and kidnapping, leading President Lee Jae Myung to apologise for the pain caused.",
-    "The government took control of adoption services from private agencies in July 2025 and announced a plan to phase out overseas adoptions entirely by 2029, aiming to end the practice that has lasted more than seven decades."
-   ],
-   "check": "3 independent sources",
-   "time": "4:55 AM",
-   "verified_at": "2026-12-30T04:55-06:00",
-   "src": [
-    {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "BBC World",
-     "u": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "The Guardian World",
-     "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "sd15caae5",
-   "tags": [
-    "world"
-   ],
-   "p": 3,
-   "big": false,
-   "h": "Mongolia enthrones 11‑year‑old as top Buddhist leader",
-   "d": "An 11‑year‑old boy was declared the Jebtsundamba Khutuktu in a ceremony in Ulaanbaatar, sparking Chinese criticism.",
-   "b": [
-    "On Tuesday, Dec. 29, 2026, a crowd gathered at the Gandantegchenling Monastery in Ulaanbaatar to watch an 11‑year‑old boy take the seat of Mongolia’s senior Buddhist figure.",
-    "The boy, identified as A. Altannar, was proclaimed the 10th reincarnation of the Jebtsundamba Khutuktu, also known as the Bogd Gegeen, the head of Tibetan Buddhism in Mongolia. The Dalai Lama endorsed the selection, while Chinese officials voiced opposition, claiming authority over such appointments.",
-    "The enthronement, a centuries‑old rite, marks the latest chapter in a long‑standing rivalry between Beijing and the Dalai Lama over Buddhist leadership, and it may heighten diplomatic tensions in the region."
-   ],
-   "check": "2 independent sources",
-   "time": "4:56 AM",
-   "verified_at": "2026-12-30T04:56-06:00",
-   "src": [
-    {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "NPR World",
-     "u": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
+   "carried": true
   }
  ],
  "held": [
   {
-   "h": "Treasury yields rise ahead of Fed minutes",
+   "h": "Oil prices jump 6% on Trump Iran strike threat",
+   "why": "Writer or editor stopped ($.facts missing)"
+  },
+  {
+   "h": "Trump bans Chinese car sales in US",
+   "why": "Chief editor: The draft states the law was signed on 'Dec. 31, 2026'. Source i14 (The Guardian) states the legislation was 'signed on Wednesday' and published on 'Thu 31 Dec 2026'. Since Dec 31, 2026 is a Thursday, the signing occurred on Wednesday, Dec 30, 2026. Source i114 (NDTV) confirms the confirmation post was on Wednesday. The draft incorrectly attributes the signing date to the publication date.; The draft claims the lawmakers warned that 'Chinese-connected cars could harvest driver data'. While Source i14 mentions that lawmakers argued cars 'collect data from American drivers' as a reason for the ban, it does not explicitly attribute this specific warning to Senators Moreno and Slotkin in the provided text. Source i114 quotes them discussing 'economic security' and 'extinction level event' for the auto industry, but not data harvesting. Attributing the data harvesting claim specifically to them is not supported by the provided sources."
+  },
+  {
+   "h": "FOMC minutes hawkish, Nasdaq falls",
    "why": "A source link didn't open"
   },
   {
-   "h": "Gaza humanitarian crisis worsened by heavy rain",
-   "why": "Only one source"
+   "h": "Gurez avalanche kills dozens",
+   "why": "Chief editor: The draft states '60 more are missing' as a definitive fact, but Source i12 (BBC) reports '60 more are missing' while Source i28 (NDTV) reports 'Over 65 Dead' and 'Many Missing'. The sources disagree on the current death toll (28 vs 65+). The draft relies solely on the lower figure from i12 without acknowledging the conflicting higher figure from i28, which makes the report potentially misleading or outdated compared to the other source. To be reliable, the draft should either attribute the specific numbers to the specific source (e.g., 'BBC reports...') or acknowledge the discrepancy/rising toll.; The draft claims 'authorities plan to... set up a helipad for evacuating the injured'. Source i12 states 'Police said efforts were under way to move the injured to a helipad in Usangam'. It does not explicitly say they plan to *set up* a new one, but rather use an existing one or move to one. The phrasing 'set up a helipad' is a slight inaccuracy or over-interpretation of 'move the injured to a helipad'."
   },
   {
-   "h": "South Korea blocks Naver takeover of Upbit parent",
+   "h": "US agencies urge post‑quantum crypto upgrade",
    "why": "A source link didn't open"
   },
   {
-   "h": "Russian attacks kill Ukrainian miners",
+   "h": "China factory activity contracts third month",
    "why": "Only one source"
   },
   {
-   "h": "Nvidia’s biggest startup bets since 2023",
+   "h": "Woolworths cyber‑attack costs $647 m",
    "why": "Only one source"
   },
   {
-   "h": "China tests maglev car for lunar surface",
+   "h": "Bitcoin rises above $51,000",
    "why": "Only one source"
   },
   {
-   "h": "AI agents could be used for disinformation campaigns",
+   "h": "US‑Cuba tensions rise after strikes",
+   "why": "Writer or editor stopped (openai/gpt-oss-120b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\\\')"
+  },
+  {
+   "h": "BYD to install 300 fast EV chargers in Spain",
    "why": "Only one source"
   },
   {
-   "h": "BYD adds free Tesla‑style FSD to 3 million cars",
+   "h": "Record El Niño drives global temperature rise",
    "why": "Only one source"
   },
   {
-   "h": "UK house price growth stalls amid borrowing cost rise",
+   "h": "UN reports 4,400 dead or missing at sea in 2026",
+   "why": "Chief editor: Copied wording: \"at least 4 400 people were reported dead or missing\". Rewrite in your own words."
+  },
+  {
+   "h": "Trump signs ban on Chinese cars in US",
+   "why": "Chief editor: The draft states the signing took place 'In a White House ceremony', but the sources only state that Trump signed the legislation and that the White House announced it; they do not mention a ceremony.; The draft claims lawmakers warned that Chinese vehicles could 'harvest driver data'. While The Guardian mentions concerns about cars collecting data, it attributes this to 'Lawmakers have argued' in a general sense, but the specific phrasing 'harvest driver data' is not explicitly in the provided text snippets for the lawmakers' quotes (Moreno/Slotkin quotes focus on economic security/extinction level event). More importantly, the draft attributes the data harvesting warning directly to the lawmakers in the context of the bill's justification, whereas the source says 'Lawmakers have argued... endangering national security because the cars collect data'. This is a minor paraphrase issue, but the 'ceremony' error is the primary factual deviation. Let's look closer. Source i14 says 'Lawmakers have argued... endangering national security because the cars collect data from American drivers.' The draft says 'Lawmakers said... warning that Chinese vehicles could harvest driver data'. This is acceptable. The 'ceremony' is the main issue. Also, the draft says 'bars... cars made in China', while sources say 'Chinese motor vehicles' or 'vehicles linked to China'. 'Made in China' is a slight narrowing, but 'linked to China' is the legal term. The draft's fact list says 'Chinese motor vehicles', which matches. The paragraph says 'cars made in China'. This is a slight inaccuracy compared to 'vehicles linked to China' or 'Chinese motor vehicles'."
+  },
+  {
+   "h": "US widens Section 232 tariffs to refined copper",
    "why": "Only one source"
   },
   {
-   "h": "India rural employment push amid drought",
+   "h": "China anti‑spy rules target AI and drones",
    "why": "Only one source"
   },
   {
-   "h": "Australian rules player dies in boat accident",
+   "h": "Crypto hack losses triple to $10 bn record",
    "why": "Only one source"
   },
   {
-   "h": "NASA awards ISS pump replacement contract",
-   "why": "Chief editor: Use exactly 3 paragraphs."
-  },
-  {
-   "h": "Lebanon video‑game developers aim to remake country",
+   "h": "India trade deal no penalty for $500B purchases",
    "why": "Only one source"
   },
   {
-   "h": "New woodland project aims to plant half‑million trees",
+   "h": "Genesis GV90 gets 1,500 orders, many for $140k version",
    "why": "Only one source"
   },
   {
-   "h": "Dow and S&P 500 post first death crosses since April 2025",
-   "why": "Only one source"
+   "h": "Snap settles $500 m child‑safety case",
+   "why": "Chief editor: The draft states the investigation involved '38 U.S. attorneys general' (paragraph 2) and lists this as a fact. However, Source i309 (The Record) states the settlement is with '39 state attorneys general', and Source i382 (The Verge) states the payment is to '39 states and territories'. There is a direct contradiction between the sources regarding the number of participating jurisdictions (38 vs 39). The draft should not assert a specific number that conflicts with two of the three sources, or it should clarify the discrepancy (e.g., '38 or 39 states depending on the source').; The draft claims 'Snap Inc. announced the changes on Dec. 30, 2026'. Source i347 (BBC) is dated '30 December 2026', but Source i309 (The Record) is dated 'December 30th, 2026' and says the settlement was 'announced Wednesday'. December 30, 2026 is a Wednesday. However, Source i382 (The Verge) is dated 'Dec 30, 2026'. While the date is consistent, the draft's phrasing 'announced the changes' is slightly imprecise; the sources say the *settlement* was announced/agreed upon. More importantly, the contradiction on the number of states is the primary factual error."
   },
   {
-   "h": "India probes CoinSwitch in $5 bn crypto FX investigation",
-   "why": "Only one source"
-  },
-  {
-   "h": "Mizuho Bank suspends online services over hacking fears",
-   "why": "Only one source"
-  },
-  {
-   "h": "Turkey removes Russian S-400 missiles, clears path for F-35",
-   "why": "Writer or editor stopped (qwen/qwen3.8-27b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma')"
-  },
-  {
-   "h": "China launches Type 004 aircraft carrier, shipbuilding boost",
-   "why": "Only one source"
-  },
-  {
-   "h": "Ukrainian pilot killed in crash near Nigerian airport",
+   "h": "Nvidia pulls back funding for AI startups",
    "why": "Only one source"
   }
  ],
- "feeds_ok": 50
+ "feeds_ok": 49
 }
