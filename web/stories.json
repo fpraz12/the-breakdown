@@ -1,29 +1,28 @@
 {
  "edition": {
-  "date": "2027-01-01",
-  "label": "Friday, January 1",
-  "built_at": "2027-01-01T11:14:07+00:00",
-  "locked": "5:14 AM CT"
+  "date": "2027-01-02",
+  "label": "Saturday, January 2",
+  "built_at": "2027-01-02T10:51:02+00:00",
+  "locked": "4:51 AM CT"
  },
  "stories": [
   {
-   "id": "s07bbb7fb",
+   "id": "sd96ccfa0",
    "tags": [
-    "europe",
-    "climate"
+    "europe"
    ],
-   "p": 6,
+   "p": 4,
    "big": false,
-   "h": "Storm Eric brings snow, ice and wind warnings across the UK",
-   "d": "Yellow alerts on New Year’s Day warn of up to 10 cm of snow, icy roads and 70 mph gusts, prompting travel cautions and some road closures.",
+   "h": "Storm Eric blankets parts of the UK with snow and ice",
+   "d": "Yellow ice warnings run from Friday afternoon until Saturday morning as temperatures dip to -6 °C.",
    "b": [
-    "Early Friday morning, commuters woke to heavy snow on higher ground in Herefordshire and south Wales, with the A465 and sections of the A483 reported covered in deep drifts, while a road in Gloucestershire was closed as vehicles became stuck.",
-    "The Met Office issued yellow weather warnings for snow in southern Wales and central England, for ice from the Shetland Islands to north Wales, and for wind on the south‑west coast, where gusts could reach about 70 mph. The UK Health Security Agency also placed amber and yellow cold‑health alerts on England, citing higher risk for older people and those with medical conditions.",
-    "Drivers have been urged by the RAC to consider whether trips are necessary, especially in rural areas where gritting may be limited, as the storm‑named Eric by French forecasters continues to bring hazardous conditions and possible disruption to New Year’s travel plans."
+    "On Friday morning, the hills around Pen Y Fan in the Brecon Beacons were already covered in snow, with sledges sliding down the white slopes as the new year began.",
+    "The Met Office issued yellow warnings for ice across northern England, Scotland, Wales, the east coast of England, the West Midlands and all of Northern Ireland, all set to expire at 11:00 GMT on Saturday. Temperatures fell to between -5 °C and -6 °C in rural northern England and Scotland, while maximum daytime highs are expected to reach only 3 °C to 6 °C.",
+    "Health alerts for cold weather remain in force until Monday, and the UK Health Security Agency warns vulnerable people of increased risk. Snowfall was reported in the Cotswolds, Herefordshire, Oxfordshire and south Wales, with further rain, sleet and hill snow forecast for Wales, south‑west England and parts of northern Scotland and north‑east England."
    ],
    "check": "2 independent sources",
-   "time": "4:53 AM",
-   "verified_at": "2027-01-01T04:53-06:00",
+   "time": "4:38 AM",
+   "verified_at": "2027-01-02T04:38-06:00",
    "src": [
     {
      "n": "BBC Science",
@@ -31,8 +30,132 @@
      "t": "Independent"
     },
     {
-     "n": "The Guardian World",
-     "u": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+     "n": "NPR",
+     "u": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "s4c2d4772",
+   "tags": [
+    "sports"
+   ],
+   "p": 4,
+   "big": false,
+   "h": "Anthony Davis heads to Warriors as Draymond Green heads to Wizards",
+   "d": "The blockbuster deal swaps Davis for Green, adds Porziņģis, Moody and a 2032 first‑round pick.",
+   "b": [
+    "On Wednesday night at the Chase Center, Anthony Davis sat in the stands as the Warriors took on the Houston Rockets, just hours before the trade was announced the next day.",
+    "The transaction moves the 33‑year‑old forward from Washington to Golden State in exchange for Draymond Green, forward Kristaps Porziņģis, guard Moses Moody and an unprotected 2032 first‑round draft pick, while the Wizards also waived Anthony Gill and Tristan Vukčević.",
+    "The Warriors say Davis could make his debut on Saturday against the Brooklyn Nets, and the Wizards have given Green permission to stay away as they consider his next destination."
+   ],
+   "check": "3 independent sources",
+   "time": "4:39 AM",
+   "verified_at": "2027-01-02T04:39-06:00",
+   "src": [
+    {
+     "n": "BBC Sport",
+     "u": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "CBS Sports NBA",
+     "u": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
+     "t": "Independent"
+    },
+    {
+     "n": "ESPN NBA",
+     "u": "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "se3488fae",
+   "tags": [
+    "us",
+    "autos",
+    "economy"
+   ],
+   "p": 9,
+   "big": true,
+   "h": "Trump raises U.S. auto tariffs on Canada to 35%",
+   "d": "A new 35% duty on Canadian cars and parts kicks in within a week, sparking fresh trade tension.",
+   "b": [
+    "A car‑hauler truck rolled across the Ambassador Bridge at Detroit on April 1, a reminder of how tightly linked the North American auto supply chain is.",
+    "President Donald Trump signed a proclamation on Dec 31 that lifts the tariff on Canadian passenger vehicles and core auto parts from 25% to 35%, a 10‑percentage‑point jump that will take effect within a week of a Commerce Department notice. The move follows a previous threat to raise the duty to 50% after trade talks collapsed in August.",
+    "Canadian Prime Minister Mark Carney called the levies “entirely unjustified” and said they violate the trilateral trade agreement, warning they could harm the industry and promising a swift response if the tariffs are enforced."
+   ],
+   "check": "3 independent sources",
+   "time": "4:41 AM",
+   "verified_at": "2027-01-02T04:41-06:00",
+   "src": [
+    {
+     "n": "BBC Business",
+     "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "t": "Independent"
+    },
+    {
+     "n": "CNBC Top News",
+     "u": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "t": "Independent"
+    },
+    {
+     "n": "NPR Business",
+     "u": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+     "t": "Independent"
+    }
+   ],
+   "checks": [
+    "Two sources or a primary source",
+    "Every link opens",
+    "Numbers match the source",
+    "No copied sentences",
+    "Neutral tone"
+   ]
+  },
+  {
+   "id": "sa46a9e24",
+   "tags": [
+    "us",
+    "world"
+   ],
+   "p": 5,
+   "big": false,
+   "h": "EPA chief Lee Zeldin named acting U.N. ambassador",
+   "d": "President Trump announced the EPA administrator will also lead the U.S. mission at the United Nations.",
+   "b": [
+    "On Thursday, President Donald Trump announced that EPA Administrator Lee Zeldin will take on the role of acting U.S. ambassador to the United Nations, effective immediately.",
+    "The move follows the reassignment of current ambassador Mike Waltz to become the White House press secretary on Jan. 1, 2027. Trump shared the news on his Truth Social platform, praising Zeldin’s record at the EPA and promising a tougher stance on U.N. spending.",
+    "Zeldin, a former New York congressman who was appointed to head the EPA in November 2024, said he will defend American sovereignty and hold the United Nations accountable for every cent of U.S. taxpayer money."
+   ],
+   "check": "2 independent sources",
+   "time": "4:46 AM",
+   "verified_at": "2027-01-02T04:46-06:00",
+   "src": [
+    {
+     "n": "NPR Politics",
+     "u": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+     "t": "Independent"
+    },
+    {
+     "n": "The Guardian Environment",
+     "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
      "t": "Independent"
     }
    ],
@@ -59,7 +182,7 @@
     "Officials say the improvement stems from stricter maintenance schedules, a refreshed mix of aircraft and the rollout of health‑monitoring technology, which has pushed the accident rate to about 0.20 per 10,000 flying hours for the 2020‑24 period."
    ],
    "check": "3 independent sources",
-   "time": "4:57 AM",
+   "time": "Fri 4:57 AM",
    "verified_at": "2027-01-01T04:57-06:00",
    "src": [
     {
@@ -84,7 +207,8 @@
     "Numbers match the source",
     "No copied sentences",
     "Neutral tone"
-   ]
+   ],
+   "carried": true
   },
   {
    "id": "s39211670",
@@ -102,7 +226,7 @@
     "The investigators say the Chinese contacts paid Bafna in USDT, a stable‑coin cryptocurrency, which she allegedly converted into Indian rupees through informal hawala channels and received as cash."
    ],
    "check": "2 independent sources",
-   "time": "4:58 AM",
+   "time": "Fri 4:58 AM",
    "verified_at": "2027-01-01T04:58-06:00",
    "src": [
     {
@@ -122,205 +246,91 @@
     "Numbers match the source",
     "No copied sentences",
     "Neutral tone"
-   ]
-  },
-  {
-   "id": "se3bebe11",
-   "tags": [
-    "cyber",
-    "sports"
-   ],
-   "p": 2,
-   "big": false,
-   "h": "Spanish federation’s player‑registration system hit by cyberattack",
-   "d": "The RFEF says its Fenix platform may be down as it works to restore services before the January transfer window.",
-   "b": [
-    "On Wednesday, Dec. 31, 2026, Spain’s Royal Spanish Football Federation announced that its digital registration system, called Fenix, had been breached. The platform is used by clubs and regional federations to file licences for players, coaches and officials.",
-    "The federation cautioned that users could see short‑term outages while technicians rebuild the service, and it has not confirmed whether any personal data was accessed or who carried out the attack. It has informed the national data‑protection authority and other relevant bodies about the incident.",
-    "With the winter transfer window set to open on Jan. 1, the glitch could slow the paperwork for newly signed players, though no transfer delays or match cancellations have been reported so far. The breach follows a separate LaLiga hack earlier in December."
-   ],
-   "check": "2 independent sources",
-   "time": "5:14 AM",
-   "verified_at": "2027-01-01T05:14-06:00",
-   "src": [
-    {
-     "n": "BBC Sport",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "The Record",
-     "u": "https://therecord.media/spain-football-rfef-cyberattack",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ]
-  },
-  {
-   "id": "s31a4900a",
-   "tags": [
-    "europe",
-    "cyber"
-   ],
-   "p": 6,
-   "big": false,
-   "h": "European banks restrict online services amid cyber incidents",
-   "d": "Eighteen banks in six countries have limited digital access over the past two weeks.",
-   "b": [
-    "Over the past two weeks, at least 18 banks across six European nations have restricted online services, leaving customers unable to log in, make payments or view balances.",
-    "In the Netherlands, state‑backed BNG Bank confirmed a security incident and said its portal will stay offline until at least Dec 31, affecting 116 Wageningen residents who missed their weekly welfare allowance. Malta’s Bank of Valletta reported a cyber incident that compromised the confidentiality of customer information, while Germany’s Hanseatic Bank traced an IT anomaly to a third‑party provider.",
-    "Other banks have taken precautionary steps: Dutch lender NIBC shut its savings platform for a second time, state‑owned ASN Bank stopped opening new accounts, and NWB Bank limited payments to working days, noting no security breach."
-   ],
-   "check": "2 independent sources",
-   "time": "Thu 4:56 AM",
-   "verified_at": "2026-12-31T04:56-06:00",
-   "src": [
-    {
-     "n": "NDTV",
-     "u": "https://www.ndtv.com/business-news/icici-bank-app-down-imobile-login-issue-net-banking-outage-ddos-attack-alert-online-transactions-12534302#publisher=newsstand",
-     "t": "Independent"
-    },
-    {
-     "n": "The Record",
-     "u": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
-   ],
-   "carried": true
-  },
-  {
-   "id": "sb57213fb",
-   "tags": [
-    "world"
-   ],
-   "p": 6,
-   "big": false,
-   "h": "Two‑day New Year ceasefire begins in Ukraine",
-   "d": "Russia and Ukraine start a midnight truce while preparing a massive prisoner exchange.",
-   "b": [
-    "At midnight Moscow time on Dec. 31, a two‑day cease‑fire went into effect between Russia and Ukraine, marking the start of the New Year truce.",
-    "The pause follows a 48‑hour Christmas cease‑fire and comes as both sides ready a massive prisoner exchange slated for Thursday; hours before the truce, Russian missile and drone barrages knocked out water and power in Kyiv and four other regions, and a large‑scale attack in Kyiv killed one person and injured several.",
-    "A third holiday cease‑fire is set for Jan. 6‑8 to cover Orthodox Christmas, extending the series of short truces over the holiday season."
-   ],
-   "check": "2 independent sources",
-   "time": "Thu 5:06 AM",
-   "verified_at": "2026-12-31T05:06-06:00",
-   "src": [
-    {
-     "n": "BBC Europe",
-     "u": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-     "t": "Independent"
-    },
-    {
-     "n": "NPR",
-     "u": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-     "t": "Independent"
-    }
-   ],
-   "checks": [
-    "Two sources or a primary source",
-    "Every link opens",
-    "Numbers match the source",
-    "No copied sentences",
-    "Neutral tone"
    ],
    "carried": true
   }
  ],
  "held": [
   {
-   "h": "Energy price cap increase pushes bills up 26% in UK",
-   "why": "Writer or editor stopped ($.facts missing)"
+   "h": "US launches new airstrikes on Iran",
+   "why": "A source link didn't open"
   },
   {
-   "h": "Kashmir avalanche death toll rises",
-   "why": "Chief editor: The draft states the avalanche 'slammed into' the village 'Early Thursday', but the sources indicate the avalanche occurred on December 27 (Sunday) and was only reported/confirmed on Thursday due to communication blackouts. The draft conflates the event date with the reporting date.; The draft claims the avalanche covered 'the only road', but the sources state that roads were blocked and communication was disrupted; they do not specify that it was the 'only' road, nor do they explicitly state the avalanche covered the road (though it buried homes). This is an unsupported specific detail."
+   "h": "US and Israel launch fresh airstrikes on Iran",
+   "why": "Chief editor: The dek states 'Air-raid sirens sounded in Tehran, Mashhad and Isfahan', but Source i42 states 'Air raid sirens have been heard across Israel', while explosions were heard in the Iranian cities. The draft incorrectly attributes the sirens to the Iranian cities.; The first paragraph states residents 'heard sirens' in Tehran, Mashhad, and Isfahan. Source i42 reports 'Explosions were heard' in these cities, but only mentions sirens in Israel. This is a factual inaccuracy regarding the specific sensory details reported for the Iranian cities."
   },
   {
-   "h": "Trump raises US auto tariffs on Canada, escalating trade war",
-   "why": "Chief editor: Copied wording: \"reaction to actions taken by canada that undermine the national\". Rewrite in your own words."
-  },
-  {
-   "h": "India hits all‑time temperature record for 2026",
+   "h": "Energy price cap jumps 26%, bills rise",
    "why": "Only one source"
   },
   {
-   "h": "Israeli attacks in Gaza kill 14, including children",
+   "h": "New York RAISE bill to regulate AI companies",
    "why": "Only one source"
   },
   {
-   "h": "Nvidia stock suffers worst year since 2022, analysts eye 2027 rebound",
+   "h": "Kashmir avalanches kill dozens",
+   "why": "Chief editor: The draft states 'avalanches on Dec. 27', but Source i279 notes that while people from neighboring villages told the BBC the avalanche hit on 27 December, regional authorities have not yet confirmed when exactly it happened. The draft should attribute this date to residents or note the lack of official confirmation.; The draft states 'dozens remain missing' in the dek, but the sources consistently state that 10 people are missing. 'Dozens' is an exaggeration not supported by the sources."
+  },
+  {
+   "h": "Bitcoin drops to $47,000 amid strikes",
+   "why": "A source link didn't open"
+  },
+  {
+   "h": "China proposes law to curb runaway AI models",
    "why": "Only one source"
   },
   {
-   "h": "Strongest El Niño in decades expected to raise shipping and food prices in 2027",
+   "h": "El Niño expected to push up shipping and food prices",
    "why": "Only one source"
   },
   {
-   "h": "Datacentre rollout risks flagged by MP for economy and environment",
+   "h": "Pakistan army kills 30 TTP militants in northwest",
    "why": "Only one source"
   },
   {
-   "h": "Fusion power startups claim cheaper, faster path to commercial reactors",
+   "h": "Tata Steel warns of iron ore supply risk to low‑cost production",
    "why": "Only one source"
   },
   {
-   "h": "European banks experience cyber‑attack surge, services disrupted",
+   "h": "Hacker may have accessed private recordings",
    "why": "Only one source"
   },
   {
-   "h": "China’s air force turns to Russia for tanker shortage",
+   "h": "South Africans deploy drones to combat crime",
    "why": "Only one source"
   },
   {
-   "h": "Crypto market rally: Bitcoin above $51k, ZEC and DASH gain",
+   "h": "NASA applauds Trump’s 2026 bipartisan authorization act",
+   "why": "Writer or editor stopped (openai/gpt-oss-120b HTTP 400: b'{\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\\\')"
+  },
+  {
+   "h": "Trump’s attempts to target Iran leadership reignite tensions",
+   "why": "Chief editor: Copied wording: \"it s going to go on a long time whatever\". Rewrite in your own words."
+  },
+  {
+   "h": "Anthropic unintentionally sent chat data to third party",
    "why": "Only one source"
   },
   {
-   "h": "AI adoption’s impact on jobs explored",
+   "h": "Senate Banking Committee considers crypto gatekeeping",
    "why": "Only one source"
   },
   {
-   "h": "Stellantis blames EV market for poor sales",
+   "h": "US declassifies Iran assassination plot intel",
+   "why": "Chief editor: Copied wording: \"the bunker of iran s supreme leader mojtaba khamenei and\". Rewrite in your own words."
+  },
+  {
+   "h": "SPACs return, robot makers line up",
    "why": "Only one source"
   },
   {
-   "h": "Amazon’s “indigenous breads” actually fungus, product recall",
+   "h": "Six stocks attractive after tax‑loss selling",
    "why": "Only one source"
   },
   {
-   "h": "Oil prices surge amid Trump’s threats of fresh Iran strikes",
-   "why": "Chief editor: The draft states that 'Israel's defence minister said his nation is preparing for every scenario,' but the source (i313) identifies the Israeli defence minister as 'Avigdor Lieberman'. This is a factual error; the Israeli Defence Minister in 2026 is not Avigdor Lieberman (who served in the 1990s/2000s). The source text itself contains this likely error, but the draft repeats it without verification or correction, and the name 'Lieberman' is factually incorrect for the current context. However, looking strictly at the instruction 'every number, name, date and claim appears in the sources and matches them exactly', the name *does* appear in the source. But wait, the prompt says 'Check the draft against the sources... every number, name... appears in the sources and matches them exactly'. The source says 'Avigdor Lieberman'. The draft says 'Israel's defence minister' (omitting the name). This is acceptable as it doesn't contradict the source, but let's look closer. Actually, the draft omits the name, which is safer. Let's re-read the draft: 'Israel's defence minister said his nation is preparing for every scenario.' The source says 'The Israeli defence minister, Avigdor Lieberman, said Israel was “preparing for every possibility”'. The draft paraphrases 'preparing for every possibility' to 'preparing for every scenario'. This is a minor paraphrase, acceptable. \n\nLet's look at the 'facts' list in the draft JSON. Fact 6 says: 'Brent has gained about 48% in 2026 and is on track to close the year roughly 45% higher than at the start of 2026'. Source i279 says 'Brent gained 48% in 2026'. Source i313 says 'Brent crude on track to close year 45% higher than at start of 2026'. These are consistent enough (48% actual vs 45% projected/track). \n\nLet's look at Paragraph 1: 'marking the sharpest one‑day gain in months'. Neither source supports the claim that this is the 'sharpest one-day gain in months'. Source i279 says 'Oil prices jumped' and 'biggest annual gain in 5 years'. It does not claim it's the biggest *daily* gain in months. This is an unsupported claim/hallucination. \n\nLet's look at Paragraph 2: 'Trump met senior national‑security officials at his Mar‑a‑Lago resort to discuss a tougher foreign‑policy stance.' Source i313 says 'Trump is said to have met his top national security aides at his Mar-a-Lago resort... to discuss a more confrontational approach'. This matches. \n\nLet's look at the Headline: 'Oil prices surge as Trump mulls fresh Iran strikes'. Source i279 headline: 'Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes'. Source i313 headline: 'Oil price jumps after Trump said to be weighing up fresh strikes on Iran'. The draft headline is fair. \n\nThe main issue is the unsupported claim 'sharpest one-day gain in months' in the first paragraph. This is not in the sources. \n\nAlso, check the 'facts' list in the draft. Fact 6 combines two sources. That's fine. \n\nIs there any copied text? \nDraft: 'Iran’s foreign minister, Abbas Araghchi, posted that the country is “locked and loaded” and warned against threats'. \nSource i279: 'Iranian Foreign Minister Abbas Araghchi posted to Telegram on Thursday, “Iran is not a land that can be brought to its knees by threats or coerced into submission.” He added, “Do not threaten us.” “Our Powerful Armed Forces are locked and loaded,” Araghchi said in a post on X.' \nSource i313: '“Do not threaten us,” the Iranian foreign minister, Abbas Araghchi, said. “We are ready for war, more ready than any time before.”' \nThe draft uses the phrase 'locked and loaded' which is in the source. It is a short quote/phrase, likely acceptable, but let's check if the sentence structure is copied. The draft sentence is original. \n\nThe primary problem is the hallucinated claim about the 'sharpest one-day gain in months'.; The draft claims the price rise marked 'the sharpest one‑day gain in months', which is not supported by either source. The sources mention the 'biggest annual gain in 5 years' (i279) but do not specify the magnitude of the daily gain relative to previous months."
-  },
-  {
-   "h": "Trump signs US car‑ban and NASA space bill targeting China",
-   "why": "Chief editor: Copied wording: \"certain automotive parts and software linked to china russia iran\". Rewrite in your own words."
-  },
-  {
-   "h": "EV adoption pushes UK electricity use higher for third year",
-   "why": "Only one source"
-  },
-  {
-   "h": "China commissions 25 MW offshore wind turbine, boosting renewables",
-   "why": "Chief editor: Copied wording: \"hydrogen at more than 160 times the rate of a\". Rewrite in your own words."
-  },
-  {
-   "h": "FTSE 100 ends year up 10% despite war and rising rates",
-   "why": "Only one source"
+   "h": "Oil jumps in offshore trading after strikes",
+   "why": "A source link didn't open"
   }
  ],
- "feeds_ok": 50
+ "feeds_ok": 52
 }
